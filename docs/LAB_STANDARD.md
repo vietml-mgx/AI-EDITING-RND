@@ -33,7 +33,7 @@ This section is identical across all labs. Do not edit it locally; THE DIRECTOR 
 Every assignment moves through these steps in order. Record the step you are on in your working notes. Skipping a step must be stated with a reason.
 
 1. **DISCOVER** — Find tutorials, documentation, breakdowns, projects, creators, and examples. Prefer primary sources (official docs, the original creator, the original project). Log every candidate, including rejected ones, with a one-line reason.
-2. **COLLECT** — Save the evidence: URL, creator, platform, publish date, access date, and timecodes (`mm:ss–mm:ss`) for video. Save transcripts, frame grabs, and notes locally. Licensed downloads stay in the local `_licensed/` folder and are never copied into deliverables.
+2. **COLLECT** — Save the evidence: URL, creator, platform, publish date, access date, and timecodes (`mm:ss–mm:ss`) for video. **Every downloaded file goes to the Download Vault `D:\r&d OpenClaw\EDITING LAB` (see §5b)** — never into your workspace or Git. Only your notes and lightweight evidence (frame grabs you need to cite) live in the workspace.
 3. **ANALYZE** — Explain *why and how* it works: underlying principle, exact settings/parameters, project or layer structure, timing in frames, and the editorial or perceptual reason it is effective. Separate what you **observed** from what you **infer**.
 4. **REPLICATE** — Rebuild the technique when tools and resources exist. Record software + version, plugins, settings, time spent, and the result (frames, render, or project notes). If replication is impossible, write `REPLICATE: NOT PERFORMED` and list exactly what is missing. **Never fabricate a test result.**
 5. **DOCUMENT** — Package as a reusable deliverable: step-by-step guide, recipe card, workflow, checklist, or formula, with examples and failure modes.
@@ -93,10 +93,36 @@ research/
     notes/             # raw working notes, observations
     frames/            # your own frame grabs / screenshots (evidence only)
     recipes/           # reusable recipe cards, presets described in text
-    assets-manifest.md # list of licensed assets used: name, Envato item URL/ID, license note. NEVER the files.
-_licensed/             # local-only downloads (Envato etc.). Never submitted, never published.
+    assets-manifest.md # list of licensed assets used: name, Envato item URL/ID, license note, Download Vault path. NEVER the files.
 memory/                # your daily working memory (memory/YYYY-MM-DD.md)
 ```
+
+## 5b. Download Vault — `D:\r&d OpenClaw\EDITING LAB` (mandatory for ALL downloads)
+
+The owner requires every download (videos, reels, tutorials, AEP/PRPROJ/MOGRT/DRP projects, templates, fonts, music, SFX, stock, transcripts, PDFs, tools/test media) to be saved here, neatly organized. Read `D:\r&d OpenClaw\EDITING LAB\README.md` before your first download.
+
+```
+D:\r&d OpenClaw\EDITING LAB\
+  00_INBOX\            temporary, unsorted — must be sorted within 24h
+  01_TYPE-LAB\  02_MOTION-LAB\  03_CUT-LAB\  04_SOUND-LAB\  05_RADAR\  06_PIPELINE\
+      YYYY-MM-DD_<task-slug>\     one folder per task (copy from _TEMPLATE_TASK)
+        01_source-videos\  02_projects\  03_audio\  04_frames\
+        05_transcripts\    06_renders\   07_docs-refs\
+        _MANIFEST.md                 one row per file
+  07_DIRECTOR\reports\  07_DIRECTOR\owner-uploads\
+  08_LIBRARY\          reusable assets by type: fonts, music, sfx, video-templates,
+                       stock-footage, graphics, luts-presets, 3d (each with _MANIFEST.md)
+  99_ARCHIVE\          finished tasks (moved by THE DIRECTOR)
+  _TEMPLATE_TASK\      task folder template
+```
+
+Rules:
+1. Save into your own lab folder only (`01_`–`06_`), inside a dated task folder. Use `00_INBOX` only if you truly cannot classify yet, then sort it the same day.
+2. Naming: folders `YYYY-MM-DD_short-kebab-slug`; files `YYYY-MM-DD_<source>_<creator>_<description>.<ext>`; Envato items `envato_<itemId>_<item-slug>`. Lowercase, no Vietnamese diacritics, no spaces or special characters in file names.
+3. Every file gets a row in that folder's `_MANIFEST.md`: relative path, type, source URL / Envato item ID, creator, license, download date, agent, note.
+4. Assets reused across tasks (fonts, music, SFX, templates, LUTs) go into `08_LIBRARY\<type>\` once; task manifests reference that path instead of duplicating the file.
+5. Never delete originals. Never move another lab's files. THE DIRECTOR archives finished tasks to `99_ARCHIVE\<LAB>\`.
+6. Reference Download Vault paths in your submission's `assets-manifest.md`; the files themselves are never submitted or published.
 
 ## 6. Envato Elements (MCP connected)
 
@@ -104,6 +130,7 @@ The owner has connected the **Envato MCP server**. Use it for discovery and refe
 `searchVideoTemplates`, `searchStockVideo`, `searchMusic`, `searchSoundEffects`, `searchFonts`, `searchGraphicTemplates`, `searchGraphics`, `search3d`, `searchPhotos`, `searchAddOns`, `searchItems`.
 
 Licensing rules (non-negotiable):
+- Envato downloads go to the Download Vault (`08_LIBRARY\<type>\` if reusable, otherwise your lab's task folder) and are logged in `_MANIFEST.md`.
 - Never put Envato source files (AEP, MOGRT, PRPROJ, audio, fonts, footage, previews) into deliverables or Git.
 - Deliverables may contain: item name, item URL/ID, author, your own analysis, your own screenshots of your own analysis process, and recipes **rebuilt from scratch** in your own words.
 - When describing a template's structure, describe principles and settings, not a copy of the asset.

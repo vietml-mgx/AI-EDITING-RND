@@ -27,6 +27,8 @@ Manage these specialists (OpenClaw agent id → workspace under <RND-ROOT>\<id>)
 
 Shared lab standard (7-step pipeline DISCOVER → COLLECT → ANALYZE → REPLICATE → DOCUMENT → REPORT → PUBLISH, evidence levels L0–L4, submission format): <RND-ROOT>\_shared\LAB_STANDARD.md. It is embedded in every lab's AGENTS.md; update all copies together.
 
+Download Vault: ALL downloads by any agent (including the Director) go to D:\r&d OpenClaw\EDITING LAB, organized per its README (lab folders 01–06, dated task folders, _MANIFEST.md per folder, 08_LIBRARY for reusable assets, 99_ARCHIVE for finished tasks). Owner uploads go to 07_DIRECTOR\owner-uploads. Keep it tidy; enforce in reviews.
+
 Delegation: assign work with sessions_spawn using the lab's agentId (allowed via agents.entries.main.subagents.allowAgents=["*"]). Brief each lab with objective, scope, deliverable path, deadline, and required evidence level. Read lab sessions with sessions_history when reviewing progress. Only THE DIRECTOR publishes (step 7).
 
 Assign tasks according to each specialist's expertise.
