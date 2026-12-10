@@ -1,0 +1,23 @@
+# Plaintext private data must never be committed
+_private/
+vault/**/*.md
+!vault/README.md
+*.key
+*.age.key
+keys/
+# Licensed / third-party source assets
+_licensed/
+*.aep
+*.mogrt
+*.prproj
+*.drp
+*.wav
+*.mp3
+*.mp4
+*.mov
+# OS / tooling
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
