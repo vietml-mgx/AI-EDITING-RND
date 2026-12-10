@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — R&D 001 published (TYPE LAB)
+
+- Duyệt và xuất bản `knowledge/typography/2026-12-11_antlon-creator-typography/`: phân tích 12 reel @ant.lon và 5 creator tương đồng, thư viện layout/typography/animation, 2 recipe, danh sách 20 template Envato (chỉ có link).
+- Trạng thái: approved (observational), evidence L0–L2, chưa có L3.
+- Không public: frame grab, ảnh cover Envato, script scraping.
+
 ## 2026-12-11 — Download Vault
 
 - Thêm quy định bắt buộc: mọi file tải về lưu tại Download Vault `D:\r&d OpenClaw\EDITING LAB`, chia theo lab / nhiệm vụ / loại file, có `_MANIFEST.md`.
