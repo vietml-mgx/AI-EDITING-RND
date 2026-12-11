@@ -121,6 +121,24 @@ Evidence: L0 giả thuyết · L1 1 nguồn · L2 ≥2 nguồn khớp · L3 đã
 | [workflow.web-data-collection-for-labs](cards/workflow/workflow.web-data-collection-for-labs.md) | universal | L3 | Thu th?p d? li?u web cho lab: search song song \x1a fetch \x1a transcript \x1a ki?m ch�o \x1a log ngu?n |
 | [workflow.whisper-local-transcript](cards/workflow/workflow.whisper-local-transcript.md) | universal | L3 | Transcript c� m?c t?ng t? b?ng Whisper local (CPU) - an to�n v?i model d�ng chung |
 
+## typography — học từ project: 10 preset Olaf Motion (L3, dựng lại trùng 100 % pixel)
+
+Skill đi kèm: [agent-skills/text-preset-study-and-rebuild](../agent-skills/text-preset-study-and-rebuild/SKILL.md) · expression đầy đủ: [references](../research/2026-12-11/director/2026-12-11_cycle02-director-olaf-rebuild/references/)
+
+| Thẻ | Loại | Mức |
+|---|---|---|
+| [typography.olaf-text-preset-system](cards/typography/typography.olaf-text-preset-system.md) | universal | L3 |
+| [typography.olaf-apple-slide](cards/typography/typography.olaf-apple-slide.md) | creator-specific | L3 |
+| [typography.olaf-pop-squash](cards/typography/typography.olaf-pop-squash.md) | creator-specific | L3 |
+| [typography.olaf-focus-in](cards/typography/typography.olaf-focus-in.md) | creator-specific | L3 |
+| [typography.olaf-shimmer-sweep](cards/typography/typography.olaf-shimmer-sweep.md) | creator-specific | L3 |
+| [typography.olaf-gravity-drop](cards/typography/typography.olaf-gravity-drop.md) | creator-specific | L3 |
+| [typography.olaf-3d-flip](cards/typography/typography.olaf-3d-flip.md) | creator-specific | L3 |
+| [typography.olaf-keyword-highlight](cards/typography/typography.olaf-keyword-highlight.md) | creator-specific | L3 |
+| [typography.olaf-wave-loop](cards/typography/typography.olaf-wave-loop.md) | creator-specific | L3 |
+| [typography.olaf-gradient-flow](cards/typography/typography.olaf-gradient-flow.md) | creator-specific | L3 |
+| [typography.olaf-stretch-slide](cards/typography/typography.olaf-stretch-slide.md) | creator-specific | L3 |
+
 ## Nghiên cứu quan sát (trước khi có chuẩn thẻ)
 
 | Ngày | Bài | Mức | Ghi chú |

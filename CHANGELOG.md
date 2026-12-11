@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 14:40 — Phiên dựng lại 01: 10 preset chữ Olaf (Việt duyệt)
+
+- Director dựng lại 10 preset Olaf Motion từ project trống trong After Effects của Việt (Surehand HTTP), chữ "Việt Mỏi Lưng", font SFUFuturaVML-Regular: 10/10 trùng 100 % pixel ở 12 thời điểm.
+- Thêm 11 thẻ L3 (typography.olaf-*), 95 luật, 20 ví dụ; reference expression đầy đủ cho từng preset.
+- Thêm skill agent `text-preset-study-and-rebuild` (SKILL.md + script dump / spec / rebuild / gọi MCP HTTP + 10 file .ffx gốc — quà Olaf tặng Việt để dạy).
+- Corpus: 92 thẻ, 455 luật, 226 ví dụ, 0 lỗi.
+
 ## 2026-12-11 — Corpus cho AI editing agent (Việt duyệt 12:38)
 
 - Đổi mục đích repo: dữ liệu để AI học edit (train editing agent của Việt). Repo private.

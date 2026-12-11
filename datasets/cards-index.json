@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T04:08:51+07:00",
+    "generated_at": "2026-12-11T14:36:59+07:00",
     "root": "C:/Users/V2-M4/RND-EDITING",
     "glob": "2026-12-11_cycle02-*",
     "submissions": [
@@ -11,6 +11,15 @@
         "cards": 14,
         "rules": 49,
         "examples": 35,
+        "status": "submitted"
+      },
+      {
+        "lab": "director",
+        "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+        "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild",
+        "cards": 11,
+        "rules": 95,
+        "examples": 20,
         "status": "submitted"
       },
       {
@@ -60,18 +69,18 @@
       }
     ],
     "totals": {
-      "cards": 81,
-      "cards_valid": 81,
-      "rules": 360,
-      "examples": 206,
+      "cards": 92,
+      "cards_valid": 92,
+      "rules": 455,
+      "examples": 226,
       "errors": 0,
-      "warnings": 11
+      "warnings": 12
     },
     "evidence_histogram": {
       "L0": 1,
       "L1": 36,
       "L2": 35,
-      "L3": 9,
+      "L3": 20,
       "L4": 0
     }
   },
@@ -6434,6 +6443,909 @@
       "issues": [
         "WARN W-VAGUE-WORDS: Từ mơ hồ (thay bằng số/điều kiện nếu không phải trích dẫn): đẹp"
       ]
+    },
+    {
+      "id": "typography.olaf-3d-flip",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-3d-flip.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-3d-flip.md",
+      "sha256": "f21148a0a2cc00245a3ba91ce7656d621885001c12ef756625448d89d29700e8",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Ký tự lật quanh trục X từ -100° về 0, tối dần khi chưa lật và mờ nhòe — chiều sâu 3D nhẹ. Dùng cho tiêu đề chuyển cảnh.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-3d-flip",
+        "title": "Olaf 3D Flip — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf 3D Flip.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf 3D Flip.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_3D Flip)",
+          "mindset": "Ký tự lật quanh trục X từ -100° về 0, tối dần khi chưa lật và mờ nhòe — chiều sâu 3D nhẹ. Dùng cho tiêu đề chuyển cảnh."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-apple-slide",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-apple-slide.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-apple-slide.md",
+      "sha256": "d8e64492d17a594369975fa4c2094947059bb594b1179224508a029cee08c3fa",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Chữ trượt ngang rất ngắn (40 px) + mờ dần nét + 3 lớp màu pastel lướt qua rồi về trắng — cảm giác 'Apple keynote': sang, nhẹ, không phô. Dùng cho tiêu đề sạch, thương hiệu tối giản.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-apple-slide",
+        "title": "Olaf Apple Slide — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Apple Slide.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Apple Slide.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Apple Slide)",
+          "mindset": "Chữ trượt ngang rất ngắn (40 px) + mờ dần nét + 3 lớp màu pastel lướt qua rồi về trắng — cảm giác 'Apple keynote': sang, nhẹ, không phô. Dùng cho tiêu đề sạch, thương hiệu tối giản."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-focus-in",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-focus-in.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-focus-in.md",
+      "sha256": "9cb0b8dd89e7bc0a145710519e563365dd3a083240a03958b07f92a6bdbead83",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Chữ hiện từ mờ nhòe vào nét (rack focus bằng chữ) — dẫn mắt chậm, trang trọng. Dùng cho câu mở đầu điện ảnh, câu trích.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-focus-in",
+        "title": "Olaf Focus In — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Focus In.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Focus In.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Focus In)",
+          "mindset": "Chữ hiện từ mờ nhòe vào nét (rack focus bằng chữ) — dẫn mắt chậm, trang trọng. Dùng cho câu mở đầu điện ảnh, câu trích."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-gradient-flow",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-gradient-flow.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-gradient-flow.md",
+      "sha256": "152e95b1280d15f41771032421a9166fd7866c8065cfde9a7e92e0957f47fe7f",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Chữ hiện từng ký tự, sau đó gradient 4 màu xoay quanh tâm chữ liên tục — sống động, trẻ. Dùng cho tiêu đề cần màu thương hiệu chuyển động.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-gradient-flow",
+        "title": "Olaf Gradient Flow — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Gradient Flow.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Gradient Flow.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Gradient Flow)",
+          "mindset": "Chữ hiện từng ký tự, sau đó gradient 4 màu xoay quanh tâm chữ liên tục — sống động, trẻ. Dùng cho tiêu đề cần màu thương hiệu chuyển động."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-gravity-drop",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-gravity-drop.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-gravity-drop.md",
+      "sha256": "77bb42a9a2ccad55bc7ea4ded060bfda2979219769503cdc44882a49a62aa00c",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Ký tự rơi xuống có trọng lực và nảy khi chạm — cảm giác vật lý, vui. Dùng cho từ khoá cần 'đập' xuống.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-gravity-drop",
+        "title": "Olaf Gravity Drop — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Gravity Drop.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Gravity Drop.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Gravity Drop)",
+          "mindset": "Ký tự rơi xuống có trọng lực và nảy khi chạm — cảm giác vật lý, vui. Dùng cho từ khoá cần 'đập' xuống."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-keyword-highlight",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-keyword-highlight.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-keyword-highlight.md",
+      "sha256": "097cb870e9b5b48691d1e6f1e72f65f9e658d603c2cba1ce9569894c487d014f",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Cả câu hiện lên, rồi sau 24 frame từ khoá được nhấc lên, phóng 106 %, đổi màu nhấn + glow, các từ khác tối đi 55 % — dẫn mắt vào đúng từ quan trọng. Dùng cho caption có 1–2 từ khoá.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-keyword-highlight",
+        "title": "Olaf Keyword Highlight — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Keyword Highlight.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Keyword Highlight.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Keyword Highlight)",
+          "mindset": "Cả câu hiện lên, rồi sau 24 frame từ khoá được nhấc lên, phóng 106 %, đổi màu nhấn + glow, các từ khác tối đi 55 % — dẫn mắt vào đúng từ quan trọng. Dùng cho caption có 1–2 từ khoá."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-pop-squash",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-pop-squash.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-pop-squash.md",
+      "sha256": "8f94926d80e05455470ba3cb4a51c2e020ab2bcda4834529be0bbedbeb633ff2",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Ký tự bật lên có squash & stretch (nén rồi giãn) và nảy — vui, có lực. Dùng cho hook năng lượng cao, chữ ngắn.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-pop-squash",
+        "title": "Olaf Pop Squash — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Pop Squash.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Pop Squash.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Pop Squash)",
+          "mindset": "Ký tự bật lên có squash & stretch (nén rồi giãn) và nảy — vui, có lực. Dùng cho hook năng lượng cao, chữ ngắn."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-shimmer-sweep",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-shimmer-sweep.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-shimmer-sweep.md",
+      "sha256": "572c655a5dd1946872ac65d9998ae5873bd7f1a42bc989088763387559287d8b",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Một vệt sáng quét qua chữ sau khi chữ đã hiện — nhấn 'cao cấp' mà không cần đổi bố cục. Dùng cho tên thương hiệu, giá trị chính.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-shimmer-sweep",
+        "title": "Olaf Shimmer Sweep — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Shimmer Sweep.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Shimmer Sweep.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Shimmer Sweep)",
+          "mindset": "Một vệt sáng quét qua chữ sau khi chữ đã hiện — nhấn 'cao cấp' mà không cần đổi bố cục. Dùng cho tên thương hiệu, giá trị chính."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-stretch-slide",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-stretch-slide.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-stretch-slide.md",
+      "sha256": "90829e39464bca6109ee0374ef4cb32d8c047ac4ebd2205a5c8ee285865b2f59",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Ký tự lao vào từ phải 300 px, bị kéo giãn ngang 340 % và nhòe theo chiều ngang rồi co về — tốc độ, mạnh. Dùng cho chuyển cảnh nhanh, tên chương.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-stretch-slide",
+        "title": "Olaf Stretch Slide — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Stretch Slide.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Stretch Slide.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Stretch Slide)",
+          "mindset": "Ký tự lao vào từ phải 300 px, bị kéo giãn ngang 340 % và nhòe theo chiều ngang rồi co về — tốc độ, mạnh. Dùng cho chuyển cảnh nhanh, tên chương."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
+    },
+    {
+      "id": "typography.olaf-text-preset-system",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-text-preset-system.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-text-preset-system.md",
+      "sha256": "d24c6d50a840ce867bfc1b1807c3f082ee9c5e35e3b835a289d571a5c50e2f96",
+      "valid": true,
+      "errors": 0,
+      "warnings": 1,
+      "summary": "Mỗi preset = animator giữ trạng thái \"chưa vào\" (lệch vị trí / mờ / nhòe / xoay / đổi màu) + Expression Selector tính lượng áp dụng theo frame, có stagger theo chỉ số ký tự, đường cong expo-out / cubic-out / back-out, và phần ra tính từ Out point.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-text-preset-system",
+        "title": "Hệ preset chữ bằng Expression Selector điều khiển theo frame (Olaf Motion)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "advanced",
+        "evidence_level": "L3",
+        "rule_type": "universal",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "frame-based-timing",
+          "stagger",
+          "easing"
+        ],
+        "applies_to": [
+          "title",
+          "caption",
+          "short-form-9x16",
+          "youtube-16x9"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "reusable-text-preset"
+        ],
+        "related": [
+          "typography.olaf-apple-slide",
+          "typography.olaf-pop-squash",
+          "typography.olaf-focus-in",
+          "typography.olaf-shimmer-sweep",
+          "typography.olaf-gravity-drop",
+          "typography.olaf-3d-flip",
+          "typography.olaf-keyword-highlight",
+          "typography.olaf-wave-loop",
+          "typography.olaf-gradient-flow",
+          "typography.olaf-stretch-slide"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip",
+            "title": "Olaf Motion Free Text Presets (10 .ffx)",
+            "accessed": "2026-12-11",
+            "supports": "toàn bộ cấu trúc"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "10 preset .ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "áp từng .ffx lên text layer → đọc ngược mọi animator, selector, expression, effect"
+          ],
+          "rebuild": "comp REBUILD_* trong 2026-12-11_olaf-rebuild_viet-moi-lung.aep",
+          "mindset": "Tách 'thời gian' khỏi 'hình dạng': mọi preset dùng chung một khối thời gian tính bằng frame (thời lượng, stagger, delay, exit) đặt trong Expression Selector; animator chỉ chứa trạng thái lúc chưa hiện. Nhờ vậy 1 slider đổi nhịp cho cả preset và preset dùng được cho mọi đoạn chữ."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": [
+        "WARN W-EXAMPLE-COUNT: examples có ~1 mục (CARD_SCHEMA: 2–5)"
+      ]
+    },
+    {
+      "id": "typography.olaf-wave-loop",
+      "lab_folder": "director",
+      "submission": "2026-12-11_cycle02-director-olaf-rebuild",
+      "file": "typography.olaf-wave-loop.md",
+      "path": "C:/Users/V2-M4/RND-EDITING\\director\\research\\2026-12-11_cycle02-director-olaf-rebuild\\cards\\typography.olaf-wave-loop.md",
+      "sha256": "7f611fbfca6f14d860520f7889a518cf0c941ceeb9a4f3abbed6e6c055a06c0f",
+      "valid": true,
+      "errors": 0,
+      "warnings": 0,
+      "summary": "Ký tự nhấp nhô theo sóng sin liên tục, đỉnh sóng đổi màu — chuyển động nền vui, không có điểm kết. Dùng cho chữ đứng lâu trên màn hình.",
+      "sections_present": [
+        "summary",
+        "when_to_use",
+        "when_not_to_use",
+        "parameters",
+        "steps",
+        "qc_checks",
+        "failure_modes",
+        "examples",
+        "observed_vs_inferred"
+      ],
+      "frontmatter": {
+        "id": "typography.olaf-wave-loop",
+        "title": "Olaf Wave Loop — text preset (dựng lại từ project trống)",
+        "category": "typography",
+        "lab": "THE DIRECTOR",
+        "version": 1,
+        "date": "2026-12-11",
+        "software": [
+          "after-effects-2027"
+        ],
+        "difficulty": "intermediate",
+        "evidence_level": "L3",
+        "rule_type": "creator-specific",
+        "tags": [
+          "text-animator",
+          "expression-selector",
+          "text-preset",
+          "olaf-motion"
+        ],
+        "applies_to": [
+          "short-form-9x16",
+          "youtube-16x9",
+          "saas-promo",
+          "title"
+        ],
+        "inputs": [
+          "text-layer"
+        ],
+        "outputs": [
+          "animated-text-layer"
+        ],
+        "related": [
+          "typography.olaf-text-preset-system"
+        ],
+        "sources": [
+          {
+            "url": "local: D:/TÀI LIỆU AEP/Olaf-Motion-Free-Text-Presets.zip (Olaf Wave Loop.ffx)",
+            "title": "Olaf Motion Free Text Presets",
+            "accessed": "2026-12-11",
+            "supports": "cấu trúc animator, selector, expression, thông số"
+          }
+        ],
+        "learning": {
+          "stage": 3,
+          "ref": [
+            "Olaf Wave Loop.ffx do Việt cung cấp"
+          ],
+          "project_source": [
+            "file .ffx gốc, áp lên text layer rồi đọc ngược toàn bộ cấu trúc"
+          ],
+          "rebuild": "D:/r&d OpenClaw/EDITING LAB/07_DIRECTOR/2026-12-11_rebuild-session-01/02_projects/2026-12-11_olaf-rebuild_viet-moi-lung.aep (comp REBUILD_Wave Loop)",
+          "mindset": "Ký tự nhấp nhô theo sóng sin liên tục, đỉnh sóng đổi màu — chuyển động nền vui, không có điểm kết. Dùng cho chữ đứng lâu trên màn hình."
+        },
+        "param_sources": {
+          "all": "project"
+        }
+      },
+      "issues": []
     },
     {
       "id": "typography.random-flicker-reveal",

@@ -1,0 +1,104 @@
+# Olaf Stretch Slide — cấu trúc đầy đủ (đọc từ preset gốc, 2026-12-11)
+
+Dùng file này để AI dựng lại preset từ project trống. Thứ tự: (1) tạo text layer, (2) thêm effect điều khiển đúng tên, (3) với mỗi animator: thêm thuộc tính, thêm **Expression Selector**, dán expression Amount, đặt giá trị / expression của thuộc tính.
+
+## Layer
+
+- 3D layer: false
+- Source Text: tracking -52, justification 7415 (7415 = center)
+- More Options › Grouping Alignment (`ADBE Text Anchor Point Align`) = [0, -50]
+
+## Effect điều khiển (layer › Effects)
+
+| Tên effect | matchName | Thuộc tính đã đổi |
+|---|---|---|
+| TA Duration | `ADBE Slider Control` | Slider=14 |
+| TA Stagger | `ADBE Slider Control` | Slider=1.1 |
+| TA Delay | `ADBE Slider Control` | mặc định (0 / tắt) |
+| TA Exit | `ADBE Slider Control` | Slider=10 |
+| TA Reverse Order | `ADBE Checkbox Control` | mặc định (0 / tắt) |
+| TA Slide | `ADBE Slider Control` | Slider=300 |
+| TA Stretch | `ADBE Slider Control` | Slider=340 |
+| TA Blur | `ADBE Slider Control` | Slider=10 |
+
+## Text Animators (2)
+
+### 1. Stretch
+
+Selector: **Expression Selector** (`ADBE Text Expressible Selector`)
+
+Amount expression (`ADBE Text Expressible Amount`):
+
+```js
+var fd = thisComp.frameDuration;
+var du = Math.max(effect("TA Duration")(1).value, 0.001);
+var sg = effect("TA Stagger")(1).value;
+var dl = effect("TA Delay")(1).value;
+var ex = effect("TA Exit")(1).value;
+var rv = effect("TA Reverse Order")(1).value;
+var idx = rv ? Math.max(textTotal - textIndex, 0) : (textIndex - 1);
+var t = (time - inPoint) / fd - dl - idx * sg;
+function cl(x){ return Math.min(Math.max(x, 0), 1); }
+function eo(p){ p = cl(p); return (1 - Math.pow(2, -10 * p)) / (1 - Math.pow(2, -10)); }
+function co(p){ p = cl(p); return 1 - Math.pow(1 - p, 3); }
+function bo(p, s){ p = cl(p) - 1; return p * p * ((s + 1) * p + s) + 1; }
+var q = ex > 0 ? cl(((time - outPoint) / fd + ex - (textTotal - 1 - idx) * sg * 0.5) / Math.max(ex * 0.6, 1)) : 0;
+selectorValue * Math.max(1 - eo(t / du), q);
+```
+
+
+Thuộc tính (giá trị = trạng thái khi selector = 100 %):
+
+| Thuộc tính | matchName | Giá trị | Expression |
+|---|---|---|---|
+| Position | `ADBE Text Position 3D` | [300, 0, 0] | có (xem dưới) |
+| Scale | `ADBE Text Scale 3D` | [340, 100, 100] | có (xem dưới) |
+| Blur | `ADBE Text Blur` | [10, 0] | có (xem dưới) |
+
+Position expression:
+
+```js
+[effect("TA Slide")(1).value, 0, 0]
+```
+
+Scale expression:
+
+```js
+[effect("TA Stretch")(1).value, 100, 100]
+```
+
+Blur expression:
+
+```js
+[effect("TA Blur")(1).value, 0]
+```
+
+### 2. Stretch Fade
+
+Selector: **Expression Selector** (`ADBE Text Expressible Selector`)
+
+Amount expression (`ADBE Text Expressible Amount`):
+
+```js
+var fd = thisComp.frameDuration;
+var du = Math.max(effect("TA Duration")(1).value, 0.001);
+var sg = effect("TA Stagger")(1).value;
+var dl = effect("TA Delay")(1).value;
+var ex = effect("TA Exit")(1).value;
+var rv = effect("TA Reverse Order")(1).value;
+var idx = rv ? Math.max(textTotal - textIndex, 0) : (textIndex - 1);
+var t = (time - inPoint) / fd - dl - idx * sg;
+function cl(x){ return Math.min(Math.max(x, 0), 1); }
+function eo(p){ p = cl(p); return (1 - Math.pow(2, -10 * p)) / (1 - Math.pow(2, -10)); }
+function co(p){ p = cl(p); return 1 - Math.pow(1 - p, 3); }
+function bo(p, s){ p = cl(p) - 1; return p * p * ((s + 1) * p + s) + 1; }
+var q = ex > 0 ? cl(((time - outPoint) / fd + ex - (textTotal - 1 - idx) * sg * 0.5) / Math.max(ex * 0.6, 1)) : 0;
+selectorValue * Math.max(1 - cl(t / du * 3), q);
+```
+
+
+Thuộc tính (giá trị = trạng thái khi selector = 100 %):
+
+| Thuộc tính | matchName | Giá trị | Expression |
+|---|---|---|---|
+| Opacity | `ADBE Text Opacity` | 0 |  |

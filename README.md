@@ -8,14 +8,18 @@
 **Luôn học từ MINDSET và PROJECT, không học qua hình ảnh.** Với mỗi ref: xem khung hình 1 lượt → học project thật (After Effects / Premiere / template, preset) → dựng lại từ project trống 1 lượt → ghi nhớ thành thẻ kèm mindset → áp dụng vào dự án thật của Việt.
 Chi tiết: [docs/LEARNING_MINDSET.md](docs/LEARNING_MINDSET.md).
 
+## Bài học mẫu (làm theo cái này trước)
+
+**10 preset chữ Olaf Motion → "Việt Mỏi Lưng"** — ví dụ đầy đủ của tư duy học: xem ref → đọc ngược project → dựng lại từ project trống → so khớp pixel (10/10 trùng) → ghi thẻ. Bắt đầu từ [agent-skills/text-preset-study-and-rebuild/SKILL.md](agent-skills/text-preset-study-and-rebuild/SKILL.md).
+
 ## Agent dùng repo này thế nào
 
 | Thư mục | Dùng để |
 |---|---|
-| [`agent-skills/`](agent-skills/) | Skill agent nạp thẳng (SKILL.md + scripts). Hiện có bản nháp: rough-cut-from-transcript, caption-style-house |
-| [`knowledge/cards/`](knowledge/INDEX.md) | **81 thẻ kỹ thuật** (cut, story, typography, motion, sound, trend, workflow) — mỗi thẻ 1 kỹ thuật, frontmatter chuẩn, khi nào dùng / không dùng, thông số có đơn vị, các bước, cách tự kiểm |
-| [`rules/`](rules/) | **360 luật nguyên tử** (YAML) + luật gốc về cách học — dùng cho planner / validator |
-| [`datasets/`](datasets/) | `cards.all.jsonl` (mỗi thẻ 1 dòng, cho RAG/train), `examples.all.jsonl` (**206 ví dụ** tình huống → quyết định → lý do), `cards-index.json` |
+| [`agent-skills/`](agent-skills/) | Skill agent nạp thẳng (SKILL.md + scripts). Có: **text-preset-study-and-rebuild** (đã chạy thật, kèm script + 10 preset Olaf), bản nháp rough-cut-from-transcript, caption-style-house |
+| [`knowledge/cards/`](knowledge/INDEX.md) | **92 thẻ kỹ thuật** (cut, story, typography, motion, sound, trend, workflow) — mỗi thẻ 1 kỹ thuật, frontmatter chuẩn, khi nào dùng / không dùng, thông số có đơn vị, các bước, cách tự kiểm |
+| [`rules/`](rules/) | **455 luật nguyên tử** (YAML) + luật gốc về cách học — dùng cho planner / validator |
+| [`datasets/`](datasets/) | `cards.all.jsonl` (mỗi thẻ 1 dòng, cho RAG/train), `examples.all.jsonl` (**226 ví dụ** tình huống → quyết định → lý do), `cards-index.json` |
 | [`taste/`](taste/README.md) | Gu riêng của Việt (thẻ loại owner-preference) — tách khỏi nguyên tắc chung |
 | [`evals/`](evals/README.md) | Bài kiểm agent (đang xây) |
 | [`tools/`](tools/) | Công cụ đã chạy thử: build_corpus (kiểm + biên dịch corpus), shot_lengths (đo nhịp cắt), whisper_words, rough_cut, vi-font-check, safe-box |

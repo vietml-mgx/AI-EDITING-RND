@@ -1,4 +1,4 @@
-# rules.all.yaml — hợp nhất từ 6 bài nộp (2026-12-11_cycle02-*); sinh bởi build_corpus.py lúc 2026-12-11T04:08:51+07:00.
+# rules.all.yaml — hợp nhất từ 7 bài nộp (2026-12-11_cycle02-*); sinh bởi build_corpus.py lúc 2026-12-11T14:36:59+07:00.
 # KHÔNG sửa tay; sửa rules.yaml của lab rồi chạy lại.
 - id: cut.anchor_text.change_offset_from_cut_min_frames
   value: 1
@@ -543,6 +543,956 @@
   card: story.first-3s-information-control
   _lab: cut-lab
   _origin: 2026-12-11_cycle02-story-cards/rules.yaml#42
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_angle
+  value: -100
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#49
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_blur
+  value: 6
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#52
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#46
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_duration
+  value: 18
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#44
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#47
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#48
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_rise
+  value: 30
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#50
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_shade
+  value: 60
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#51
+  _card_exists: true
+- id: typography.olaf-3d-flip.ta_stagger
+  value: 1.5
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#45
+  _card_exists: true
+- id: typography.olaf-3d-flip.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf 3D Flip.ffx
+  card: typography.olaf-3d-flip
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#53
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_blur
+  value: 20
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#3
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_color
+  value: 1
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#6
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#0
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_duration
+  value: 9
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#2
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_exit
+  value: 2
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#5
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_from_right
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#7
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_slide
+  value: 40
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#4
+  _card_exists: true
+- id: typography.olaf-apple-slide.ta_stagger
+  value: 0.6
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#1
+  _card_exists: true
+- id: typography.olaf-apple-slide.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Apple Slide.ffx
+  card: typography.olaf-apple-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#8
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_blur
+  value: 18
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#22
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#19
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_duration
+  value: 20
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#17
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#20
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#21
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_scale
+  value: 120
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#23
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_stagger
+  value: 4
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#18
+  _card_exists: true
+- id: typography.olaf-focus-in.ta_tracking
+  value: 350
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#24
+  _card_exists: true
+- id: typography.olaf-focus-in.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Focus In.ffx
+  card: typography.olaf-focus-in
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#25
+  _card_exists: true
+- id: typography.olaf-gradient-flow.4_color_gradient
+  value: 0
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#82
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#77
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_duration
+  value: 18
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#75
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#78
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#79
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_rise
+  value: 40
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#81
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_speed
+  value: 90
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#80
+  _card_exists: true
+- id: typography.olaf-gradient-flow.ta_stagger
+  value: 1.2
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#76
+  _card_exists: true
+- id: typography.olaf-gradient-flow.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gradient Flow.ffx
+  card: typography.olaf-gradient-flow
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#83
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_bounce_damping
+  value: 6
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#38
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_bounce_height
+  value: 110
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#36
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_bounce_speed
+  value: 7
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#37
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#34
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_drop_height
+  value: 600
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#35
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_exit
+  value: 12
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#41
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_fall
+  value: 11
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#32
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#42
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_spin
+  value: 18
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#39
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_squash
+  value: 22
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#40
+  _card_exists: true
+- id: typography.olaf-gravity-drop.ta_stagger
+  value: 1.6
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#33
+  _card_exists: true
+- id: typography.olaf-gravity-drop.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Gravity Drop.ffx
+  card: typography.olaf-gravity-drop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#43
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.keyword_glow
+  value: 1
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#68
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#63
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_dim_others
+  value: 55
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#56
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_duration
+  value: 16
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#61
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#64
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_glow_intensity
+  value: 1.2
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#66
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_glow_radius
+  value: 40
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#67
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_highlight_delay
+  value: 24
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#59
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_highlight_duration
+  value: 14
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#60
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_keyword_scale
+  value: 106
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#58
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_lift
+  value: 10
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#57
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#65
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_stagger
+  value: 3
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#62
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_word_
+  value: 4
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#54
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.ta_word_count
+  value: 2
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#55
+  _card_exists: true
+- id: typography.olaf-keyword-highlight.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Keyword Highlight.ffx
+  card: typography.olaf-keyword-highlight
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#69
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_bounce
+  value: 2.6
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#14
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#11
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_duration
+  value: 16
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#9
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#12
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#13
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_rise
+  value: 40
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#15
+  _card_exists: true
+- id: typography.olaf-pop-squash.ta_stagger
+  value: 1.4
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#10
+  _card_exists: true
+- id: typography.olaf-pop-squash.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Pop Squash.ffx
+  card: typography.olaf-pop-squash
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#16
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.ta_band_width
+  value: 4
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#28
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.ta_fade_in
+  value: 10
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#30
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.ta_lift
+  value: 103
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#29
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.ta_pause
+  value: 24
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#27
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.ta_sweep_duration
+  value: 36
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#26
+  _card_exists: true
+- id: typography.olaf-shimmer-sweep.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Shimmer Sweep.ffx
+  card: typography.olaf-shimmer-sweep
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#31
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_blur
+  value: 10
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#91
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_delay
+  value: 0
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#86
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_duration
+  value: 14
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#84
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_exit
+  value: 10
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#87
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_reverse_order
+  value: 0
+  unit: boolean
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#88
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_slide
+  value: 300
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#89
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_stagger
+  value: 1.1
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#85
+  _card_exists: true
+- id: typography.olaf-stretch-slide.ta_stretch
+  value: 340
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#90
+  _card_exists: true
+- id: typography.olaf-stretch-slide.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Stretch Slide.ffx
+  card: typography.olaf-stretch-slide
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#92
+  _card_exists: true
+- id: typography.olaf-text-preset-system.exit_stagger_ratio
+  value: 0.5
+  unit: ratio-of-enter-stagger
+  rule_type: creator-specific
+  evidence_level: L3
+  source: '10 preset Olaf: q dùng sg*0.5, ký tự cuối ra trước'
+  card: typography.olaf-text-preset-system
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#94
+  _card_exists: true
+- id: typography.olaf-text-preset-system.timing_unit
+  value: frame
+  unit: unit
+  rule_type: universal
+  evidence_level: L3
+  source: 10 preset Olaf, khối thời gian chung
+  card: typography.olaf-text-preset-system
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#93
+  _card_exists: true
+- id: typography.olaf-wave-loop.ta_amplitude
+  value: 20
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Wave Loop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-wave-loop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#70
+  _card_exists: true
+- id: typography.olaf-wave-loop.ta_fade_in
+  value: 10
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Wave Loop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-wave-loop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#73
+  _card_exists: true
+- id: typography.olaf-wave-loop.ta_phase
+  value: 0.45
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Wave Loop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-wave-loop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#72
+  _card_exists: true
+- id: typography.olaf-wave-loop.ta_speed
+  value: 0.7
+  unit: slider
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Wave Loop.ffx (quà Olaf tặng Việt), dựng lại 2026-12-11
+  card: typography.olaf-wave-loop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#71
+  _card_exists: true
+- id: typography.olaf-wave-loop.tracking
+  value: -52
+  unit: ae-tracking
+  rule_type: creator-specific
+  evidence_level: L3
+  source: Olaf Motion preset Olaf Wave Loop.ffx
+  card: typography.olaf-wave-loop
+  _lab: director
+  _origin: 2026-12-11_cycle02-director-olaf-rebuild/rules.yaml#74
   _card_exists: true
 - id: motion.apple.card_morph_fr
   value: 12
