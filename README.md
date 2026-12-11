@@ -1,50 +1,62 @@
-# AI-EDITING-RND
+<div align="center">
 
-> **Mục đích duy nhất:** dữ liệu để **AI học edit** — Việt dùng repo này để train editing agent của mình.
-> Repo **private**. Nội dung do đội 7 agent R&D (OpenClaw) tạo, THE DIRECTOR duyệt, Việt duyệt trước khi push.
+# Editor Thời Đại Mới — AI Editing R&D
 
-## Tư duy học (đọc trước tiên)
+**Học liệu độc quyền của khóa _Editor Thời Đại Mới_ · by Việt Mỏi Lưng × MagentX**
 
-**Luôn học từ MINDSET và PROJECT, không học qua hình ảnh.** Với mỗi ref: xem khung hình 1 lượt → học project thật (After Effects / Premiere / template, preset) → dựng lại từ project trống 1 lượt → ghi nhớ thành thẻ kèm mindset → áp dụng vào dự án thật của Việt.
-Chi tiết: [docs/LEARNING_MINDSET.md](docs/LEARNING_MINDSET.md).
+<img src="assets/showcase/hero.gif" width="820" alt="Editor Thời Đại Mới"/>
 
-## Bài học mẫu (làm theo cái này trước)
+</div>
 
-**10 preset chữ Olaf Motion → "Việt Mỏi Lưng"** — ví dụ đầy đủ của tư duy học: xem ref → đọc ngược project → dựng lại từ project trống → so khớp pixel (10/10 trùng) → ghi thẻ. Bắt đầu từ [agent-skills/text-preset-study-and-rebuild/SKILL.md](agent-skills/text-preset-study-and-rebuild/SKILL.md).
+## Về học liệu này
 
-## Agent dùng repo này thế nào
+Toàn bộ tài liệu trong repo do **Việt (Việt Mỏi Lưng)** trực tiếp nghiên cứu và phát triển — chắt lọc từ những editor, motion designer và sound designer giỏi nhất thế giới, kiểm chứng lại bằng project thật, rồi đóng gói thành phương pháp **tốt nhất cho học viên**.
 
-| Thư mục | Dùng để |
+Triết lý học: **học từ tư duy và project, không học qua hình ảnh.** Mỗi kỹ thuật đều được xem ref, mổ xẻ project gốc, dựng lại từ project trống, kiểm chứng — rồi mới đưa vào khóa học.
+
+## Phòng R&D: đội AI Editing Agent
+
+<div align="center"><img src="assets/showcase/team.gif" width="820" alt="AI Editing Agent — 7 phòng ban"/></div>
+
+| Phòng ban | Chuyên môn |
 |---|---|
-| [`agent-skills/`](agent-skills/) | Skill agent nạp thẳng (SKILL.md + scripts). Có: **text-preset-study-and-rebuild** (đã chạy thật, kèm script + 10 preset Olaf), bản nháp rough-cut-from-transcript, caption-style-house |
-| [`knowledge/cards/`](knowledge/INDEX.md) | **92 thẻ kỹ thuật** (cut, story, typography, motion, sound, trend, workflow) — mỗi thẻ 1 kỹ thuật, frontmatter chuẩn, khi nào dùng / không dùng, thông số có đơn vị, các bước, cách tự kiểm |
-| [`rules/`](rules/) | **455 luật nguyên tử** (YAML) + luật gốc về cách học — dùng cho planner / validator |
-| [`datasets/`](datasets/) | `cards.all.jsonl` (mỗi thẻ 1 dòng, cho RAG/train), `examples.all.jsonl` (**226 ví dụ** tình huống → quyết định → lý do), `cards-index.json` |
-| [`taste/`](taste/README.md) | Gu riêng của Việt (thẻ loại owner-preference) — tách khỏi nguyên tắc chung |
-| [`evals/`](evals/README.md) | Bài kiểm agent (đang xây) |
-| [`tools/`](tools/) | Công cụ đã chạy thử: build_corpus (kiểm + biên dịch corpus), shot_lengths (đo nhịp cắt), whisper_words, rough_cut, vi-font-check, safe-box |
-| [`owner-kb/`](owner-kb/) | Kho kiến thức gốc của Việt (D:\claude + D:\EDITOR-THOIDAIMOI), đã lọc phần riêng tư và tài sản có license |
-| [`repos/`](repos/README.md) | 32 repo bên thứ ba dạng **git submodule** (chỉ con trỏ, giữ license gốc) |
-| [`research/`](research/) | Bài nghiên cứu gốc của từng lab (để truy nguồn) |
-| [`reports/`](reports/) | Báo cáo tổng hợp + QC từng vòng |
-| [`docs/`](docs/) | LAB_STANDARD, CARD_SCHEMA, LEARNING_MINDSET, OWNER_KNOWLEDGE_MAP |
-| [`labs/`](labs/) | Định nghĩa 7 agent (AGENTS.md, SOUL.md) |
-| `vault/` | 🔒 Memory / error log / feedback log của Việt — **mã hoá age**, chỉ Việt giải mã được |
+| **THE DIRECTOR** | Điều phối, duyệt chất lượng, dựng lại kỹ thuật trên project thật, báo cáo cho Việt |
+| **TYPE LAB** | Typography, kinetic type, caption |
+| **MOTION LAB** | SaaS / UI motion, motion graphics 2D / 3D |
+| **CUT LAB** | Visual storytelling, nhịp cắt, cấu trúc |
+| **SOUND LAB** | Sound design, nhạc, loudness |
+| **RADAR** | Săn xu hướng, creator, nguồn tham khảo |
+| **PIPELINE** | Workflow, automation, công cụ |
 
-Lấy cả repo kèm submodule: `git clone --recurse-submodules --shallow-submodules <url>` (nặng, ≈ 1,5 GB) hoặc chỉ lấy repo cần: `git submodule update --init --depth 1 repos/<tên>`.
+Mọi kết quả đi qua quy trình 7 bước *Discover → Collect → Analyze → Replicate → Document → Report → Publish*, có kiểm chứng nhiều lớp và **Việt duyệt trước khi công bố**.
 
-## Mức bằng chứng
+## Kết quả đã đạt
 
-L0 giả thuyết · L1 một nguồn · L2 ≥ 2 nguồn độc lập khớp · L3 đã dựng lại / đo thật · L4 đã dùng trong dự án thật của Việt và được chấp nhận. Agent **không** được coi L0–L1 là chân lý.
+<div align="center"><img src="assets/showcase/results.gif" width="820" alt="Kết quả R&D"/></div>
 
-## Đội lab
+- **92** thẻ kỹ thuật editing chuẩn hoá cho AI và học viên — kiểm tự động, 0 lỗi
+- **455** luật dựng có mức bằng chứng · **226** tình huống → quyết định
+- **10 / 10** preset chữ chuyên nghiệp được dựng lại từ project trống, **trùng 100 % pixel** với bản gốc
+- Hệ thống AI tự nghiên cứu theo chu kỳ, tự kiểm chất lượng, tự dựng thử trên After Effects
 
-THE DIRECTOR · TYPE LAB · MOTION LAB · CUT LAB (visual storytelling) · SOUND LAB · RADAR · PIPELINE ENGINEER — quy trình 7 bước DISCOVER → COLLECT → ANALYZE → REPLICATE → DOCUMENT → REPORT → PUBLISH ([docs/LAB_STANDARD.md](docs/LAB_STANDARD.md)).
+## Các đầu mục
 
-## Không có trong repo
+- Visual storytelling & nhịp cắt
+- Typography & caption
+- Motion graphics & SaaS / UI motion
+- Sound design & âm nhạc
+- Xu hướng & creator
+- Workflow & AI automation
+- Kho kiến thức và gu dựng của Việt
+- Skill cho AI editing agent
 
-Template / preset / font / SFX có license (Envato, Mixkit…), ảnh cắt từ reel của creator khác, video/audio, memory và hội thoại riêng của Việt (chỉ ở dạng mã hoá trong vault), danh sách file trên máy.
+> Video demo phía trên được dựng **100 % bằng code**.
 
-## License
+---
 
-Tài liệu: CC BY 4.0 (LICENSE-DOCS) · code tự viết: MIT (LICENSE) · repo bên thứ ba: theo license riêng của từng repo · vault: riêng tư.
+<div align="center">
+
+**Editor Thời Đại Mới** · Việt Mỏi Lưng × MagentX
+Học liệu nội bộ dành cho học viên — vui lòng không chia sẻ ra ngoài.
+
+</div>

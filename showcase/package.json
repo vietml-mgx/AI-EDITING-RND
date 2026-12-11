@@ -1,0 +1,14 @@
+{
+  "name": "etdm-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "remotion": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  }
+}
