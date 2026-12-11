@@ -1,0 +1,29 @@
+# Luật gốc (meta) cho AI editing agent của Việt
+- id: core.learning.source_priority
+  value: [project, rebuild, doc, frames]
+  unit: ordered-list
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "Việt, chat 2026-12-11 12:38"
+  card: docs/LEARNING_MINDSET.md
+- id: core.learning.frames_max_evidence
+  value: L1
+  unit: evidence-level
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "Việt, chat 2026-12-11 12:38"
+  card: docs/LEARNING_MINDSET.md
+- id: core.learning.l3_requires_rebuild_from_blank
+  value: true
+  unit: boolean
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "Việt, chat 2026-12-11 12:38"
+  card: docs/LEARNING_MINDSET.md
+- id: core.learning.steps
+  value: [view-ref-once, study-project, rebuild-from-blank, store-card-with-mindset, apply-to-real-project]
+  unit: ordered-list
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "Việt, chat 2026-12-11 12:38"
+  card: docs/LEARNING_MINDSET.md

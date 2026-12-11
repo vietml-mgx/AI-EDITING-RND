@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-11 — Corpus cho AI editing agent (Việt duyệt 12:38)
+
+- Đổi mục đích repo: dữ liệu để AI học edit (train editing agent của Việt). Repo private.
+- Thêm luật gốc **tư duy học**: học từ mindset + project, không học qua hình ảnh (docs/LEARNING_MINDSET.md, rules/rules.core.yaml, CARD_SCHEMA v2).
+- Thêm 81 thẻ kỹ thuật (knowledge/cards), 360 luật (rules/), 206 ví dụ + bản gộp JSONL (datasets/) — kiểm tự động 81/81 hợp lệ.
+- Thêm taste/ (gu riêng của Việt), evals/ (kế hoạch), tools/ (đã chạy thử), agent-skills/ (2 bản nháp).
+- Thêm owner-kb/ (1.913 file, đã lọc phần riêng tư, tài sản license, bí mật) và repos/ (32 submodule).
+- Thêm research/2026-12-11 (bài gốc 2 lượt của 6 lab, bỏ ảnh/bản sao web/file tạm) và reports/2026-12-11 (báo cáo tổng hợp + QC 2 lượt).
+- R&D 001: thêm đính chính (25 fps, Bebas Neue/Jost thiếu dấu tiếng Việt, safe zone 288 px).
+- Sửa tên owner: Việt.
+
 ## 2026-12-11 — R&D 001 published (TYPE LAB)
 
 - Duyệt và xuất bản `knowledge/typography/2026-12-11_antlon-creator-typography/`: phân tích 12 reel @ant.lon và 5 creator tương đồng, thư viện layout/typography/animation, 2 recipe, danh sách 20 template Envato (chỉ có link).

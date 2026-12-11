@@ -1,0 +1,289 @@
+# rules.yaml — RADAR lượt 2 (2026-12-11). Luật nguyên tử, mỗi luật trỏ về 1 card.
+# evidence_level theo LAB_STANDARD. rule_type: universal | owner-preference | genre-convention | creator-specific.
+
+- id: radar.trend.min_independent_creators
+  value: 3
+  unit: creators
+  rule_type: universal
+  evidence_level: L2
+  source: "C:/Users/V2-M4/RND-EDITING/radar/AGENTS.md §6"
+  card: trend.mixed-sans-serif-italic-line
+- id: radar.selfedit.min_evidence_types
+  value: 2
+  unit: "loại bằng chứng (trên 5 loại)"
+  rule_type: universal
+  evidence_level: L1
+  source: "research/2026-12-11_cycle01-creator-watchlist/README.md §3B"
+  card: trend.creator-ant-lon
+- id: radar.selfedit.min_reels_viewed
+  value: 3
+  unit: reels
+  rule_type: universal
+  evidence_level: L1
+  source: "Director brief lượt 2 (QC lượt 1)"
+  card: trend.creator-ant-lon
+- id: radar.creator.profile_max_age_days
+  value: 60
+  unit: days
+  rule_type: universal
+  evidence_level: L0
+  source: "đề xuất RADAR"
+  card: trend.creator-kkasnoreal
+- id: radar.signal.momentum_window_days
+  value: 30
+  unit: days
+  rule_type: universal
+  evidence_level: L2
+  source: "AGENTS.md §4"
+  card: trend.burst-then-breathe
+- id: radar.date.ytdlp_upload_date_tolerance_days
+  value: 1
+  unit: days
+  rule_type: universal
+  evidence_level: L3
+  source: "so sánh Dd8TWrgTCV6: trang IG 2026-09-30, yt-dlp 20261001 (UTC)"
+  card: trend.spatial-text-in-scene
+
+- id: trend.spatial-text.max_sentences_per_video
+  value: "hook + 1 câu chốt"
+  unit: sentences
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "kho owner (watchlist.md S1)"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.words_on_screen
+  value: [1, 3]
+  unit: words
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "frame kkasnoreal DdWEsXMKQhk, DgXWvacMaLi; mr.k Dd8TWrgTCV6 (04_frames)"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.text_colors_max
+  value: 2
+  unit: "màu (trắng + 1 nhấn)"
+  rule_type: genre-convention
+  evidence_level: L2
+  source: "frame kkasnoreal + kho owner ref 069/082"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.word_change_s
+  value: [0.15, 0.4]
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner DNA ref 069"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.scene_length_s
+  value: [1.6, 2.4]
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.return_to_face_after_scenes
+  value: [1, 2]
+  unit: scenes
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.word_sync_tolerance_frames
+  value: 2
+  unit: frames
+  rule_type: universal
+  evidence_level: L0
+  source: "đề xuất RADAR; Kult Studios: 'cut word by word to the voice'"
+  card: trend.spatial-text-in-scene
+- id: trend.spatial-text.min_free_area_pct
+  value: 25
+  unit: "% diện tích khung"
+  rule_type: genre-convention
+  evidence_level: L0
+  source: "ước lượng mắt trên screenshot"
+  card: trend.spatial-text-in-scene
+
+- id: trend.saas-launch.length_median_s
+  value: 79
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos (369 phim)"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.length_iqr_s
+  value: [61, 96]
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.scenes_median
+  value: 27
+  unit: scenes
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.scene_length_mean_s
+  value: 2.9
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "RADAR tính 79 s / 27 cảnh"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.kinetic_type_share
+  value: 0.83
+  unit: "tỉ lệ phim"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.mockup_3d_share
+  value: 0.59
+  unit: "tỉ lệ phim"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.cursor_demo_share
+  value: 0.42
+  unit: "tỉ lệ phim"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.voiceover_share
+  value: 0.90
+  unit: "tỉ lệ phim có phân tích âm thanh"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "https://launchscene.app/yc-launch-videos"
+  card: trend.apple-clean-liquid-glass-ui
+- id: trend.saas-launch.product_shown_by_s
+  value: 17
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L0
+  source: "1 ví dụ ElevenLabs trên cutsheet.studio (sản phẩm 0:16.8); cần thêm mẫu"
+  card: trend.apple-clean-liquid-glass-ui
+
+- id: trend.real-to-ai.sets_per_sentence_max
+  value: 1
+  unit: "bối cảnh / câu"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "https://kult-studios.com/en/kasno"
+  card: trend.real-to-ai-world
+- id: trend.real-to-ai.face_must_stay_identical
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L1
+  source: "Kult Studios: 'The same face… without losing a single feature'"
+  card: trend.real-to-ai-world
+
+- id: trend.match-cut.position_offset_max_pct
+  value: 5
+  unit: "% chiều rộng khung"
+  rule_type: genre-convention
+  evidence_level: L0
+  source: "đề xuất RADAR, CUT LAB cần đo"
+  card: trend.graphic-match-cut-chain
+- id: trend.match-cut.fast_bg_change_frames
+  value: [4, 6]
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner ref 105 @berroxstudio"
+  card: trend.graphic-match-cut-chain
+- id: trend.match-cut.motion_overlay_frames
+  value: 10
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kevinwinnik DbVkTC7Bah8 caption (2026-07-28)"
+  card: trend.graphic-match-cut-chain
+- id: trend.match-cut.max_scale_to_match_pct
+  value: 110
+  unit: "%"
+  rule_type: universal
+  evidence_level: L0
+  source: "đề xuất RADAR"
+  card: trend.graphic-match-cut-chain
+
+- id: trend.burst.flash_white_frames
+  value: 1
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner ref 086 @photovirus._"
+  card: trend.burst-then-breathe
+- id: trend.burst.negative_frames
+  value: 2
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner ref 086, 107"
+  card: trend.burst-then-breathe
+- id: trend.burst.whip_frames
+  value: 5
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner ref 086"
+  card: trend.burst-then-breathe
+- id: trend.burst.hold_after_s
+  value: 2.1
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "kho owner"
+  card: trend.burst-then-breathe
+- id: trend.burst.max_per_video
+  value: 2
+  unit: times
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "kho owner (watchlist S5)"
+  card: trend.burst-then-breathe
+- id: trend.burst.preset_whip_s
+  value: 0.16
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "https://finecut.io/ (project 25 fps → 4 frame)"
+  card: trend.burst-then-breathe
+
+- id: trend.mixed-type.serif_italic_words_per_line
+  value: [1, 2]
+  unit: words
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "5 frame, 3 creator (ant.lon, snipzy.ae, editlobby)"
+  card: trend.mixed-sans-serif-italic-line
+- id: trend.mixed-type.colors_per_line
+  value: 1
+  unit: colors
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "5 frame, 3 creator"
+  card: trend.mixed-sans-serif-italic-line
+- id: trend.mixed-type.font_pair_example
+  value: "Inter 400 + Instrument Serif 700 italic"
+  unit: fonts
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "https://raw.githubusercontent.com/Maartenlouis/remotion-ads/main/references/ohneis-style.md"
+  card: trend.mixed-sans-serif-italic-line
+- id: trend.mixed-type.max_same_frame_type_in_row
+  value: 2
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "ohneis-style.md ('never 3+ of the same frame type in a row')"
+  card: trend.mixed-sans-serif-italic-line
+- id: trend.mixed-type.require_vietnamese_glyph_check
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: "TYPE LAB lượt 1 (Jost thiếu tiếng Việt)"
+  card: trend.mixed-sans-serif-italic-line

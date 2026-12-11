@@ -1,0 +1,298 @@
+{
+ "bpm": 96.77,
+ "dai": 46.502,
+ "drop": 12.245,
+ "hook": 34.285,
+ "outro": 39.185,
+ "click": 44.085,
+ "canh": [
+  {
+   "t": 0.005,
+   "bar": 1,
+   "phach": 1,
+   "khoi": "CHAT",
+   "loai": "MASK",
+   "mo_ta": "chữ X MagentX mint phóng to làm mặt nạ → mở ra màn chat nền trắng ngà (thẻ chat nghiêng 3D vừa)"
+  },
+  {
+   "t": 0.605,
+   "bar": 1,
+   "phach": 2,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "MagentX: \"chào bạn 👋\""
+  },
+  {
+   "t": 1.845,
+   "bar": 1,
+   "phach": 4,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "MagentX: \"khoá level 3 xong rồi\""
+  },
+  {
+   "t": 3.065,
+   "bar": 2,
+   "phach": 2,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "MagentX: \"bạn làm được gì chưa?\" + sticker mint \"MagentX\" dán lệch"
+  },
+  {
+   "t": 4.305,
+   "bar": 2,
+   "phach": 4,
+   "khoi": "CHAT",
+   "loai": "",
+   "mo_ta": "học viên đang gõ …"
+  },
+  {
+   "t": 4.905,
+   "bar": 3,
+   "phach": 1,
+   "khoi": "CHAT",
+   "loai": "WHIP",
+   "mo_ta": "WHIP PAN ngang sang phía học viên (nhoè hướng 3–4 frame) → \"cũng tạm thôi...\""
+  },
+  {
+   "t": 6.125,
+   "bar": 3,
+   "phach": 3,
+   "khoi": "CHAT",
+   "loai": "",
+   "mo_ta": "đang gõ … lần 2"
+  },
+  {
+   "t": 7.365,
+   "bar": 4,
+   "phach": 1,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "ô video 1 tải xong (S06 cánh thiên thần)"
+  },
+  {
+   "t": 7.965,
+   "bar": 4,
+   "phach": 2,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "ô video 2 tải xong (S35 khỉ đột VR)"
+  },
+  {
+   "t": 8.585,
+   "bar": 4,
+   "phach": 3,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "ô video 3 tải xong (S21 du thuyền)"
+  },
+  {
+   "t": 9.805,
+   "bar": 5,
+   "phach": 1,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "CÂU CHỐT bong bóng ĐỎ: \"MÌNH KHÔNG TIN MÌNH LÀM RA MẤY CÁI NÀY 🔥\""
+  },
+  {
+   "t": 11.025,
+   "bar": 5,
+   "phach": 3,
+   "khoi": "CHAT",
+   "loai": "POP",
+   "mo_ta": "sticker đỏ \"Result\" đập vào góc câu chốt"
+  },
+  {
+   "t": 11.645,
+   "bar": 5,
+   "phach": 4,
+   "khoi": "CHAT",
+   "loai": "",
+   "mo_ta": "riser: máy lao vào ô video giữa"
+  },
+  {
+   "t": 12.245,
+   "bar": 6,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "DROP · MATCH CUT: ô video giữa thành full khung S35 (cùng khung hình, cùng chuyển động)"
+  },
+  {
+   "t": 13.485,
+   "bar": 6,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "MASK: khung S35 co lại thành thẻ viền trắng, lộ BẦU TRỜI thật phía sau → máy lùi ra"
+  },
+  {
+   "t": 14.085,
+   "bar": 6,
+   "phach": 4,
+   "khoi": "SHOWCASE",
+   "loai": "",
+   "mo_ta": "carousel 14 thẻ bay vòng quanh tiêu đề \"AI Media Mastery.\" + kicker LEVEL 3 · SHOWCASE HỌC VIÊN"
+  },
+  {
+   "t": 17.145,
+   "bar": 8,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "WHIP",
+   "mo_ta": "WHIP PAN ngang thoát carousel → chuỗi cắt nhanh full khung (1 phách / ½ phách)"
+  },
+  {
+   "t": 18.385,
+   "bar": 8,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT 2 bàn tay: S33 xé cầu → S34 bẻ toà nhà"
+  },
+  {
+   "t": 19.605,
+   "bar": 9,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "WHIP",
+   "mo_ta": "WHIP PAN dọc"
+  },
+  {
+   "t": 20.825,
+   "bar": 9,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT tai: S02 macro tai nghe → S04 tai nghe trên tai bà cụ"
+  },
+  {
+   "t": 22.045,
+   "bar": 10,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT vệt sáng: S25 lướt sen → S24 xuyên hang → S26 máy bay (vệt sáng giữ nguyên vị trí qua 3 cú cắt, ½ phách)"
+  },
+  {
+   "t": 23.285,
+   "bar": 10,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT khung tròn: S19 đĩa than → S17 fisheye"
+  },
+  {
+   "t": 24.505,
+   "bar": 11,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "DỰ ÁN THẬT → THÀNH PHẨM: phiếu dự án (kiểu thẻ vé web, tên dự án thật: TVC Nhóm 3 / AI KitKat · Hero Film / Mini TVC · Du lịch thú cưng) bay vào; sticker mint \"Dự án\""
+  },
+  {
+   "t": 25.725,
+   "bar": 11,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "MASK: tên dự án mở ra thành video thành phẩm của chính dự án đó; sticker đỏ \"Thành phẩm\" đập · 3 cặp × ~0,8 s"
+  },
+  {
+   "t": 26.945,
+   "bar": 12,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "cắt nhanh vòng 2 nối bằng MASK: mây trôi ngang làm mặt nạ (cloud wipe)"
+  },
+  {
+   "t": 28.185,
+   "bar": 12,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "MASK iris tròn mở từ chấm mint"
+  },
+  {
+   "t": 29.405,
+   "bar": 13,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT khỉ đột: S29 gầm → S31 hất xe (cùng hướng chuyển động)"
+  },
+  {
+   "t": 30.625,
+   "bar": 13,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "MASK",
+   "mo_ta": "MASK luma theo vệt sáng"
+  },
+  {
+   "t": 31.845,
+   "bar": 14,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "WHIP",
+   "mo_ta": "WHIP PAN dọc lên → tường thẻ (masonry) nền trắng ngà + quầng đỏ"
+  },
+  {
+   "t": 33.085,
+   "bar": 14,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "CLICK",
+   "mo_ta": "con trỏ chọn 1 thẻ → phóng to"
+  },
+  {
+   "t": 34.285,
+   "bar": 15,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "POP",
+   "mo_ta": "HOOK: thẻ số liệu \"600+ học viên\" bật (số liệu lấy từ web magentx.ai)"
+  },
+  {
+   "t": 35.505,
+   "bar": 15,
+   "phach": 3,
+   "khoi": "SHOWCASE",
+   "loai": "POP",
+   "mo_ta": "thẻ \"11+ thương hiệu\" bật; đường tăng trưởng đỏ tự vẽ"
+  },
+  {
+   "t": 36.725,
+   "bar": 16,
+   "phach": 1,
+   "khoi": "SHOWCASE",
+   "loai": "MATCH",
+   "mo_ta": "MATCH CUT: đường đỏ thành vệt sáng S26 máy bay lao lên (full khung)"
+  },
+  {
+   "t": 39.185,
+   "bar": 17,
+   "phach": 1,
+   "khoi": "END",
+   "loai": "WHIP",
+   "mo_ta": "OUTRO · WHIP PAN lên trời → end card: logo MagentX (58) + \"AI Media Mastery.\""
+  },
+  {
+   "t": 41.625,
+   "bar": 18,
+   "phach": 1,
+   "khoi": "END",
+   "loai": "POP",
+   "mo_ta": "thẻ vé \"COMMENT ĐỂ NHẬN LỘ TRÌNH HỌC\" trồi lên, gõ \"MASTERY\" theo ½ phách"
+  },
+  {
+   "t": 44.085,
+   "bar": 19,
+   "phach": 1,
+   "khoi": "END",
+   "loai": "CLICK",
+   "mo_ta": "con trỏ BẤM GỬI đúng cú đánh cuối của nhạc · loé mint + gợn"
+  }
+ ]
+}

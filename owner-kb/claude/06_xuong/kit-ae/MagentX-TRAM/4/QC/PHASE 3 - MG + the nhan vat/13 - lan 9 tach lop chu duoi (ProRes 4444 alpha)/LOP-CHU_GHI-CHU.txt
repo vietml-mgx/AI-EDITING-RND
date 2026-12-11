@@ -1,0 +1,7 @@
+﻿TRAM 4 · PHASE 3 · LẦN 9 — TÁCH LỚP CHỮ DƯỚI (Việt: "tách cho t riêng nguyên phần chữ ở dưới ra nền trong suốt prores")
+
+File: TRAM4_P3-lan9_LOP-CHU-duoi_prores4444-alpha.mov
+- ProRes 4444, nền trong suốt (alpha premultiplied — loại CapCut của Việt đọc tốt), 1080×1920, 30 fps, 54,4 s, 1632 frame, không tiếng.
+- Chỉ gồm chữ A-roll ở dưới (dòng nhỏ trắng + dòng to xanh/đỏ) của cả 6 đoạn A-roll, đúng animation lần 9, có glow mức 2 + bóng đổ.
+- KHÔNG gồm: footage, UI kính phía trên, pill (input / prompt / model…), MG.
+- Đã giữ nguyên co/nở theo chuyển cảnh + pound/rung → đặt ở 0:00 trên timeline là khớp từng frame với bản lần 9.

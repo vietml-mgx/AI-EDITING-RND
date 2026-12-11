@@ -1,0 +1,9 @@
+{
+  "dong": [
+    { "size": 64, "weight": 700, "tu": [ { "t": "Bạn", "f": 0 }, { "t": "đang", "f": 6 } ] },
+    { "size": 170, "weight": 900, "tu": [ { "t": "PHÍ", "f": 12 }, { "t": "TIỀN", "f": 19, "accent": true } ] }
+  ],
+  "kieu": "pop",
+  "canh": "toi",
+  "giay": 2.5
+}

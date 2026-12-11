@@ -1,0 +1,25 @@
+﻿TRAM 2 · BẢN SAAS · DỰNG ĐỦ 55,8 S (v1) — bản nháp để Việt QC
+9:16 · 1080×1920 · 30 fps · 1675 frame · bám DNA ref 021 Flowz (match cut), màu MagentX, chữ SF Pro chữ thường
+
+FILE
+- TRAM-SAAS_full_v1.mp4 ............ bản xem đủ tiếng (giọng + nhạc Suno đã duyệt + SFX)
+- TRAM-SAAS_full_v1_nhe.mp4 ........ bản nhẹ 720p xem điện thoại
+- TRAM-SAAS_full_v1_demo-sheet.jpg . 21 khung chính, mỗi cảnh 1–3 khung
+- Bảng vết cắt + kiểu khớp: G:\Duc Viet\MagentX\TRAM\2\SAAS\_AE\script\_BANG-CANH.md
+- Project AE: G:\Duc Viet\MagentX\TRAM\2\SAAS\_AE\TRAM2_SAAS.aep (comp "SAAS")
+
+19 CẢNH (giây)
+A1 0,0 hook mờ→nét · A2 3,6 chào · M1 6,0 fail · M2 8,4 sai ✕ ×3 · M3 10,7 dải icon + seedance 2.5 · A3 13,1 chất lượng thấp ·
+M4 15,4 đúng ◉ cách + 2 đồng xu bay · M5 18,7 màn hình Higgsfield (bản 480p có tim → chọn 1080p) → 2 thẻ ≠ · M6 24,4 ví mất tiền + thẻ yêu thích tan ·
+A4 27,1 chế độ bản nháp · rẻ hơn ~5 lần · M7 30,6 nháp → nét + checklist · A5 36,9 chưa đủ · M8 39,0 rẻ hơn ≠ ít đi · M9 42,1 logo AIMM ·
+M10 44,2 anh Hiếu + ✕ dùng tool / copy prompt · M11 47,0 lỗi nằm ở đâu · A6 48,9 3 pill · A7 52,4 nhắn tin · M12 54,9 logo MagentX
+
+CHỖ CẦN BIẾT
+- Đây là bản nháp: CHƯA xuất lớp ProRes / 4K. Việt chốt rồi mới xuất lớp giao (footage + MG tách lớp) và bản 2160×3840.
+- Màn hình Higgsfield ở M5 = ảnh chụp tab Seedance 2.5 của Việt (lưới "Preview · 480p" có tim + menu Quality), dựng chuyển động trong AE.
+  Không quay màn hình thật: thử ghi vùng màn hình thì dính cửa sổ khác (AE / tab khác) nên đã xoá. Con trỏ + viền mint quanh 1080p là chú thích, không bấm thật.
+- Thẻ clip AI (M1, M5, M6, M7) dùng clip Trâm AI có sẵn trong ELEMENTS. "Nháp → nét" ở M7 là tự làm vỡ ô trên clip nét (mô phỏng, chưa phải cặp nháp / nét thật).
+- Cắt M10 → M11 dời từ 46,7 s sang 47,0 s cho kịp chữ "copy prompt".
+- Nhạc: bản Suno free (không có quyền thương mại) · SFX: kho EditAtlas (không ghi license) — cần thay trước khi chạy quảng cáo.
+- Tiếng: giọng + nhạc theo bản mix Phase 1 đã duyệt + 61 SFX đặt theo vết cắt / lúc bật icon; chuẩn hoá −11 LUFS, true peak −1,5 dB.
+- Higgsfield: đã tiêu 27,5 / 30 credit (10 icon). Không gen thêm.

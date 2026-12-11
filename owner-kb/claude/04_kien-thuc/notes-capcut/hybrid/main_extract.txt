@@ -1,0 +1,241 @@
+﻿== 0B318323-79FF-4b99-A78C-BFD81438224D 1080x1920 @30 dur=53.23
+-- #0 video
+  [0.00+6.30] video:RAW VIDEO.mp4 src0.00 vol0 pos(0,0) sc1 trans:Lens Blur(600ms)
+  [6.30+3.93] video:RAW VIDEO.mp4 src6.30 vol0 pos(0,0) sc1.1  KF.ScaleX[6.30=1 10.23=1.1]
+  [10.23+1.57] video:RAW VIDEO.mp4 src10.23 vol0 pos(0,0) sc1
+  [11.80+2.13] video:RAW VIDEO.mp4 src11.80 vol0 pos(0.099,0) sc1.1  KF.PositionX[11.80=-0.099 13.93=0.099] KF.PositionY[11.80=0 13.93=0]
+  [13.93+1.83] video:RAW VIDEO.mp4 src13.93 vol0 pos(0,0) sc1
+  [15.77+2.90] video:RAW VIDEO.mp4 src15.77 vol0 pos(0,0) sc1.05
+  [18.67+4.83] video:RAW VIDEO.mp4 src18.67 vol0 pos(0,0) sc1  KF.PositionX[18.67=0 19.67=0] KF.PositionY[18.67=0 19.67=-0.313]
+  [23.50+9.83] video:COMPOUND src0.00 pos(0,0) sc1 hsl
+    == compound "My presets2##455F584A-CF4A-46a5-A7CB-DB4CDA8A7EB2" 1080x1920 @30 dur=55.07
+    -- #0 video
+      [0.00+55.07] photo:541cdd546c7e5eff9ffc1ac9fe999c47.png src0.00 pos(0,0) sc1 fx:Noise 2{speed=0.05} mask hsl curves
+  [33.33+1.90] video:RAW VIDEO.mp4 src33.33 vol0 pos(0,0) sc1.2 hsl trans:Heat Swipe(933ms) KF.ScaleX[33.33=1.2 34.33=1]
+  [35.23+3.97] video:BROLL.mp4 src0.00 pos(0,0) sc1.15 fx: fx: fx: hsl curves trans:Lens Blur(600ms) KF.ScaleX[2.33=1 3.33=1.15]
+  [39.20+3.43] video:RAW VIDEO.mp4 src39.20 vol0 pos(0,0) sc1 trans:Lens Blur(1200ms)
+  [42.63+5.57] video:COMPOUND src0.00 pos(0,0) sc1.15  KF.ScaleX[0.00=1 5.57=1.15]
+    == compound "Compound clip10 (1)" 1080x1920 @30 dur=5.57
+    -- #0 video
+      [0.00+5.57] video:RAW VIDEO.mp4 src42.63 vol0 pos(0,-0.309) sc1
+    -- #1 video flag2
+      [0.00+5.57] photo:hf_20261102_051230_892f2025-dfd5-4f2c-babc-df022562ac4f.png src0.00 pos(0,0.003) sc1 MASK:Split{w=0.28 h=0 cx=0 cy=0.52 rot=0 feather=0.24 round=0 inv=false}
+    -- #2 video flag2
+      [0.00+5.57] photo:6b7bf75572a539075789f521ec30fec3.image src0.00 pos(0,0) sc2.193 rot90 a0.6 MASK:Split{w=0.28 h=0 cx=-0.34 cy=0 rot=90 feather=0.6 round=0 inv=true}
+    -- #3 video flag2
+      [0.23+5.33] video:Compound clip13 src0.00 pos(0,0) sc1 fx:Player 3{luminance=0.16,texture=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask
+        == compound "Compound clip13 (1)" 1080x1920 @30 dur=5.33
+        -- #1 video flag2
+          [0.00+5.33] video:2026-11-02 15-13-22.mp4 src19.67 vol0 pos(0,0.35) sc1.04 crop(0,0-0.58,1)
+        -- #2 video flag2
+          [0.00+5.33] video:COMPOUND src0.00 spd0.844 pos(-0.299,0.413) sc0.423 speed×0.844 MASK:Rectangle{w=0.93 h=0.86 cx=-0.03 cy=-0.01 rot=0 feather=0 round=0 inv=false}
+        -- #3 video flag2
+          [0.00+5.33] video:2026-11-02 15-13-22.mp4 src19.67 vol0 pos(0,0.35) sc1.04 crop(0,0-0.58,1) MASK:Rectangle{w=0.23 h=0.05 cx=-0.3 cy=-0.63 rot=0 feather=0.05 round=0.72 inv=false}
+    -- #4 video flag2
+      [0.00+5.57] video:RAW VIDEO.mp4 src42.63 vol0 pos(0,-0.309) sc1 MASK:Brush{w=0.5 h=0.28 cx=0 cy=0 rot=0 feather=0 round=0 inv=false}
+  [48.20+1.77] video:COMPOUND src0.00 pos(0,0) sc1 hsl KF.PositionX[0.00=0] KF.PositionY[0.00=0] KF.ScaleX[0.00=1.21 1.00=1] KF.Rotation[0.00=3 1.00=0]
+    == compound "My presets2##455F584A-CF4A-46a5-A7CB-DB4CDA8A7EB2-copy-copy" 1080x1920 @30 dur=55.07
+    -- #0 video
+      [0.00+55.07] photo:541cdd546c7e5eff9ffc1ac9fe999c47.png src0.00 pos(0,0) sc1 fx:Noise 2{speed=0.05} mask hsl curves
+  [49.97+1.60] video:RAW VIDEO.mp4 src49.97 vol0 pos(0,0) sc1  KF.ScaleX[49.97=1.2 50.97=1]
+  [51.57+1.67] video:RAW VIDEO.mp4 src51.57 vol0 pos(0,0) sc1
+-- #1 video flag2
+  [0.13+4.83] video:COMPOUND src0.00 pos(0,0) sc1 fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask anim[out:Fade Out(500ms)]
+    == compound "Compound clip2" 1080x1920 @30 dur=7.50
+    -- #1 video flag2
+      [0.00+4.50] video:SHOW.mp4 src0.00 pos(0,0.316) sc0.623 MASK:Rectangle{w=1 h=0.79 cx=0 cy=-0.07 rot=0 feather=0 round=0.43 inv=false}
+      [4.50+3.00] photo:fe4c652158e2fcce3d1296cbdb1b7572_4500000-sdr709.png src0.00 pos(0,0.316) sc0.623 MASK:Rectangle{w=1 h=0.79 cx=0 cy=-0.07 rot=0 feather=0 round=0.43 inv=false}
+  [10.30+1.50] photo:hf_20261027_041848_39f47e85-8f8e-41aa-8ef5-e1d05564d492.png src0.00 pos(0,0) sc0.871 fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask MASK:Rectangle{w=1 h=0.94 cx=0 cy=0 rot=0 feather=0 round=0.2 inv=false}
+  [13.93+1.83] photo:b1c720ce-cf1a-4df1-bba4-f2fd369a65ea.png src0.00 pos(0.271,0) sc1.304 MASK:Rectangle{w=1 h=0.81 cx=0 cy=0 rot=0 feather=0 round=0.2 inv=false} KF.PositionX[0.00=-0.271 1.83=0.271] KF.PositionY[0.00=0 1.83=0] KF.Alpha[0.00=0 0.33=1]
+  [18.67+4.83] photo:hf_20261102_051230_892f2025-dfd5-4f2c-babc-df022562ac4f.png src0.00 pos(0,0.313) sc1 MASK:Split{w=0.28 h=0 cx=0 cy=0.52 rot=0 feather=0.24 round=0 inv=false} KF.PositionX[0.00=0 1.00=0] KF.PositionY[0.00=0.313 1.00=0]
+  [23.50+2.37] video:2026-11-02 14-57-36.mp4 src1.50 vol0 pos(-0.027,0.114) sc1.184 rot360 crop(0,0-0.59,1) fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask
+  [25.87+1.40] video:2026-11-02 14-57-36.mp4 src34.87 vol0 pos(-0.027,0.114) sc1.184 rot360 crop(0,0-0.59,1)
+  [27.27+1.30] video:2026-11-02 14-57-36.mp4 src72.77 vol0 pos(-0.027,0.114) sc1.184 rot360 crop(0,0-0.59,1)
+  [28.57+4.77] video:2026-11-02 14-57-36.mp4 src85.93 vol0 pos(-0.027,0.114) sc1.184 rot360 crop(0,0-0.59,1) fx:Blur{blur=0.5} mask
+  [48.37+1.60] photo:0f716ffa2c42197d1ea51ae1b8c261b4.jpg src0.00 pos(0.258,0.429) sc0.334 MASK:Split{w=0.28 h=0 cx=0.02 cy=-0.81 rot=0 feather=0.61 round=0 inv=false} anim[in:Fade In(500ms)]
+  [50.60+0.97] photo:Logo-56.png src0.00 pos(0,-0.397) sc0.832 fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask fx:Glow 2{luminance=0.28,size=0.08} mask
+-- #2 video flag2
+  [0.00+4.97] video:COMPOUND src0.00 pos(-0.386,-0.151) sc0.566 fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask hsl MASK:Circle{w=0.9 h=0.56 cx=0 cy=-0.29 rot=0 feather=0.16 round=0 inv=false} anim[out:Fade Out(500ms)]
+    == compound "Compound clip1" 1080x1920 @30 dur=7.87
+    -- #1 video flag2
+      [0.00+7.87] video:VID_20261029_181343_030.mp4 src826.87 pos(0,-0.408) sc0.803 MASK:Brush{w=0.5 h=0.28 cx=0 cy=0 rot=0 feather=0 round=0 inv=false} fx:Plump{0=0.21} fx:Whitening fx: fx:White teeth{0=0.34} fx:Smile lines{0=0.18} fx:Clear blemishes{0=0.2} fx:Even{0=0.19} fx:Smooth fx:Facelift{0=0.23} fx:Dark circles{0=0.2} fx:Clear fx:makeup-root
+    -- #2 effect
+      [0.00+7.87] video_effects:Noise
+    -- #3 adjust
+      [0.00+7.87] placeholders:Adjust1 fx: fx: fx: fx: fx: hsl hsl
+  [18.67+4.83] photo:6b7bf75572a539075789f521ec30fec3.image src0.00 pos(0,0) sc2.193 rot90 a0.57 MASK:Split{w=0.28 h=0 cx=-0.81 cy=0 rot=90 feather=0.6 round=0 inv=true} KF.CommonMaskPositionX[0.00=-0.808 1.00=-0.345] KF.CommonMaskPositionY[0.00=0 1.00=0] KF.CommonMaskRotation[1.00=90] KF.CommonMaskFeather[1.00=0.6]
+  [23.50+9.83] video:RAW VIDEO.mp4 src23.50 vol0 pos(0.396,-0.438) sc0.479 MASK:Circle{w=0.81 h=0.46 cx=0 cy=0 rot=0 feather=0 round=0 inv=false}
+  [37.57+1.63] photo:6b7bf75572a539075789f521ec30fec3.image src0.00 pos(0,0) sc2.193 rot90 a0.57 MASK:Split{w=0.28 h=0 cx=0.29 cy=0.01 rot=90 feather=0.6 round=0 inv=false} KF.CommonMaskPositionX[0.00=0.855 1.00=0.291] KF.CommonMaskPositionY[0.00=0 1.00=0.007] KF.CommonMaskRotation[0.00=90] KF.CommonMaskFeather[0.00=0.6]
+-- #3 text
+  [0.13+1.90] TEXT"chỉ vài" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0.273,-0.284) sc0.871 anim[in:Blur Fade-In(500ms)]
+  [2.03+1.70] TEXT"mà không  cần" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0.148,-0.284) sc0.871 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+  [23.50+0.53] TEXT"tiếp tục" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms)]
+  [24.03+0.60] TEXT"truy cập" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms)]
+  [24.63+1.23] TEXT"và chọn" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms)]
+  [25.87+1.50] TEXT"tải lên" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms)]
+  [27.37+1.47] TEXT"vào ô" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #4 text
+  [0.30+2.20] TEXT"trăm nghìn" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0.252,-0.33) sc1.566 anim[in:Blur Fade-In(500ms)]
+  [2.50+1.23] TEXT"studio" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0.392,-0.33) sc1.566 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+  [24.03+0.73] TEXT" higgsfield" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.424,-0.486) sc1.797 anim[in:Fade In(500ms)]
+  [24.77+1.37] TEXT"seedance 2.5" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.424,-0.447) sc1.366 anim[in:Fade In(500ms)]
+  [26.13+1.43] TEXT"ảnh, video" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.332,-0.456) sc1.366 anim[in:Fade In(500ms)]
+  [27.57+1.27] TEXT"references" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.396,-0.427) sc1.676 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+  [29.47+3.33] TEXT"bộ prompt" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.396,-0.427) sc1.676 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #5 text
+  [0.90+1.77] TEXT"cho những     shot này" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0.316,-0.395) sc0.871 anim[in:Blur Fade-In(500ms)]
+  [2.67+1.07] TEXT"chuyên nghiệp" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0.387,-0.395) sc0.871 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+  [26.33+1.50] TEXT"tham chiếu" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.201,-0.531) sc0.78 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+  [28.67+1.87] TEXT"ở đây mình dán" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.366,-0.373) sc1 anim[in:Fade In(500ms)]
+  [30.53+2.27] TEXT"đã  được chuẩn hóa" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.473,-0.373) sc1 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #6 text
+  [3.57+1.40] TEXT"đây   là" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0.265,-0.284) sc0.871 anim[in:Blur Fade-In(500ms) out:Fade Out(500ms)]
+  [29.93+2.87] TEXT"14 tầng" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=true bg align=1 pos(-0.336,-0.507) sc1 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #7 text
+  [3.67+1.30] TEXT"cách mình làm" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0.304,-0.33) sc1.566 anim[in:Blur Fade-In(500ms) out:Fade Out(500ms)]
+  [32.30+1.03] TEXT"rồi bấm" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.191,-0.373) sc1 anim[in:Fade In(500ms)]
+-- #8 text
+  [32.53+0.80] TEXT"generate" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(-0.346,-0.438) sc1.676 anim[in:Fade In(500ms)]
+-- #9 video flag2
+  [4.73+1.57] video:COMPOUND src0.00 pos(0,0) sc1 fx:Player 3{texture=0,luminance=0,speed=1,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask
+    == compound "Compound clip3" 1080x1920 @30 dur=1.57
+    -- #1 video flag2
+      [0.00+1.57] video:raw_1.mp4 src0.00 pos(0,0.043) sc0.658 MASK:Rectangle{w=1 h=0.79 cx=0 cy=-0.07 rot=0 feather=0 round=0.43 inv=false}
+  [18.67+4.83] photo:93757ac8-7eb4-4086-bc09-1dcb23b7b118 (2).png src0.00 pos(0,0.485) sc0.525 fx:Player 3{speed=0.21,texture=0,luminance=0,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask MASK:Rectangle{w=0.97 h=0.95 cx=0 cy=0 rot=0 feather=0 round=0.2 inv=false}
+  [30.80+2.53] photo:775904921_4429715500678548_8577530684137517271_n.jpg src0.00 pos(-1.699,0.026) sc0.616 rot26.4 MASK:Brush{w=0.5 h=0.38 cx=0 cy=0 rot=0 feather=0 round=0 inv=false} KF.PositionX[0.00=-1.593 1.00=-0.975 2.53=-1.699] KF.PositionY[0.00=0.086 1.00=0.283 2.53=0.026] KF.ScaleX[0.00=0.616 1.50=0.616] KF.Rotation[0.00=26.352]
+  [37.77+1.43] photo:Typo decor 2.png src0.00 pos(0,-0.415) sc0.774 fx:Player 3{speed=0.68,texture=0,luminance=0.4,size=0.22,vertical_chromatic=0.85,rotate=0.5,horizontal_shift=0.67,vertical_shift=0.67,horizontal_chromatic=1} mask hsl anim[out:Fade Out(300ms)]
+  [49.97+1.60] video:COMPOUND src0.00 pos(0,0) sc1 fx:Glow 2{size=0.11,luminance=0.5} mask
+    == compound "Compound clip14 (1)" 1080x1920 @30 dur=1.60
+    -- #1 text
+      [0.20+1.40] TEXT"Việt" size=66 font=font.ttf col=1,1,1 bold=true shadow bg align=1 pos(0.204,-0.233) sc0.423 anim[in:Flicker(800ms)]
+    -- #2 text
+      [0.00+1.60] TEXT"mình là" size=66 font=SFUFuturaRegular.TTF col=1,1,1 bold=true shadow bg align=1 pos(-0.178,-0.251) sc0.293 anim[in:Flicker(800ms)]
+-- #10 text
+  [4.73+1.57] TEXT"trước hết hãy chuẩn bị " size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0,-0.315) sc0.871 anim[in:Fade In(400ms)]
+  [30.80+1.73] TEXT"đăng kí học chưa?" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=true bg align=1 pos(-0.336,0.325) sc0.665 rot10.6 anim[loop:Tremble(500ms)]
+-- #11 text
+  [5.00+1.30] TEXT"footage thật" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0,-0.403) sc1.566 anim[in:Fade In(400ms)]
+  [6.77+1.73] TEXT"thật" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0.24,-0.313) sc3.383 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+-- #12 text
+  [6.63+1.87] TEXT"biểu cảm" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.202,-0.318) sc1.231 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+-- #13 text
+  [7.30+1.20] TEXT"cử chỉ" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.274,-0.384) sc1.231 anim[in:Fade In(400ms) out:Fade Out(300ms)]
+-- #14 text
+  [8.23+2.00] TEXT"bối  cảnh" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.254,-0.273) sc1.015 anim[in:Fade In(400ms)]
+  [10.23+1.57] TEXT"sau đó là" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0,0.318) sc1.284 anim[in:Fade In(400ms)]
+  [11.80+2.13] TEXT"để    AI có" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.002,-0.289) sc1.015 anim[in:Fade In(400ms)]
+  [13.93+1.83] TEXT"và background" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(0,0.318) sc1.284 anim[in:Fade In(400ms)]
+  [15.77+2.90] TEXT"tips:" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(-0.022,-0.315) sc3.383 anim[in:Bounce Left(1500ms)]
+  [18.67+0.43] TEXT"vì chất ảnh" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [19.10+0.63] TEXT"của GPT" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [19.73+0.77] TEXT"rất dễ bị SLOP" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [20.50+1.17] TEXT"và chi tiết QUÁ MỨC" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [21.67+0.80] TEXT"từ đó ra video" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [22.47+1.03] TEXT"sẽ KHÔNG ỔN đâu nha" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,0.12) sc1.015 anim[in:Fade In(400ms)]
+  [33.40+0.23] TEXT"bật" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=true shadow bg align=1 pos(0,-0.284) sc1.861
+  [33.63+0.20] TEXT"mí" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=true shadow bg align=1 pos(0,-0.284) sc1.861
+  [33.83+0.27] TEXT"cho bạn" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=true shadow bg align=1 pos(0,-0.284) sc1.861
+  [39.50+3.13] TEXT"comment" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.15,-0.232) sc1.015 anim[in:Fade In(400ms) out:Fade Out(500ms)]
+  [42.87+1.63] TEXT"đây là kết quả mình có được" size=12 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,-0.031) sc1.015 anim[in:Fade In(400ms)]
+  [44.50+1.53] TEXT"giữ lại được CỬ CHỈ" size=12 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,-0.031) sc1.015 anim[in:Fade In(400ms)]
+  [46.03+1.07] TEXT"giữ lại LỜI NÓI, BIỂU CẢM" size=12 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,-0.031) sc1.015 anim[in:Fade In(400ms)]
+  [47.10+1.10] TEXT"chỉ thay đổi BỐI CẢNH" size=12 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0,-0.031) sc1.015 anim[in:Fade In(400ms)]
+  [48.20+1.77] TEXT"giúp mình" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.35,0.238) sc1.44 anim[in:Fade In(500ms)]
+-- #15 text
+  [8.90+1.33] TEXT"không có thật" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0,-0.341) sc2.013 anim[in:Flicker(600ms)]
+  [10.40+1.40] TEXT"character sheet" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0,-0.32) sc1.95 anim[in:Flicker(600ms)]
+  [12.17+1.77] TEXT"input" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(-0.05,-0.357) sc3.383 anim[in:Fade In(400ms)]
+  [14.10+1.67] TEXT"cũng là AI" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true bg align=1 pos(0,-0.32) sc1.95 anim[in:Flicker(600ms)]
+  [33.83+1.40] TEXT"bộ   prompt" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0.15,-0.226) sc1.015 anim[in:Flicker(900ms)]
+  [35.23+1.57] TEXT"sẽ     được" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.11,-0.237) sc1.015 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+  [39.73+2.90] TEXT""mastery"" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0,-0.295) sc2.868 anim[in:Flicker(600ms) out:Fade Out(500ms)]
+  [48.43+1.53] TEXT"tiết kiệm" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(0.072,0.116) sc3.037 anim[in:Fade In(500ms)]
+-- #16 text
+  [8.80+1.43] TEXT"& quần áo" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0.175,-0.42) sc1.015 anim[in:Fade In(400ms)]
+  [12.57+1.37] TEXT"rõ nét     & chính xác" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.01,-0.483) sc1.015 anim[in:Fade In(400ms)]
+  [34.03+1.20] TEXT"siêu chi tiết" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0,-0.295) sc2.489 anim[in:Flicker(700ms)]
+  [35.37+1.43] TEXT"phân tích" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0,-0.304) sc2.739 anim[in:Fade In(400ms) out:Text Fade(500ms)]
+  [40.43+2.20] TEXT"hoặc nhấp vào link" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0.035,-0.411) sc0.721 anim[in:Fade In(400ms) out:Fade Out(500ms)]
+  [48.83+1.13] TEXT"rất nhiều tiền" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false bg align=1 pos(-0.389,-0.011) sc1.023 anim[in:Fade In(500ms)]
+-- #17 text
+  [49.07+0.90] TEXT"set up" size=15 font=SFUFuturaRegular.TTF col=0.96,0.78,0.06 bold=true bg align=1 pos(0.087,-0.09) sc4.668 anim[in:Fade In(500ms)]
+-- #18 text
+  [36.17+1.93] TEXT"và" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.11,-0.237) sc1.015 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #19 text
+  [36.43+1.67] TEXT"tặng cho" size=15 font=font.ttf col=0.96,0.78,0.06 bold=true shadow bg align=1 pos(0,-0.304) sc2.739 anim[in:Fade In(400ms) out:Text Fade(500ms)]
+-- #20 text
+  [36.70+1.40] TEXT"mọi người" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0.22,-0.399) sc1.015 anim[in:Fade In(500ms) out:Text Fade(500ms)]
+-- #21 video flag2
+  [17.40+1.27] photo:7161838ef35472566c5008d97e219eba.jpg src0.00 pos(0.323,-0.511) sc0.165 fx:Screen anim[in:Fade In(200ms)]
+-- #22 text
+  [17.40+1.27] TEXT"GPT Image" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(-0.168,-0.492) sc1.491 anim[in:Fade In(200ms)]
+-- #23 video flag2
+  [17.40+1.27] video:COMPOUND src0.00 pos(0,0) sc1 fx:Glow 2{luminance=1,size=0.11} mask MASK:Filmstrip{w=0.5 h=0.08 cx=0.61 cy=-0.14 rot=59 feather=0.17 round=0 inv=false} KF.CommonMaskPositionX[0.00=-1 1.27=0.613] KF.CommonMaskPositionY[0.00=-0.675 1.27=-0.139] KF.CommonMaskRotation[0.00=59] KF.CommonMaskFeather[0.00=0.39 0.67=0.17] KF.CommonMaskSizeWidth[0.00=0.5] KF.CommonMaskSizeHeight[0.00=0.076]
+    == compound "Compound clip6 (1)" 1080x1920 @30 dur=5.00
+    -- #1 text
+      [0.00+1.27] TEXT"GPT Image" size=15 font=SFUFuturaRegular.TTF col=1,0.29,0.38 bold=false shadow bg align=1 pos(-0.168,-0.492) sc1.491
+    -- #2 video flag2
+      [0.00+5.00] photo:111eaf87-1e44-4a6f-92f9-3b8f5465a234.png src0.00 pos(0.32,-0.511) sc0.142
+-- #24 text
+  [16.93+1.73] TEXT"hạn chế dùng" size=15 font=SFUFuturaRegular.TTF col=1,1,1 bold=false shadow bg align=1 pos(0.244,-0.436) sc1.015 anim[in:Fade In(400ms)]
+-- #25 audio
+  [0.00+4.63] audio:VID_20261029_181343_030 src826.87 vol1 denoise
+  [4.63+5.60] audio:VID_20261029_181343_030 src276.53 vol1 denoise
+  [10.23+3.70] audio:VID_20261029_181343_030 src874.73 vol1 denoise
+  [13.93+1.83] audio:VID_20261029_181343_030 src473.77 vol1 denoise
+  [15.77+2.90] audio:VID_20261029_181343_030 src985.70 vol1 denoise
+  [18.67+2.63] audio:VID_20261029_181343_030 src478.60 vol1 denoise
+  [21.73+1.77] audio:VID_20261029_181343_030 src481.67 vol1 denoise
+  [23.50+5.07] audio:VID_20261029_181343_030 src591.77 vol1 denoise
+  [28.57+4.77] audio:VID_20261029_181343_030 src544.80 vol1 denoise
+  [33.33+1.90] audio:VID_20261029_181343_030 src1043.13 vol1 denoise
+  [35.23+3.97] audio:VID_20261029_181343_030 src629.77 vol1 denoise
+  [39.20+3.43] audio:VID_20261029_181343_030 src1090.13 vol1 denoise
+  [42.63+5.57] audio:VID_20261029_181343_030 src676.87 vol1 denoise
+  [48.20+1.77] audio:VID_20261029_181343_030 src682.67 vol1 denoise
+  [49.97+1.60] audio:VID_20261029_181343_030 src1149.87 vol1 denoise
+  [51.57+1.67] audio:VID_20261029_181343_030 src703.50 vol1 denoise
+-- #26 audio
+  [0.00+52.27] audio:YTDown.com_YouTube_Media_8GDI3IvCFZM_Roi-Mot-Ngay-Dewie-OffIcial-Visualizer_011_128k.mp3 src14.73 vol0.56 afade(1533/0)
+  [52.27+0.97] audio:Compound clip4 src0.00 vol1
+    == compound "Compound clip5" 1080x1920 @30 dur=0.97
+    -- #1 audio
+      [0.00+0.67] audio:YTDown.com_YouTube_Media_8GDI3IvCFZM_Roi-Mot-Ngay-Dewie-OffIcial-Visualizer_011_128k.mp3 src67.00 vol0.56 afade(0/0)
+      [0.67+0.30] audio:YTDown.com_YouTube_Media_8GDI3IvCFZM_Roi-Mot-Ngay-Dewie-OffIcial-Visualizer_011_128k.mp3 src67.67 vol0 afade(0/0)
+-- #27 audio
+  [0.43+1.10] audio:Enter / click / select sound (picon)(890908) src0.00 vol0.4
+  [3.70+1.03] audio:Punch stop(52497) src0.00 vol0.32
+  [10.23+1.87] audio:Screen pop-up sound(908375) src0.00 vol0.86
+  [13.93+1.87] audio:Screen pop-up sound(908375) src0.00 vol0.86
+  [17.87+0.30] audio:Digital camera (single-lens reflex camera) shutter sound src0.00 vol1
+  [22.90+1.07] audio:Sounds like time stops (metal, magic) src0.00 vol0.34
+  [25.67+0.33] audio:Click (small button sound) D(971927) src0.00 vol0.47
+  [27.23+0.50] audio:Enter key click keyboard decision(1146481) src0.00 vol0.47
+  [30.70+0.40] audio:Woosh src0.00 vol0.43
+  [32.33+3.13] audio:Woosh with echo src0.00 vol0.35
+  [37.77+1.07] audio:Enter / click / select sound (picon)(890901) src0.00 vol0.56
+  [40.70+7.87] audio:[RISER] Schoon-dong! ! ! src0.00 vol0.43
+  [49.03+1.33] audio:Compound clip15 src0.00 vol1
+    == compound "Compound clip15 (1)" 1080x1920 @30 dur=1.33
+    -- #1 audio
+      [0.00+0.67] audio:SFX_Coin-音效 src0.00 vol0.38
+      [0.67+0.67] audio:SFX_Coin-音效 src0.00 vol0
+-- #28 audio
+  [1.50+7.50] audio:Sound of building up src0.00 vol0.32
+  [15.77+0.73] audio:UI sound/computer system beep(1480110) src0.00 vol1.56
+  [18.33+3.17] audio:Remembering woosh src0.00 vol1
+  [23.97+0.33] audio:Click (small button sound) D(971927) src0.00 vol0.47
+  [32.00+2.37] audio:digital zoom.MP3 src0.00 vol1
+  [34.67+0.50] audio:mixkit-glitch-crackles-1044.wav src0.00 vol1
+  [37.77+0.80] audio:Enter / click / select sound (picon)(890905) src0.00 vol0.56
+  [39.63+1.73] audio:Compound clip16 src0.00 vol1
+    == compound "Compound clip16" 1080x1920 @30 dur=1.73
+    -- #1 audio
+      [0.00+0.87] audio:吃到道具3-音效 src0.00 vol0.53
+      [0.87+0.87] audio:吃到道具3-音效 src0.00 vol0
+  [48.57+4.67] audio:Technology, future, logo, jingle(802061) src0.00 vol0.3 afade(4600/1900)
+-- #29 audio
+  [4.67+1.87] audio:Screen pop-up sound(908375) src0.00 vol0.86
+  [34.60+1.03] audio:Fire magic (Bow!) src0.00 vol0.23
+-- #30 audio
+  [2.07+8.00] audio:Sonar Glow (C).wav src0.00 vol0.49

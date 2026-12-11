@@ -1,0 +1,28 @@
+TRAM 4 · PHASE 3 · LẦN 5 — MOTION CẢ VIDEO 54,4 s (chờ Việt duyệt)
+Việt: "ok duyệt làm motion đi, nhớ là làm clean giống hệt apple, không được để chuyển động chết, sử dụng match cut và mask transition làm chuyển cảnh"
+
+File: TRAM4_P3-lan5_motion.mp4 (1080×1920, có giọng + nhạc) · bản nhẹ _nhe.mp4 (720p) · 2 tờ soát chuyển cảnh (mỗi hàng 1 điểm cắt, 8 frame quanh mốc)
+
+Chuyển động (kiểu Apple):
+- vào = tăng tốc rồi thả mềm, không nảy · vật đã vào chỗ vẫn trôi / phóng chậm (không đứng chết) · motion blur mọi lớp
+- chữ hiện theo từng từ đúng lời thoại
+
+Chuyển cảnh (mask transition + match cut):
+ 4,30 s  hook → A-roll co theo mask bo góc vào widget tối MG1 (đúng drop nhạc)
+ 8,13 s  widget tối bay lên hoá thẻ Trâm, nền trắng → trời
+10,53 s  thẻ Trâm nở ra full khung A-roll (cùng khung hình nên liền)
+15,37 s  A-roll co vào ảnh polaroid "ảnh input"
+17,13 s  sticker "kém" mở iris sang cảnh character sheet
+19,47 s  thẻ mặt giữa nở thành cảnh app (thẻ = ô video "input nét")
+22,37 s  A-roll nở ra từ ô "input nét"
+25,37 s  A-roll co vào cửa sổ kính Omni → camera 3D lùi ra, rack focus Omni → Seedance → Kling
+27,97 s  camera lao tới → A-roll thu 112 → 100 % (match cut theo zoom)
+29,47 s  A-roll co vào clip của thẻ Seedance
+33,10 s  dòng model trong bảng Higgsfield nở ra cảnh Omni
+36,53 s  vuốt ngang kiểu iOS sang Kling
+40,50 s  A-roll nở ra từ clip Kling
+45,83 s  A-roll co vào ảnh tròn anh Hiếu
+50,67 s  A-roll nở ra từ thẻ hồ sơ
+
+Còn placeholder: clip mẫu ở MG2 / MG4 (clip AI Trâm, cho chạy chậm 50–60 % để luôn thấy mặt), nhãn "clip mẫu (thay sau)".
+Cần Việt: góp ý theo mốc giây (chỗ nào nhanh/chậm, chuyển cảnh nào chưa ưng). Duyệt xong → bản 4K + tách lớp.

@@ -1,0 +1,5 @@
+chat 1920x1080 30fps 342.0f
+SHOWCASE 33 shot, frame 342 → 908
+font file MASTERY = C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Heavy.otf
+font MASTERY = SFProDisplay-Heavy · label = SFProDisplay-Semibold · placeholder = SFProDisplay-Medium
+MASTER 1045f · project G:\Duc Viet\MagentX\TEST ANIMATION\1411\AIMM_HOI-THAM\02_PROJECT-AE\HOITHAM_v01.aep

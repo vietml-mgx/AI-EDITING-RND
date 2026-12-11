@@ -1,0 +1,5 @@
+﻿# npm ls --depth=0  (G:\Duc Viet\CLAUDE CODE\viet-motion)
+viet-motion@ G:\Duc Viet\CLAUDE CODE\viet-motion
++-- @huggingface/transformers@4.3.2
+`-- @remotion/install-whisper-cpp@4.0.541
+

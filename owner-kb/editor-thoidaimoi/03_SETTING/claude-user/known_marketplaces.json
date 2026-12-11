@@ -1,0 +1,18 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "C:\\Users\\ceomg\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-12-07T04:11:26.037Z"
+  },
+  "editor-thoidaimoi": {
+    "source": {
+      "source": "directory",
+      "path": "D:\\EDITOR-THOIDAIMOI\\01_PLUGIN"
+    },
+    "installLocation": "D:\\EDITOR-THOIDAIMOI\\01_PLUGIN",
+    "lastUpdated": "2026-12-08T04:35:58.524Z"
+  }
+}

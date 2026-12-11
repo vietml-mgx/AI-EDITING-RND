@@ -1,0 +1,19 @@
+﻿TRAM 4 · Phase 3 lần 1 · STYLEFRAME 10 khung (chờ Việt duyệt look rồi mới animate)
+
+Nền xen kẽ: MG1 trắng ngà → thẻ nhân vật trời → MG2 trắng ngà (2 nhịp) + trời (nhịp 3) → MG3 trời → MG4 trắng ngà → MG5 trời.
+Chữ Bricolage khít, cụm 2 tầng sát nhau như A-roll · xanh = đúng (chữ #007A55 / khối #00F7A9), đỏ #EE254F = sai · UI trắng trên nền sáng, kính trên nền trời · bóng mức 2 đã duyệt.
+
+1  MG1 4,3–8,1 s   "model chỉ là phần nhỏ" — thanh dung lượng kiểu iOS: model = đoạn mint nhỏ, phần lớn = "?" · ít ai để ý (đỏ)
+2  Thẻ nhân vật 8,1–10,5 s — khung Trâm của bạn (giữ đúng vị trí bản cắt thô) nổi trên trời + pill "trâm · magentx"
+3  MG2a 15,4 s   ảnh input mờ → video kém (thẻ ảnh mờ → thẻ video vỡ ô, nhãn đỏ)
+4  MG2b 17,1 s   thiếu character sheet (thẻ trống viền đứt + ✕) → 3 cảnh 3 mặt khác nhau (≠)
+5  MG2c 19,5 s   cùng 1 model (chip Seedance 2.5) · 2 video: input nét ✓ / input mờ ✕
+6  MG3 25,4 s    không có model nào xịn nhất — nhãn "xịn nhất #1" bị gạch đỏ, 3 model ngang hàng
+7–9 MG4 29,5–40,5 s — BẢNG CHỌN MODEL THẬT của Higgsfield (chụp từ tài khoản bạn, chỉ 3 model trong kịch bản) + vòng mint chạy theo model đang nói + thẻ thế mạnh: Seedance 2.5 (1080p · 4–30 s · giữ mặt, gen tới 30 giây) · Gemini Omni Flash 1.2 (4K · 3–15 s · thoại tiếng Việt) · Kling 4.0 (1080p · 3–30 s · chuyển động mạnh, giá mềm, test nhiều bản). Thông số lấy đúng từ trang Higgsfield.
+10 MG5 45,8–50,7 s — logo AI MEDIA MASTERY + thẻ kính anh Hiếu + 3 dấu tích: đánh giá output / biết sai ở đâu / sửa đúng chỗ
+
+Khi animate (sau khi duyệt):
+- Chuyển A-roll ↔ MG như ref 062: cuối A-roll khung Trâm co thành thẻ bo góc có bóng trong ~4 frame → thẻ thành vật trong MG (thẻ video / thẻ nhân vật); MG ra thì thẻ phình lại thành A-roll.
+- Easing gia tốc rồi thả, motion blur nhẹ, không đứng chết (giống Phase 2).
+
+Placeholder: clip trong các thẻ = clip Trâm AI có sẵn (ELEMENTS\1108). MG2 cần cặp video thật (cùng model, khác input) và 3 cảnh khác mặt; MG4 clip mẫu từng model (đang ghi "clip mẫu (thay sau)").

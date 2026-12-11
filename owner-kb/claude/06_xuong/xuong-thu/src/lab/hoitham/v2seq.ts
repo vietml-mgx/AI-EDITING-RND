@@ -1,0 +1,3 @@
+// TỰ SINH — số khung JPEG (24 fps) mỗi chuỗi; S02/S06/S32/S39/S40 = nội suy optical flow (gốc ~16–18 khung thật/s)
+export const SEQN: Record<string, number> = {S02: 34, S03: 53, S04: 55, S05: 35, S06: 50, S08: 47, S09: 65, S12: 60, S13: 55, S16: 48, S17: 23, S18: 38, S19: 34, S20: 44, S21: 53, S22: 55, S23: 36, S24: 40, S25: 41, S26: 61, S28: 60, S29: 47, S31: 41, S32: 60, S33: 38, S34: 46, S35: 43, S38: 52, S39: 40, S40: 60, S41: 46, S43: 60, sky_T2: 140, sky_T3: 180, sky_T4: 300, S13_slow: 80, S31_slow: 63, S41_slow: 67};
+// *_slow = v2_slow.py (đoạn chậm nội suy, không nội suy qua vết cắt) — dùng ở đoạn cặp dự án

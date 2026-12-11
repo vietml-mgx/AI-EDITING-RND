@@ -1,0 +1,22 @@
+TRAM 4 · Phase 3 lần 10 · thay 13 ô placeholder bằng footage gen trên Higgsfield (15/11)
+Video: TRAM4_P3-lan10_thay-placeholder.mp4 (54,4 s, có tiếng) · bản nhẹ _nhe.mp4 · tờ soát so-cac-o-da-thay.jpg
+Thẻ cuối dùng ảnh anh Hiếu mới (lần 10, folder 16).
+
+Ô → footage (file trong _AE\footage\gen\)
+ 1  A1 thẻ "Seedance 2.5 · chưa đẹp"  ← o01 (Seedance 2.5 gen từ character sheet MỜ) + AE vỡ ô/mờ
+ 2  A2 thẻ "đẹp"                       ← o02 (Seedance 2.5 bản nét ô 9, cắt ngang)
+ 3  A2 thẻ "xấu"                       ← o03 (bản mờ ô 10, cắt ngang) + AE vỡ ô
+ 4  MG2 polaroid "ảnh input"           ← o04 mặt character sheet Trâm (AE làm mờ dần)
+ 5  MG2 polaroid "video"               ← o05 (bản mờ, cắt vuông) + AE vỡ ô
+ 6–8 MG2 "mỗi cảnh 1 mặt"              ← o06–o08 (3 character sheet đã chỉnh mắt/mũi/môi) — bỏ đổi màu giả cũ
+ 9  MG2 ô "input nét" + ảnh nhỏ        ← o09 (Seedance 2.5, ô 9 bản B) + o04
+10  MG2 ô "input mờ" + ảnh nhỏ         ← o10 (cùng prompt, input mờ) + AE vỡ ô · ảnh nhỏ o04 + AE mờ
+11  MG4 clip mẫu Seedance 2.5          ← o11 (ô 11 bản B, 3 cảnh, cắt còn 4 s giữ đủ 3 cảnh)
+12  MG4 clip mẫu Gemini Omni Flash 1.2 ← o12 (thoại "Chào cả nhà, hôm nay mình review model mới nha")
+13  MG4 clip mẫu Kling 4.0             ← o13 (Kling bản B, xoay người váy bung)
+Nhãn "clip mẫu (thay sau)" đã gỡ.
+
+Ghi chú: các bản Seedance dùng draft 480p (Việt chọn, không nâng), đủ nét cho bản 1080p vì các ô nhỏ.
+Higgsfield: dự án Cinema Studio "TRAM 4 · thay placeholder (Trâm - model xịn chưa chắc đẹp)" — folder 00–07 + 99 (bản bỏ).
+Credit đã tiêu: 252,25 / 700.
+Script: _AE\script\jsx\p3_thay_placeholder.jsx (thay nguồn trong precomp "THE …", không dựng lại P3).

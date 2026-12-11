@@ -1,0 +1,29 @@
+TRAM 4 · thay placeholder · PROMPT BẢN ĐẸP v2 (Việt 15/11: bối cảnh gen riêng không người + character sheet có sẵn; chỉ dùng ảnh tham chiếu, KHÔNG start/end frame)
+Trần 700 credit.
+
+=== Ô 9 (đẹp) + Ô 10 (xấu, cùng prompt) · Seedance 2.5 omni_reference · 5 s · 3:4 · không tiếng ===
+Ô 9 : @Image1 = character sheet Trâm (NÉT) · @Image2 = bối cảnh trống studio (plate B) · @Video1 = blocking O9 → draft 480p ×3 (45 cr) → Việt chọn → nâng 720p (35 cr)
+Ô 10: @Image1 = character sheet Trâm MỜ (làm trên máy) · còn lại y hệt → draft 480p ×1 (15 cr), dùng luôn
+
+REFERENCES: @Image1 is the character sheet: it defines only the young woman's identity (face, short layered black pixie hair with wispy bangs) and outfit (black knit V-neck sweater vest over an oversized white collared shirt, long black tiered skirt, black loafers). @Image2 is the empty location: a minimal ivory-white studio with a light oak stool, a large window on screen-right and a small plant; keep its camera angle, framing and light. @Video1 is grey-box blocking that defines ONLY camera movement, timing, her position and head direction; never copy its colors or shapes. Color code in @Video1: red = where she looks, green = sides and top, black = back, grey floor tiles = 1 m.
+SHOT: one continuous 5-second shot, vertical 3:4, 24 fps, no cuts. She sits on the oak stool, body angled toward screen-right, face toward the camera, hands resting on her lap; soft window light from screen-right.
+0.0-1.4 s: she looks into the camera, calm, breathing softly; the camera slowly pushes in.
+1.4-2.1 s: she turns her head toward the bright window on screen-right; light catches her face and hair.
+2.1-3.1 s: she holds, eyes on the window, a soft smile.
+3.1-3.9 s: she turns back to the camera.
+3.9-5.0 s: she looks into the lens with a warm, natural smile; the camera finishes its slow push-in to a waist-up medium close-up with a slight arc to the right.
+LIGHT & COLOR: soft daylight from the window on screen-right, ivory walls, gentle graded shadows, deep clean blacks on the vest, crisp clean white shirt, natural true-to-life skin with real texture.
+RULES / HOLD: the same face and outfit in every frame; hair moves naturally; no extra people, no text.
+AVOID: morphing face, warped hands, extra fingers, plastic skin, flicker, jump cuts, text, watermark.
+
+=== Ô 11 · Seedance 2.5 omni_reference · 6 s · 9:16 · 3 cảnh · không tiếng ===
+@Image1 = character sheet Trâm · @Image2 = bối cảnh trống phố (plate C2) · @Image3 = bối cảnh trống phố (plate C1) · @Video1 = blocking O11 → draft 480p ×3 (54 cr) → Việt chọn → nâng 720p (42 cr)
+
+REFERENCES: @Image1 is the character sheet: it defines only the young woman's identity (face, short layered black pixie hair with wispy bangs) and outfit (black knit V-neck vest, white collared shirt, long black tiered skirt, black loafers). @Image2 and @Image3 are the empty location: a quiet Hanoi sidewalk in early morning sun, a pale yellow French-colonial wall with green shutters, tree trunks and dappled leaf shadows. SHOT 1 uses the camera angle of @Image2, SHOT 3 the camera angle of @Image3. @Video1 is grey-box blocking that defines ONLY camera positions, lenses, cut timing and her walking path; never copy its colors or shapes; the grey poles give only tree-trunk positions and height. Color code: red = her face direction, green = sides and top, black block = long skirt, grey tiles = 1 m.
+OUTPUT: 6 seconds, vertical 9:16, 24 fps, exactly 3 shots joined by hard cuts at 2.0 s and 4.0 s. The yellow wall is always on screen-right, receding to the left.
+SHOT 1 (0.0-2.0 s): medium shot, 50mm, camera at chest height on the street side, diagonal to the wall; she walks close along the yellow wall toward the camera, body three-quarter, looking into the lens; the camera drifts back with her.
+SHOT 2 (2.0-4.0 s): medium-wide side shot, 50mm, camera tracking parallel from the street side; she walks toward screen-right with the wall behind her; at 3.2 s she glances at the camera.
+SHOT 3 (4.0-6.0 s): medium close-up, 85mm, eye level; she slows to a stop, turns her body toward the street (screen-left) and looks back over her shoulder into the lens with a soft smile.
+LIGHT & COLOR: warm low morning sun from screen-left, soft green leaf shadows on the yellow wall, gentle warm haze, natural true-to-life skin, deep clean blacks, the white shirt stays clean white. Same grade and light in all 3 shots.
+RULES: the SAME face, hair and outfit in all 3 shots, identity identical across cuts; no other people near her; no cars in frame.
+AVOID: face changing between shots, morphing, warped hands, extra limbs, flicker, text, watermark.

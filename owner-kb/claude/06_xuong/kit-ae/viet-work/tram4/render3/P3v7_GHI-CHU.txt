@@ -1,0 +1,6 @@
+﻿TRAM 4 · PHASE 3 · LẦN 7 — đoạn AI Media Mastery (45,8–50,7 s) dùng LOGO ĐỘNG
+Việt: "dùng bản motion logo của ai media mastery đi, tìm trong folder MagentX LoGo thử xem"
+- logo động: MAGENTX LOGO\AIMM_Logo_Intro_10s_9x16_2.mov (ProRes 4444 có alpha) — chevron lướt vào → "AI MEDIA" → "MASTERY" gõ từng chữ màu → nhãn "BY iamhhieu"
+- chạy nhanh ~1,7× để khớp lời: chữ "AI MEDIA" hiện ~46,6 s đúng lúc nói "AI Media Mastery", logo hoàn chỉnh ~47,5 s rồi giữ tới hết đoạn
+- giữ glow + blur viền mức 2 (Việt chọn), không có mảng trắng phía sau
+- phần còn lại của video giữ nguyên

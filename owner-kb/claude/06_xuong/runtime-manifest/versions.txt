@@ -1,0 +1,10 @@
+﻿Ngay ghi: 2026-11-16T16:45:30
+Windows: Microsoft Windows 11 Pro 10.0.26300
+Node: v26.13.0
+npm: 11.20.0
+ffmpeg: ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+capcut-cli: 0.33.1
+uv: uv 0.13.7 (316c827e0 2026-11-03 x86_64-pc-windows-msvc)
+Blender (portable): 5.3
+CapCut: 9.7.1.4203
+After Effects: Adobe After Effects 2027

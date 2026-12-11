@@ -1,0 +1,84 @@
+{
+  "_note": "Plan cho ví dụ Mode A 'quầy cà phê' (references/example-mode-a-cafe.md). Máy gốc là một take tĩnh ở đầu quầy, thấy cả hai người ở góc nghiêng.",
+  "anchor": {
+    "name": "pale oak counter, long axis 9–3",
+    "center": [
+      0,
+      0
+    ]
+  },
+  "aspect": 1.7778,
+  "sun": {
+    "from_clock": 9,
+    "elevation_deg": 15
+  },
+  "subjects": [
+    {
+      "id": "BARISTA",
+      "label": "barista behind the counter",
+      "pos": [
+        0,
+        0.6
+      ],
+      "facing_clock": 6
+    },
+    {
+      "id": "CUSTOMER",
+      "label": "customer in front of the counter",
+      "pos": [
+        0,
+        -0.6
+      ],
+      "facing_clock": 12
+    }
+  ],
+  "axis": [
+    "BARISTA",
+    "CUSTOMER"
+  ],
+  "reference_camera": {
+    "clock": 3,
+    "r": 2.5
+  },
+  "shots": [
+    {
+      "id": "01",
+      "label": "tabletop macro on the pour",
+      "pos": [
+        0.35,
+        -0.05
+      ],
+      "look_at": [
+        0.1,
+        0.35
+      ],
+      "dfov": 18
+    },
+    {
+      "id": "02",
+      "label": "saucer-mounted ride across the counter",
+      "mode": "special",
+      "note": "camera on the saucer rim, travelling north to south, looking south"
+    },
+    {
+      "id": "03",
+      "label": "front three-quarter on the customer",
+      "clock": 1.5,
+      "r": 1.2,
+      "look_at": "CUSTOMER",
+      "dfov": 29,
+      "aim_offset_deg": 6
+    },
+    {
+      "id": "04",
+      "label": "back three-quarter past his shoulder onto the barista",
+      "pos": [
+        0.8,
+        -1.2
+      ],
+      "look_at": "BARISTA",
+      "aim_offset_deg": -8,
+      "dfov": 35
+    }
+  ]
+}

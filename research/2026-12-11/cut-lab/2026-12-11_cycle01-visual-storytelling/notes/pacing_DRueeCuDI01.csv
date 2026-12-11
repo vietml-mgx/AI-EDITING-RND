@@ -1,0 +1,25 @@
+﻿shot,in_frame,out_frame,in_s,out_s,dur_frames,dur_s,shot_size,content,beat
+1,0,7,0.00,0.32,8,0.32,ECU,"macro mắt, chữ 'This'→'intro'",hook
+2,8,10,0.32,0.44,3,0.12,WS,"góc cao, bàn dựng tối, softbox",hook
+3,11,13,0.44,0.56,3,0.12,MS,"nghiêng, editor bên laptop",hook
+4,14,17,0.56,0.72,4,0.16,OTS,"qua vai, màn hình tím, tối",hook
+5,18,22,0.72,0.92,5,0.20,MS,"bóng người (silhouette) trước rèm sáng",hook
+6,23,48,0.92,1.96,26,1.04,WS,"ngang, editor ở bàn, tai nghe",hook-long
+7,49,73,1.96,2.96,25,1.00,MCU,"A-roll chặt",promise
+8,74,109,2.96,4.40,36,1.44,MS,"A-roll lùi ra (punch-out), chữ HOOK sau đầu",promise
+9,110,133,4.40,5.36,24,0.96,GFX,"thẻ trắng, chữ nhỏ",problem
+10,134,161,5.36,6.48,28,1.12,CU→WS,"B/W, zoom-out có méo ống kính",problem
+11,162,211,6.48,8.48,50,2.00,WS,"B/W, khung thu nhỏ dần, tay che ống kính",problem
+12,212,254,8.48,10.20,43,1.72,MCU,"A-roll chặt",turn
+13,255,281,10.20,11.28,27,1.08,MS,"A-roll lùi ra, 'even better option?'",turn
+14,282,290,11.28,11.64,9,0.36,ECU,"B/W macro ngón tay trên bàn phím",reveal
+15,291,296,11.64,11.88,6,0.24,ECU,"macro ngón tay trên trackpad",reveal
+16,297,305,11.88,12.24,9,0.36,ECU,"macro timecode 00:00:05:00",reveal
+17,306,327,12.24,13.12,22,0.88,ECU,"macro UI 'counting frames'",reveal
+18,328,349,13.12,14.00,22,0.88,GFX,"thẻ đen, chữ nhỏ",reveal
+19,350,380,14.00,15.24,31,1.24,GFX,"thẻ trắng 'this sequence … clips.' + thanh 8 3 3 4 5 x",reveal
+20,381,479,15.24,19.20,99,3.96,SPLIT,"chia đôi: màn hình Premiere (trên) + A-roll (dưới)",demo
+21,480,571,19.20,22.88,92,3.68,SCREEN,"full màn hình timeline, con trỏ, nhãn '8 frame clip / 3 frames each'",demo
+22,572,778,22.88,31.16,207,8.28,SPLIT,"chia đôi lần 2: '4 frames / 5 frames / one long … / add smooth zoom'",demo
+23,779,827,31.16,33.12,49,1.96,GFX,"thẻ trắng, khung nhỏ phát lại chuỗi hook (8-3-3-4-5-26 bên trong)",payoff
+24,828,851,33.12,34.08,24,0.96,MCU,"A-roll chặt, câu cuối",out

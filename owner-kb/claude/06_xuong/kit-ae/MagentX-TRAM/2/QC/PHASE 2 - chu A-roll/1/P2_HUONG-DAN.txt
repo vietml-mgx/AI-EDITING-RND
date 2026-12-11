@@ -1,0 +1,61 @@
+TRAM 2 · PHASE 2 — CHỮ TRÊN A-ROLL · lần 1 (14/11/2026) · dựng bằng After Effects 2027
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+FILE TRONG THƯ MỤC NÀY
+1. P2_xem-thu_cat-tho+chu+nhac.mp4          BẢN GHÉP để xem thử (1080×1920): hình cat_tho + lớp chữ + mix nhạc Phase 1.
+   P2_xem-thu_ban-nhe-dien-thoai.mp4        Bản nhẹ 720×1280 để xem trên điện thoại.
+2. P2_LOP-CHU_ProRes4444_2160x3840.mov      LỚP CHỮ để tự ghép với footage gốc: ProRes 4444 có alpha (premultiplied), dài cả clip.
+                                            Đặt ở 0:00, track trên A-roll, Scale 100 %, Blend Normal. Timeline 4K 9:16 thì thả vào là khớp.
+   P2_LOP-CHU_ProRes4444_1080x1920.mov      Cùng lớp chữ, bản dựng gốc 1080×1920 (dùng nếu project CapCut là 1080×1920).
+3. P2_demo-sheet.jpg                        Tờ 14 khung: mọi cụm chữ / hộp nhãn trên hình.
+Project AE: QC\_AE\TRAM2_v01.aep — comp "CHU" (lớp chữ; lớp footage trong đó là guide layer, không vào bản xuất), comp "XEM_P2" (chữ + hình).
+Script dựng: QC\_AE\script\jsx\t2_chu.jsx (sửa chữ / vị trí / mốc rồi chạy lại là ra comp mới).
+
+LƯU Ý VỀ ĐỘ PHÂN GIẢI
+Bản dựng trong AE là 1080×1920. File 2160×3840 là bản phóng 2× (lanczos) từ bản 1080 để thả vào timeline 4K ở 100 %, không phải render gốc 4K.
+Xuất cuối 1080 / 1440 thì không khác; nếu Việt cần chữ nét gốc ở 4K thì báo, mình render lại riêng ở 4K.
+Phần chữ "sau đầu" (chữ "fail" ở 7,9 s và số "5" ở 29,9 s) đã khoét sẵn theo matte người → vẫn chỉ 1 lớp, không cần lớp TRƯỚC / SAU riêng.
+Matte lấy từ đúng cat_tho.mp4: nếu Việt đổi khung (zoom / dịch) A-roll ở 2 đoạn đó thì phần khoét sẽ lệch → báo mình xuất lại.
+
+HỆ CHỮ ĐÃ DÙNG
+- Font: Futura (chữ thường) + Playfair Display nghiêng cho từ nhấn. Màu: trắng kem #F4F1EA, nhấn mint #00F7A9 (1 nhấn mỗi cụm), hộp teal #022A32.
+- Mỗi từ hiện đúng frame nó được nói (mốc từng từ: QC\_AE\script\words.json, khớp bằng PhoWhisper), mờ + nhoè + trồi 5–6 frame.
+- Cảnh RỘNG: cụm 2 cỡ (nhỏ ≈ 50 px : to ≈ 180–215 px ≈ 1 : 4), xếp so le chéo kiểu @ant.lon, từ khoá có glow, đặt ở vùng tối trên đầu.
+- Cảnh CẬN: hộp nhãn teal ở ngực (hộp nhỏ dẫn ở trên-trái, hộp chính ở dưới-phải), vì chữ trần trên áo kem không đọc được.
+- Mỗi cụm nhích to dần 1 %/giây (không đứng chết); hộp nhãn bung ngang có motion blur.
+
+DANH SÁCH CỤM (giây trên timeline)
+ 0,0–3,6   hook: video AI mà / càng mờ / lại càng tốt / nghe sai sai ha.
+ 4,2–6,0   hộp: mình là trâm · đến từ magentx
+ 6,1–8,4   thì hầu như lần gen / đầu tiên / nào của mình cũng / fail (chui sau đầu)
+ 8,4–10,7  (để trống cho MG1)
+10,8–13,1  kể cả lúc mình xài / model xịn / như [seedance 2.5]
+13,1–15,4  hộp: nên lần đầu cứ thử · bản chất lượng thấp trước
+15,5–16,8  nhưng mà thử cũng phải / đúng / cách
+16,8–18,7  chứ không thôi là / mất tiền / 2 lần / á nha.
+18,8–19,7  tại vì / trước đây / mình
+19,7–27,1  (để trống cho MG2)
+27,2–30,6  hộp: vậy nên anh hiếu chỉ mình · chế độ bản nháp · rẻ hơn khoảng 5 lần + số 5 to sau đầu
+30,6–36,9  (để trống cho MG3)
+37,0–39,0  hộp: nhưng mà chỉ nhiêu đó thôi · thì chưa đủ
+39,0–42,1  (để trống cho MG4)
+42,2–44,2  vậy nên ở + logo AI MEDIA MASTERY (MagentX\Typo\Typo-07.png)
+44,2–48,9  (để trống cho B-roll anh Hiếu + MG5)
+49,0–52,4  3 hộp bậc thang: sửa đúng chỗ · thử ít lần · tiết kiệm thiệt
+52,5–55,8  CTA: và hãy / nhắn tin / cho tụi mình / để biết thêm thông tin nha.
+
+TỰ SOÁT + CHẤM CHÉO (1 agent độc lập chấm tờ demo bản đầu, không biết ý đồ của mình)
+Bản đầu được chấm: font 7 · màu 8 · xếp kiểu ant.lon 7 · style VML 8 · dễ đọc 7 · vùng an toàn 8 · dấu / chồng chữ 6,5 · clean 7,5 → "đạt có điều kiện", không lỗi nặng.
+Đã sửa theo góp ý (bản đang giao): bỏ dấu phẩy cuối từ to · dấu "ầ" không còn chọc dòng trên · "đúng / cách" tách 2 tầng (trước rộng 83 % khung) ·
+"2 lần" không còn chạm "tiền" · chỉ còn 2 cỡ chữ ("seedance 2.5" thành thẻ tag, "cho tụi mình" lên cùng bậc chữ to) · "×5" bị tóc che → đổi thành số "5" lộ rõ ·
+dòng chốt nhỏ thêm bóng đậm · hộp nhãn dịch xuống che hẳn huy hiệu áo · 3 hộp cuối bậc thang đều, chỉ hộp chốt có màu nhấn · chữ "fail" giữ lâu hơn (trước chỉ 6 frame).
+Chưa soát được: mình không nghe được tiếng nên độ khớp chữ–lời dựa hoàn toàn vào mốc máy khớp (sai số thường ±1–2 frame).
+
+CẦN VIỆT XÁC NHẬN
+1. Hướng chung: cụm chữ trên đầu (cảnh rộng) + hộp nhãn ở ngực (cảnh cận) có đúng ý "clean + đậm style Việt Mỏi Lưng" chưa?
+2. Màu nhấn đang là mint MagentX #00F7A9 (clip Việt Mỏi Lưng dùng xanh #2BD378). Giữ mint hay đổi?
+3. Futura trong AE đang là bản BOOK (mảnh hơn Regular ~10 %): After Effects không nạp được SFU Futura Regular vì file Regular / Book / Light khai trùng tên.
+   Mình đã tạo sẵn bản Regular đổi tên nội bộ ở G:\Duc Viet\setup\CLAUDE\fonts\SFUFuturaVML-Regular.ttf nhưng CHƯA cài (lệnh cài font bị chặn quyền).
+   Việt chuột phải file đó → Install, báo mình, mình đổi 1 biến và xuất lại là ra đúng Regular.
+4. Logo AI MEDIA MASTERY ở 43 s lấy từ MagentX\Typo\Typo-07.png (chữ hoa theo logo gốc) — dùng logo này đúng chưa?
+5. Chữ ở câu "nên lần đầu cứ thử … bản chất lượng thấp trước": máy nghe ra 3 kiểu (ở / gọi / loại) nên mình không hiện từ đó lên hình.

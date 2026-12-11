@@ -1,0 +1,32 @@
+TRAM 2 · PHASE 4 — B-ROLL · lần 1 (14/11/2026)
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+FILE TRONG THƯ MỤC NÀY
+1. P4_xem-thu_cat-tho+chu+MG+broll+nhac.mp4     BẢN GHÉP để xem thử (1080×1920): footage + B-roll hook + chữ + 5 MG + ô B-roll nền đen + mix nhạc Phase 1.
+   P4_xem-thu_ban-nhe-dien-thoai.mp4             Bản nhẹ 720×1280.
+2. B0_HOOK_00.87-01.77_AI-vo-hat_ProRes422HQ_2160x3840.mov
+      B-roll hook (27 frame): hình AI vỡ hạt đúng lúc nói "càng mờ lại càng…", cắt về Trâm ở chữ "tốt".
+      Nguồn: element có sẵn của Việt  MagentX\ELEMENTS\1108 (1)\tram_ai_pixel_hook.mp4, đoạn 4,40–5,30 s (cận mặt).
+      ĐẶT Ở: 0:00:26 (frame 26 = 0,867 s) → hết frame 52 (cảnh Trâm về lại ở frame 53 = 1,767 s).
+      THỨ TỰ TRACK: nằm TRÊN footage nhưng DƯỚI lớp chữ Phase 2 (để cụm "video AI mà / càng mờ" vẫn đè lên hình này).
+      Đây là phần mình tự thêm (tuỳ chọn): không thích thì bỏ lớp này, mọi thứ khác không đổi.
+3. BROLL1_44.20-46.73_NEN-DEN_anh-Hieu-dang-giang_ProRes422HQ_2160x3840.mov
+      Ô B-ROLL NỀN ĐEN (76 frame) cho câu "anh hiếu không chỉ hướng dẫn bạn dùng tool hay copy prompt,".
+      ĐẶT Ở: 0:44:06 (frame 1326 = 44,20 s) → hết frame 1401 (46,70 s). Trong ô có ghi sẵn nội dung cần thay.
+      Cần footage thật: anh Hiếu đang giảng / chỉ lỗi trên màn hình (mình không có footage anh Hiếu nào được phép dùng trên máy nên để đen như Việt dặn).
+
+B-ROLL / CLIP CÓ SẴN ĐÃ DÙNG BÊN TRONG MG (Phase 3)
+- MG2: tram_ai_draft480_A.mp4 (thẻ "chất lượng thấp", có thêm mosaic + nhoè) và tram_ai_hd1080_B.mp4 (thẻ "full hd").
+- MG3: tram_ai_hd1080_B.mp4 (cùng 1 clip: nửa nháp vỡ hạt ↔ nửa nét, để nói "giữ y nguyên, chỉ nét hơn").
+Tất cả đều lấy từ MagentX\ELEMENTS\1108 (1)\ — coi như placeholder: Việt có clip gen thật (bản nháp + bản nâng 1080 của CÙNG 1 lần gen) thì đưa mình thay, MG3 sẽ thật hơn nhiều.
+
+CHƯA LÀM (và vì sao)
+- Quay màn hình Higgsfield bằng OBS: chưa quay. Chỗ hợp nhất là 28,3–30,6 s ("chế độ bản nháp, rẻ hơn khoảng 5 lần") — hiện đang là cảnh cận + hộp nhãn + số 5.
+  Nếu Việt muốn thay bằng cảnh thật trên Higgsfield (bật Draft mode, số credit đổi) thì nói, mình quay riêng vùng bảng điều khiển (không dính số dư / tên tài khoản).
+- Higgsfield: KHÔNG tạo ảnh nào, 0 / 20 credit đã tiêu.
+- Các ý trong bộ markers cũ của Việt (ELEMENTS\1108 (1)\markers) mà bản này chưa có hình riêng: "logo / giao diện Seedance 2.5" (đang là thẻ tag chữ), "tiền bay / đốt tiền" (đang là 2 đồng credit trong MG2), "lớp học AI Media Mastery" (đang là logo trên A-roll).
+
+TỰ SOÁT
+[đạt] B-roll hook: vào đúng frame 26 (chữ "càng"), ra đúng frame 53 (chữ "tốt"); chữ đọc được trên nền tóc tối.
+[đạt] Ô nền đen: đúng 76 frame, mép vào / ra không lộ khung A-roll lạc.
+[chú ý] B-roll hook che mặt Trâm 0,9 s ngay giây đầu — đổi lại có "bằng chứng bằng hình" cho câu hook. Việt quyết giữ hay bỏ.

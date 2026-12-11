@@ -1,0 +1,6 @@
+{
+  "name": "editor-thoidaimoi",
+  "version": "1.1.0",
+  "description": "Dựng motion graphics trong After Effects bằng keyframe (không expression trừ khi được yêu cầu), workflow chốt look → chốt timecode → dựng → QC chéo, kho ref học chuyển động",
+  "author": { "name": "MagentX" }
+}

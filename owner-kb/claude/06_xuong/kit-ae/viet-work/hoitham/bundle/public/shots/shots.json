@@ -1,0 +1,258 @@
+{
+ "S02": {
+  "clip": "1",
+  "src_a": 11.65,
+  "src_b": 13.05,
+  "dai": 1.4,
+  "goi_y_vao": 0.1,
+  "canh": "đẩy máy vào macro tai nghe đồng"
+ },
+ "S03": {
+  "clip": "1",
+  "src_a": 13.3,
+  "src_b": 15.5,
+  "dai": 2.2,
+  "goi_y_vao": 0.1,
+  "canh": "flycam thẳng đứng, rặng dừa + xuồng"
+ },
+ "S04": {
+  "clip": "1",
+  "src_a": 33.9,
+  "src_b": 36.2,
+  "dai": 2.3,
+  "goi_y_vao": 0.1,
+  "canh": "bà cụ đeo tai nghe, bokeh concert"
+ },
+ "S05": {
+  "clip": "1",
+  "src_a": 50.05,
+  "src_b": 51.55,
+  "dai": 1.5,
+  "goi_y_vao": 0.1,
+  "canh": "đường băng hồng mở ra"
+ },
+ "S06": {
+  "clip": "1",
+  "src_a": 53.1,
+  "src_b": 55.2,
+  "dai": 2.1,
+  "goi_y_vao": 0.1,
+  "canh": "cánh thiên thần trên runway"
+ },
+ "S08": {
+  "clip": "2",
+  "src_a": 24.2,
+  "src_b": 26.2,
+  "dai": 2.0,
+  "goi_y_vao": 0.1,
+  "canh": "cô gái bịt tai lông, núi tuyết"
+ },
+ "S09": {
+  "clip": "2",
+  "src_a": 49.2,
+  "src_b": 51.9,
+  "dai": 2.7,
+  "goi_y_vao": 0.1,
+  "canh": "macro sợi vải phát nhiệt cam"
+ },
+ "S12": {
+  "clip": "2",
+  "src_a": 73.5,
+  "src_b": 76.0,
+  "dai": 2.5,
+  "goi_y_vao": 0.1,
+  "canh": "chạy trên tuyết lúc hoàng hôn"
+ },
+ "S13": {
+  "clip": "2",
+  "src_a": 75.7,
+  "src_b": 78.0,
+  "dai": 2.3,
+  "goi_y_vao": 0.1,
+  "canh": "2 khuôn mặt ngược nắng vàng"
+ },
+ "S16": {
+  "clip": "3",
+  "src_a": 15.9,
+  "src_b": 17.9,
+  "dai": 2.0,
+  "goi_y_vao": 0.1,
+  "canh": "DJ neon sân thượng"
+ },
+ "S17": {
+  "clip": "3",
+  "src_a": 19.7,
+  "src_b": 20.65,
+  "dai": 0.95,
+  "goi_y_vao": 0.1,
+  "canh": "fisheye guitar + sét"
+ },
+ "S18": {
+  "clip": "3",
+  "src_a": 23.75,
+  "src_b": 25.35,
+  "dai": 1.6,
+  "goi_y_vao": 0.1,
+  "canh": "sân thượng graffiti nhìn từ trên"
+ },
+ "S19": {
+  "clip": "3",
+  "src_a": 25.05,
+  "src_b": 26.45,
+  "dai": 1.4,
+  "goi_y_vao": 0.1,
+  "canh": "đĩa than, cô gái tí hon"
+ },
+ "S20": {
+  "clip": "4",
+  "src_a": 8.05,
+  "src_b": 9.9,
+  "dai": 1.85,
+  "goi_y_vao": 0.1,
+  "canh": "bé gái cười cận mặt"
+ },
+ "S21": {
+  "clip": "4",
+  "src_a": 38.1,
+  "src_b": 40.3,
+  "dai": 2.2,
+  "goi_y_vao": 0.1,
+  "canh": "flycam du thuyền Hạ Long"
+ },
+ "S22": {
+  "clip": "4",
+  "src_a": 39.9,
+  "src_b": 42.2,
+  "dai": 2.3,
+  "goi_y_vao": 0.1,
+  "canh": "gia đình trên boong, nắng vàng"
+ },
+ "S23": {
+  "clip": "4",
+  "src_a": 44.3,
+  "src_b": 45.8,
+  "dai": 1.5,
+  "goi_y_vao": 0.1,
+  "canh": "sợi chỉ vàng phát sáng ở cổ tay"
+ },
+ "S24": {
+  "clip": "4",
+  "src_a": 49.55,
+  "src_b": 51.2,
+  "dai": 1.65,
+  "goi_y_vao": 0.1,
+  "canh": "vệt sáng xuyên hang đá"
+ },
+ "S25": {
+  "clip": "4",
+  "src_a": 48.15,
+  "src_b": 49.85,
+  "dai": 1.7,
+  "goi_y_vao": 0.1,
+  "canh": "vệt sáng lướt hoa sen trên vịnh"
+ },
+ "S28": {
+  "clip": "5",
+  "src_a": 4.9,
+  "src_b": 7.4,
+  "dai": 2.5,
+  "goi_y_vao": 0.1,
+  "canh": "phố gạch, khỉ đột khổng lồ"
+ },
+ "S29": {
+  "clip": "5",
+  "src_a": 8.8,
+  "src_b": 10.8,
+  "dai": 2.0,
+  "goi_y_vao": 0.1,
+  "canh": "khỉ đột gầm, giơ tay"
+ },
+ "S31": {
+  "clip": "7",
+  "src_a": 2.0,
+  "src_b": 3.7,
+  "dai": 1.7,
+  "goi_y_vao": 0.1,
+  "canh": "khỉ đột hất tung xe"
+ },
+ "S32": {
+  "clip": "8",
+  "src_a": 11.3,
+  "src_b": 13.8,
+  "dai": 2.5,
+  "goi_y_vao": 0.1,
+  "canh": "khỉ đột bẻ thanh bánh, vụn bay, hoàng hôn"
+ },
+ "S33": {
+  "clip": "8",
+  "src_a": 0.0,
+  "src_b": 1.6,
+  "dai": 1.6,
+  "goi_y_vao": 0.0,
+  "canh": "tay khổng lồ xé cầu Cổng Vàng"
+ },
+ "S34": {
+  "clip": "8",
+  "src_a": 1.0,
+  "src_b": 2.9,
+  "dai": 1.9,
+  "goi_y_vao": 0.1,
+  "canh": "bẻ toà nhà, nổ lửa (top-down)"
+ },
+ "S35": {
+  "clip": "8",
+  "src_a": 4.9,
+  "src_b": 6.7,
+  "dai": 1.8,
+  "goi_y_vao": 0.0,
+  "canh": "khỉ đột đeo VR gầm, hoàng hôn"
+ },
+ "S38": {
+  "clip": "9",
+  "src_a": 7.3,
+  "src_b": 9.45,
+  "dai": 2.15,
+  "goi_y_vao": 0.1,
+  "canh": "tóc đỏ thổi kẹo cao su"
+ },
+ "S39": {
+  "clip": "9",
+  "src_a": 19.5,
+  "src_b": 21.15,
+  "dai": 1.65,
+  "goi_y_vao": 0.1,
+  "canh": "tóc xanh \"suỵt\""
+ },
+ "S40": {
+  "clip": "9",
+  "src_a": 55.5,
+  "src_b": 58.0,
+  "dai": 2.5,
+  "goi_y_vao": 0.1,
+  "canh": "macro tai nghe bạc nền teal"
+ },
+ "S41": {
+  "clip": "11",
+  "src_a": 3.75,
+  "src_b": 5.65,
+  "dai": 1.9,
+  "goi_y_vao": 0.1,
+  "canh": "lối đi máy bay đầy chó mèo"
+ },
+ "S43": {
+  "clip": "11",
+  "src_a": 39.9,
+  "src_b": 42.4,
+  "dai": 2.5,
+  "goi_y_vao": 0.1,
+  "canh": "macro mắt chó đính đá hồng"
+ },
+ "S26": {
+  "clip": "4",
+  "src_a": 56.85,
+  "src_b": 59.4,
+  "dai": 2.55,
+  "goi_y_vao": 0.0,
+  "canh": "máy bay lao ra khỏi biển mây hoàng hôn"
+ }
+}

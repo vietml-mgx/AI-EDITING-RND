@@ -1,0 +1,14 @@
+﻿TRAM 4 · PHASE 3 · LẦN 9 — đoạn 40,5–45,8 s (A-roll "muốn tiết kiệm credit, thời gian → phải biết lỗi nằm ở đâu → input / prompt / model")
+Việt: "mà đoạn này t thấy như ở lần 8 sẽ đẹp hơn quay lại lần 8 đi, sửa lại làm sao cho ui nhìn nổi hơn và có điểm nhấn"
+→ Giữ nguyên lần 8 (bố cục, chữ, nhịp). Chỉ đổi UI. Sheet duyệt trước, CHƯA áp vào video.
+
+Sheet so sánh: hàng 1 = lần 8 · hàng 2 = A kính trắng đặc · hàng 3 = B kính tối MagentX
+Clip 6 s mỗi bản (có tiếng): chỉ dựng đoạn này trên A-roll trơn (10 frame đầu/cuối là A-roll trơn, trong video thật là MG4 / MG5)
+
+Đổi gì (cả A và B):
+1. Thẻ to hơn ~1,25× (số credit 124 px), kính đặc hơn + bóng sâu hơn → tách khỏi nền phòng.
+2. Credit: số chuyển đỏ khi bị trừ + chip "–120" bật lò xo. Thời gian: vòng dày + kim đồng hồ quay nhanh.
+3. ĐIỂM NHẤN CHÍNH đúng chữ "nằm ở đâu" (43,4 s): thẻ "lỗi nằm ở đâu?" lật sang đỏ đặc + pound lò xo + 2 gợn sóng đỏ + quầng đỏ + dấu "!" lắc,
+   A-roll punch-in KEYFRAME NẢY 100 → 107 % quanh mặt (không jump cut).
+4. 3 pill to hơn, bật lò xo; pill ĐANG ĐƯỢC NÓI sáng đỏ, pill trước về màu thường → mắt chạy theo lời, chốt ở "model".
+A = cùng DNA kính trắng các đoạn A-roll khác. B = tương phản mạnh nhất, đúng màu MagentX, nhưng khác các đoạn A-roll khác (nếu chọn B nên đổi cả video).

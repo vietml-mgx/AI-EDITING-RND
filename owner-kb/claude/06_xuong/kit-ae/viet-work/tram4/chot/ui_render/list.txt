@@ -1,0 +1,2 @@
+file 'C:/Users/ceomg/viet-work/tram4/chot/ui_render/k0.mov'
+file 'C:/Users/ceomg/viet-work/tram4/chot/ui_render/k1.mov'

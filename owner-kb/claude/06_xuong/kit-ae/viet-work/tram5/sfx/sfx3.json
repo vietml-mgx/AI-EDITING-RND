@@ -1,0 +1,490 @@
+{
+ "dur": 56.3,
+ "sr": 48000,
+ "lib": "G:/Duc Viet/SFX",
+ "events": [
+  {
+   "t": 0.98,
+   "f": "01 Whoosh & Transition/whoosh-reversed-breath-rush-01.mp3",
+   "pk": -20.6,
+   "align": "peak",
+   "tag": "hút vào PROMPT",
+   "tang": "A",
+   "fo": 0.03
+  },
+  {
+   "t": 1.0,
+   "f": "02 Impact & Boom/impact-heavy-film-thump-03.wav",
+   "pk": -11.6,
+   "align": "peak",
+   "tag": "PROMPT · film thump",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.2
+  },
+  {
+   "t": 7.947,
+   "f": "03 Riser & Suspense/riser-film-tension-lift-01.mp3",
+   "pk": -16.6,
+   "align": "end",
+   "tag": "riser điện ảnh vào drop",
+   "tang": "A",
+   "cut0": 10.5,
+   "len": 7.5,
+   "fi": 1.0,
+   "fo": 0.04
+  },
+  {
+   "t": 7.947,
+   "f": "03 Riser & Suspense/riser-massive-build-03.wav",
+   "pk": -16.6,
+   "align": "peak",
+   "tag": "riser massive vào drop",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 7.967,
+   "f": "02 Impact & Boom/impact-heavy-massive-thump-02.wav",
+   "pk": -9.6,
+   "align": "peak",
+   "tag": "DROP · massive thump",
+   "tang": "A",
+   "fo": 0.6,
+   "len": 1.6
+  },
+  {
+   "t": 7.967,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-01.wav",
+   "pk": -12.6,
+   "align": "peak",
+   "tag": "DROP · sub dài",
+   "tang": "A",
+   "fo": 0.6,
+   "len": 1.3
+  },
+  {
+   "t": 8.017,
+   "f": "09 Magic & Sparkle/magic-sparkle-discovery-01.mp3",
+   "pk": -25.4,
+   "align": "start",
+   "tag": "DROP · lấp lánh vòng tròn",
+   "tang": "B",
+   "len": 1.6,
+   "fo": 0.6
+  },
+  {
+   "t": 9.067,
+   "f": "02 Impact & Boom/impact-mid-film-thump-10.wav",
+   "pk": -14.4,
+   "align": "peak",
+   "tag": "\"Trâm\"",
+   "tang": "B",
+   "fo": 0.3,
+   "len": 0.6
+  },
+  {
+   "t": 18.4,
+   "f": "14 Music & Sting/music-reverse-swell-01.mp3",
+   "pk": -20.2,
+   "align": "peak",
+   "tag": "swell vào đơn thuốc",
+   "tang": "C",
+   "fo": 0.05
+  },
+  {
+   "t": 27.467,
+   "f": "14 Music & Sting/music-reverse-swell-01.mp3",
+   "pk": -20.2,
+   "align": "peak",
+   "tag": "swell vào ống ngắm",
+   "tang": "C",
+   "fo": 0.05
+  },
+  {
+   "t": 38.8,
+   "f": "14 Music & Sting/music-reverse-swell-01.mp3",
+   "pk": -20.2,
+   "align": "peak",
+   "tag": "swell vào 2 output",
+   "tang": "C",
+   "fo": 0.05
+  },
+  {
+   "t": 22.433,
+   "f": "02 Impact & Boom/impact-heavy-film-thump-05.wav",
+   "pk": -13.6,
+   "align": "peak",
+   "tag": "\"khỏi được?\"",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 0.9
+  },
+  {
+   "t": 27.067,
+   "f": "02 Impact & Boom/impact-mid-film-thump-12.wav",
+   "pk": -13.6,
+   "align": "peak",
+   "tag": "\"cấu trúc\"",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 0.9
+  },
+  {
+   "t": 44.247,
+   "f": "03 Riser & Suspense/riser-massive-build-04.wav",
+   "pk": -15.6,
+   "align": "peak",
+   "tag": "riser \"khác hẳn nhau\" → 808",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 44.247,
+   "f": "03 Riser & Suspense/riser-sibilant-build-04.wav",
+   "pk": -19.6,
+   "align": "peak",
+   "tag": "riser 808 (sáng)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 44.267,
+   "f": "02 Impact & Boom/impact-heavy-massive-thump-05.wav",
+   "pk": -9.6,
+   "align": "peak",
+   "tag": "808 · massive thump",
+   "tang": "A",
+   "fo": 0.6,
+   "len": 1.6
+  },
+  {
+   "t": 44.267,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -12.6,
+   "align": "peak",
+   "tag": "808 · sub",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.2
+  },
+  {
+   "t": 44.4,
+   "f": "09 Magic & Sparkle/magic-sparkle-ascending-01.mp3",
+   "pk": -23.4,
+   "align": "start",
+   "tag": "14 thẻ xoắn bay lên",
+   "tang": "B",
+   "len": 1.6,
+   "fo": 0.5
+  },
+  {
+   "t": 46.067,
+   "f": "02 Impact & Boom/impact-heavy-film-thump-07.wav",
+   "pk": -12.6,
+   "align": "peak",
+   "tag": "\"14 tầng\"",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.0
+  },
+  {
+   "t": 46.067,
+   "f": "09 Magic & Sparkle/magic-chime-shimmer-01.mp3",
+   "pk": -22.4,
+   "align": "start",
+   "tag": "\"14 tầng\" ánh",
+   "tang": "B",
+   "len": 1.4,
+   "fo": 0.6
+  },
+  {
+   "t": 54.647,
+   "f": "14 Music & Sting/music-reverse-swell-01.mp3",
+   "pk": -20.6,
+   "align": "peak",
+   "tag": "swell vào \"ưu đãi\"",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 54.667,
+   "f": "02 Impact & Boom/impact-heavy-film-thump-09.wav",
+   "pk": -11.6,
+   "align": "peak",
+   "tag": "CTA · film thump",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.1
+  },
+  {
+   "t": 54.717,
+   "f": "09 Magic & Sparkle/magic-sparkle-magic-shimmer-01.mp3",
+   "pk": -22.4,
+   "align": "start",
+   "tag": "CTA viền mint quét",
+   "tang": "B",
+   "len": 1.8,
+   "fo": 0.6
+  },
+  {
+   "t": 56.0,
+   "f": "02 Impact & Boom/impact-light-film-thump-02.wav",
+   "pk": -22.6,
+   "align": "peak",
+   "tag": "kết",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 0.3
+  },
+  {
+   "t": 27.567,
+   "f": "06 Sci-Fi & Machine/scifi-film-projector-01.mp3",
+   "pk": -33.4,
+   "align": "start",
+   "tag": "nền máy chiếu (ống ngắm)",
+   "tang": "B",
+   "len": 7.2,
+   "fi": 0.5,
+   "fo": 0.8
+  },
+  {
+   "t": 30.633,
+   "f": "07 Foley & Object/foley-phone-aperture-01.mp3",
+   "pk": -21.4,
+   "align": "peak",
+   "tag": "bắt nét mặt",
+   "tang": "B"
+  },
+  {
+   "t": 33.5,
+   "f": "09 Magic & Sparkle/magic-revive-swell-01.mp3",
+   "pk": -23.4,
+   "align": "start",
+   "tag": "nắng chiều vào",
+   "tang": "B",
+   "len": 1.6,
+   "fo": 0.6
+  },
+  {
+   "t": 17.533,
+   "f": "05 Glitch & Static/glitch-data-dropout-01.wav",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "pixel · glitch data",
+   "tang": "C"
+  },
+  {
+   "t": 17.533,
+   "f": "09 Magic & Sparkle/magic-pixel-warp-01.mp3",
+   "pk": -24.2,
+   "align": "peak",
+   "tag": "pixel · warp",
+   "tang": "C"
+  },
+  {
+   "t": 25.033,
+   "f": "05 Glitch & Static/glitch-data-dropout-02.wav",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "pixel · glitch data",
+   "tang": "C"
+  },
+  {
+   "t": 25.033,
+   "f": "09 Magic & Sparkle/magic-pixel-warp-01.mp3",
+   "pk": -24.2,
+   "align": "peak",
+   "tag": "pixel · warp",
+   "tang": "C"
+  },
+  {
+   "t": 38.8,
+   "f": "05 Glitch & Static/glitch-data-shuffle-dropout-02.wav",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "pixel · glitch data",
+   "tang": "C"
+  },
+  {
+   "t": 38.8,
+   "f": "09 Magic & Sparkle/magic-pixel-warp-01.mp3",
+   "pk": -24.2,
+   "align": "peak",
+   "tag": "pixel · warp",
+   "tang": "C"
+  },
+  {
+   "t": 15.6,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-04.wav",
+   "pk": -26.4,
+   "align": "peak",
+   "tag": "tem không giống",
+   "tang": "B"
+  },
+  {
+   "t": 15.8,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-05.wav",
+   "pk": -26.4,
+   "align": "peak",
+   "tag": "tem không giống",
+   "tang": "B"
+  },
+  {
+   "t": 16.0,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-01.wav",
+   "pk": -26.4,
+   "align": "peak",
+   "tag": "tem không giống",
+   "tang": "B"
+  },
+  {
+   "t": 16.2,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -26.4,
+   "align": "peak",
+   "tag": "tem không giống",
+   "tang": "B"
+  },
+  {
+   "t": 16.4,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-03.wav",
+   "pk": -26.4,
+   "align": "peak",
+   "tag": "tem không giống",
+   "tang": "B"
+  },
+  {
+   "t": 1.867,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-12.wav",
+   "pk": -23.2,
+   "align": "peak",
+   "tag": "X hook",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 10.4,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -18.2,
+   "align": "peak",
+   "tag": "zoom T1",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 13.767,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-14.wav",
+   "pk": -20.2,
+   "align": "peak",
+   "tag": "đẩy trái",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 15.233,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-16.wav",
+   "pk": -20.2,
+   "align": "peak",
+   "tag": "đẩy lên",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 23.133,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "zoom nút",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 27.467,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-15.wav",
+   "pk": -18.2,
+   "align": "peak",
+   "tag": "lướt ống ngắm",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 34.9,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-17.wav",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "thẻ bay",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 43.0,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-18.wav",
+   "pk": -23.2,
+   "align": "peak",
+   "tag": "lướt A5",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 47.067,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-19.wav",
+   "pk": -18.2,
+   "align": "peak",
+   "tag": "lướt CTA",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 51.233,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-20.wav",
+   "pk": -19.2,
+   "align": "peak",
+   "tag": "X CTA",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 40.933,
+   "f": "01 Whoosh & Transition/whoosh-motion-graphic-glide-01.wav",
+   "pk": -22.2,
+   "align": "peak",
+   "tag": "thanh trượt",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 42.133,
+   "f": "01 Whoosh & Transition/whoosh-motion-graphic-glide-01.wav",
+   "pk": -22.2,
+   "align": "peak",
+   "tag": "thanh trượt",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 12.0,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -24.4,
+   "align": "peak",
+   "tag": "chạm",
+   "tang": "B"
+  },
+  {
+   "t": 14.867,
+   "f": "04 UI & Click/ui-interface-key-tick-01.wav",
+   "pk": -24.4,
+   "align": "peak",
+   "tag": "Generate",
+   "tang": "B"
+  },
+  {
+   "t": 23.0,
+   "f": "04 UI & Click/ui-pointer-tick-03.wav",
+   "pk": -24.4,
+   "align": "peak",
+   "tag": "Tự kê đơn",
+   "tang": "B"
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+file 'C:/Users/ceomg/viet-work/tram4/ct_a.mov'
+file 'C:/Users/ceomg/viet-work/tram4/ct_b.mov'

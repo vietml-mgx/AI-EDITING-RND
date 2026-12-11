@@ -1,0 +1,12 @@
+﻿TRAM 4 · PHASE 3 · LẦN 9 — motion full 54,4 s (từ lần 8)
+Việt: chọn bản A cho đoạn 40,5–45,8 s + "zoom in nhẹ (thẻ đỏ nằm sau đầu nhân vật)… keyframe cho mượt" + glow chữ "ok chốt mức 2"
+
+Đổi so với lần 8:
+1. Đoạn 40,5–45,8 s ("muốn tiết kiệm credit, thời gian → phải biết lỗi nằm ở đâu → input / prompt / model"):
+   - thẻ credit / thời gian to hơn, kính trắng đặc, bóng sâu hơn; số credit đỏ khi bị trừ + chip "–120"; vòng giờ dày + kim quay
+   - "nằm ở đâu" (43,4 s): thẻ "lỗi nằm ở đâu?" lật đỏ + pound + gợn sóng + quầng đỏ, nằm SAU ĐẦU Trâm
+   - zoom nhẹ quanh giữa người 100 → ~106 % (keyframe lò xo êm), không còn khung trôi xuống
+   - 3 pill to hơn, pill đang được nói sáng đỏ, chốt ở "model"
+2. Chữ A-roll CẢ VIDEO: blur viền nhẹ + glow quầng rộng mức 2 (blur 0,9 · glow 46 · 0,5).
+Phần còn lại giữ nguyên lần 8 (pound + rung, pixelate thẻ model, chi tiết nhỏ, logo AIMM động).
+Tờ soát 15 điểm chuyển cảnh: so-chuyen-canh_1 / _2.

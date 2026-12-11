@@ -1,0 +1,17 @@
+﻿TRAM 4 · PHASE 3 · LẦN 8 — chuyển cảnh mượt + pound/rung + pixelate thẻ model + chi tiết nhỏ
+Việt: "các transition t thấy chưa mượt lắm, làm sao để easing có thể kết hợp pound hoặc shake để engaging hơn, đoạn nói về các model thì thẻ model transform pixelate như (ref Facebook Flow) kết hợp punch in pound, thêm mấy chi tiết nhỏ nhỏ chuyển động nhìn cho vui mắt, đừng để chuyển động chết"
+
+1. Mượt hơn: A-roll co / nở 12 frame (trước 10), bắt đầu nhích sớm rồi tăng tốc vào điểm cắt, chỉ tan 2 frame cuối.
+2. Pound + rung ở cả 15 điểm chuyển cảnh: khung phóng nhẹ dồn vào điểm cắt (~4,5 %) rồi thả, kèm rung camera tắt dần ~0,3 s;
+   mạnh nhất ở drop 4,30 s và cú lao camera 27,97 s. Rung luôn nhỏ hơn biên phóng nên không lộ mép đen.
+3. Thẻ model (MG4) biến hình PIXELATE theo ref: trang cũ vỡ thành ô pixel lớn (tăng tốc 8 frame) → loé ô pixel xanh lơ cả khung →
+   trang model mới nét dần từ trái sang phải (12 frame) + punch-in pound. Seedance → Omni (33,1 s) và Omni → Kling (36,6 s).
+4. Chi tiết nhỏ cho vui mắt:
+   - sao 4 cánh nhấp nháy ở mọi cảnh (mint / trắng / đỏ)
+   - vòng chấm xoay quanh donut (MG1)
+   - tim nhỏ bay lên cạnh tên Trâm
+   - vệt sáng quét qua ô "input nét" đúng lúc nói "ảnh input"
+   - bụi sáng 3D trôi lên ở cảnh cửa sổ kính (nhoè theo độ sâu)
+   - con trỏ bấm chọn đúng dòng model trong bảng Higgsfield (có gợn vòng mint)
+   - sao lấp lánh quanh logo AI Media Mastery
+Phần còn lại giữ như lần 7 (logo AI Media Mastery động).

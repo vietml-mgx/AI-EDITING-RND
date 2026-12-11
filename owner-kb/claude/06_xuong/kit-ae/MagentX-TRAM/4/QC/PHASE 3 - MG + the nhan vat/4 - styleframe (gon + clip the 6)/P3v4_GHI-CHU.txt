@@ -1,0 +1,15 @@
+TRAM 4 · PHASE 3 · STYLEFRAME LẦN 4 (chờ Việt duyệt, chưa áp vào video)
+
+Theo góp ý lần 3 ("tổng quan xấu hơn cả bản trước") + câu trả lời của Việt:
+- Tổng thể: làm gọn, thoáng kiểu Apple, bớt chi tiết. Pattern chỉ còn logo X MagentX thưa, rất mờ (4 %), bỏ hết icon.
+- 01: "model chỉ là" xếp SÁT dưới "phần nhỏ" (cách ~16 px), vẫn thẳng chữ "n", cả cụm căn giữa.
+- 02: thêm "mình là" dưới thẻ, ngay trên tên "Trâm".
+- 04: dùng character sheet THẬT của Trâm (TRAM\1\hf_20261019_081334….png — áo gile đen + sơ mi trắng, khớp clip AI), dán vào thẻ trắng có sticker "thiếu"; bên dưới 3 thẻ mặt khác nhau + "≠". Bỏ timeline cho gọn.
+- 05: quay về bố cục lần 2 (thẻ app tối nổi trên nền sáng).
+- 06: các cửa sổ kính phẳng kiểu Apple / visionOS (không còn khối 3D) đặt ở nhiều độ sâu; camera 3D bay chậm từ trái-xa sang phải-gần (ease mềm 2 đầu),
+      nhoè nét theo độ sâu + rack focus lần lượt Seedance → Omni → Kling. Xem clip: TRAM4_P3-lan4_the6_camera-3D_4s_nhe.mp4 (4 s, chưa có nhạc).
+- 07, 08, 09: quay về bố cục lần 2 (thẻ sáng / tối / mây). Bảng Higgsfield vẽ lại chỉ hiện 1 model đang chọn (thanh tìm kiếm + 1 dòng model sáng viền mint).
+- 10: giữ lần 3 (logo AI Media Mastery to, phát sáng nhẹ).
+
+Placeholder: clip mẫu MG2 / MG4 (nhãn "clip mẫu (thay sau)").
+Cần Việt: duyệt cả bộ hay sửa khung nào (ghi số khung). Duyệt xong mới animate toàn bộ MG + chuyển cảnh kiểu 062.

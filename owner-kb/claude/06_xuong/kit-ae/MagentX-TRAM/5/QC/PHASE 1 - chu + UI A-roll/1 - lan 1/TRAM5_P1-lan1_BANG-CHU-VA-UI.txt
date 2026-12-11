@@ -1,0 +1,31 @@
+TRAM 5 · PHASE 1 · LẦN 1 (15/11) — chữ + UI trên A-roll · giữ DNA bản chốt TRAM 4
+Chữ Bricolage: dòng nhỏ 64 trắng (y 1104) + dòng to 130/112 (y 1236) · xanh #00F7A9 = đúng, đỏ #EE254F = sai · glow chữ mức 2 + bóng mức 2
+UI: 1 khối kính trắng đặc (bản A Việt chọn ở TRAM 4) ở dải trên đầu, rơi xuống như thông báo iOS, đổi cùng cụm chữ; easing gia tốc rồi thả; motion blur
+Đoạn MG + thẻ tròn (nền đen trong cắt thô) → Phase 2.
+
+ĐOẠN · GIÂY        CHỮ (nhỏ / TO)                                   UI TRÊN ĐẦU
+A1 · 0,00–1,87     mình từng đi xin / PROMPT KHẮP NƠI                (cận mặt → chỉ chữ)
+A1 · 1,93–3,90     cho tới khi đi học / AI MEDIA MASTERY (xanh)      thẻ kính TỐI MagentX + logo AI Media Mastery màu (logo chữ trắng nên không đặt trên kính trắng)
+A1 · 3,93–5,13     mình mới hiểu / VÌ SAO                            thẻ "prompt"
+A1 · 5,20–6,20     copy prompt / Y CHANG (xanh)                      thẻ prompt thứ 2 trượt ra (copy) + chip "=" ở "y chang"
+A1 · 6,23–7,97     mà video ra vẫn / KHÔNG GIỐNG (đỏ)                2 thẻ video: "video gốc" ✓ (OUTPUT ĐẸP) ↔ "của mình" ✕ (placeholder vỡ ô — Việt thay sau)
+A2 · 17,53–18,40   sau này / MÌNH MỚI BIẾT                           bóng đèn kính bật sáng
+A3 · 25,03–26,57   không nằm ở / DÀI HAY NGẮN                        thẻ 2 thanh "dài" / "ngắn" mọc ra → ✕ đỏ
+A3 · 26,67–27,47   mà nằm ở / CẤU TRÚC (xanh)                        3 lớp xếp tầng xanh + ✓
+A4 · 34,90–36,93   mỗi tầng / MỘT VIỆC · nên AI / KHÔNG PHẢI ĐOÁN    thẻ "prompt phân tầng" 6 tầng (nhân vật · bối cảnh · ánh sáng · góc máy · diễn xuất · âm thanh) sáng lần lượt → ✓
+A4 · 37,00–38,80   sai tầng nào ("sai" đỏ) / SỬA ĐÚNG TẦNG ĐÓ        tầng 3 "ánh sáng" chuyển đỏ + ✕ → sửa thành xanh + ✓
+A5 · 43,00–44,27   khác hẳn nhau / ĐÚNG KHÔNG? (xanh)                cận mặt → chỉ 1 bong bóng "?" cạnh đầu (nhạc đang nghỉ)
+A6 · 47,07–50,97   bộ này được / TẶNG KÈM · khi đăng ký combo + 3 pill level 1 · 2 · 3
+                                                                    thẻ quà "bộ prompt 14 tầng · của anh Hiếu" + chip đỏ "tặng kèm"
+A6 · 51,07–51,80   comment / COMBO (xanh)                            ô comment gõ "combo" + nút gửi
+A6 · 51,87–54,00   hoặc nhấp vào · để được tư vấn thêm / LINK DƯỚI ĐÂY (xanh) + mũi tên xuống
+                                                                    nút "AI Media Mastery ↗" + con trỏ bấm ở "link"
+A6 · 54,07–56,30   và nhận / ƯU ĐÃI (xanh)                           chip đỏ "ưu đãi" bật trên nút
+
+GIẢ ĐỊNH (Việt sửa nếu khác ý):
+- Giá 13.900K trong kịch bản KHÔNG lên hình (Trâm không nói giá trong bản cắt thô).
+- Thẻ "của mình" = placeholder vỡ ô từ OUTPUT ĐẸP; có bản "prompt đi xin" thật thì mình thay.
+- 6 tên tầng ở A4 là mình đặt theo kịch bản (nhân vật, bối cảnh, ánh sáng, góc máy, diễn xuất, âm thanh).
+
+FILE: TRAM5_P1-lan1_aroll.mp4 (bản xem, có giọng + nhạc Phase 0) · _nhe.mp4 (điện thoại) · TRAM5_P1-lan1_demo-sheet.jpg (24 khung)
+AE: TRAM\5\_AE\TRAM5.aep (comp GOC, P1_AROLL) · script _AE\script\jsx\p1_aroll.jsx · render _AE\script\p1_render.ps1

@@ -1,0 +1,3949 @@
+# rules.all.yaml — hợp nhất từ 6 bài nộp (2026-12-11_cycle02-*); sinh bởi build_corpus.py lúc 2026-12-11T04:08:51+07:00.
+# KHÔNG sửa tay; sửa rules.yaml của lab rồi chạy lại.
+- id: cut.anchor_text.change_offset_from_cut_min_frames
+  value: 1
+  unit: frame
+  rule_type: creator-specific
+  evidence_level: L2
+  source: DRueeCuDI01
+  card: cut.static-anchor-text-fast-cuts
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#28
+  _card_exists: true
+- id: cut.anchor_text.y_pct
+  value:
+  - 50
+  - 56
+  unit: '% height'
+  rule_type: creator-specific
+  evidence_level: L2
+  source: ant.lon 2 reels
+  card: cut.static-anchor-text-fast-cuts
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#27
+  _card_exists: true
+- id: cut.burst.hold_ratio_min
+  value: 3
+  unit: ratio
+  rule_type: creator-specific
+  evidence_level: L0
+  source: DRueeCuDI01 26/8 (1 quan sát)
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#16
+  _card_exists: true
+- id: cut.burst.max_changes_per_frame
+  value: 1
+  unit: count
+  rule_type: universal
+  evidence_level: L2
+  source: DRueeCuDI01 4/5 cuts
+  card: cut.static-anchor-text-fast-cuts
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#19
+  _card_exists: true
+- id: cut.burst.max_per_video
+  value:
+    open: 1
+    middle: 1
+  unit: count
+  rule_type: creator-specific
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#18
+  _card_exists: true
+- id: cut.burst.shot_len_frames_25fps
+  value:
+  - 3
+  - 8
+  unit: frame@25
+  rule_type: creator-specific
+  evidence_level: L2
+  source: instagram.com/reel/DRueeCuDI01 + DW4RO3nDZOB
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#13
+  _card_exists: true
+- id: cut.burst.start_after_last_word_max_s
+  value: 0.2
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: DW4RO3nDZOB 3.52→3.72 (Whisper ±0.2)
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#17
+  _card_exists: true
+- id: cut.burst.variant_a_frames_25fps
+  value:
+  - 8
+  - 3
+  - 3
+  - 4
+  - 5
+  unit: frame@25
+  rule_type: creator-specific
+  evidence_level: L2
+  source: instagram.com/reel/DRueeCuDI01 f0-f22
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#14
+  _card_exists: true
+- id: cut.burst.variant_b_frames_25fps
+  value:
+  - 3
+  - 3
+  - 12
+  - 3
+  - 3
+  - 11
+  unit: frame@25
+  rule_type: creator-specific
+  evidence_level: L2
+  source: instagram.com/reel/DW4RO3nDZOB f93-f127
+  card: cut.hook-burst-then-hold
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#15
+  _card_exists: true
+- id: cut.decision.min_changed_dimensions
+  value: 1
+  unit: count of {know,feel,expect}
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: story.pre-cut-question-set
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#39
+  _card_exists: true
+- id: cut.decision.triple_change_cuts_per_reel
+  value:
+  - 1
+  - 3
+  unit: count
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: story.pre-cut-question-set
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#40
+  _card_exists: true
+- id: cut.eye_trace.max_gaze_jump_frac
+  value: 0.333
+  unit: frame height
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.eye-trace-9x16
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#30
+  _card_exists: true
+- id: cut.eye_trace.smash_recovery_min_frames_25fps
+  value: 12
+  unit: frame@25
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.eye-trace-9x16
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#31
+  _card_exists: true
+- id: cut.hold.breath_moment_s
+  value:
+  - 1.5
+  - 3
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: style-nha-cong-sinh.md
+  card: cut.hold-vs-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#25
+  _card_exists: true
+- id: cut.hold.post_payoff_s
+  value:
+  - 1
+  - 2
+  unit: s
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.hold-vs-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#26
+  _card_exists: true
+- id: cut.hold.read_time_per_text_block_s
+  value: 1.9
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: BO-NAO.md A3
+  card: cut.hold-vs-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#24
+  _card_exists: true
+- id: cut.jl.broll_in_after_answer_start_s
+  value:
+  - 1
+  - 3
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: testimonial_template.md
+  card: cut.j-cut-l-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#45
+  _card_exists: true
+- id: cut.jl.j_lead_before_face_s
+  value:
+  - 0.2
+  - 0.4
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: DW4RO3nDZOB 4.80 vs 5.12
+  card: cut.j-cut-l-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#44
+  _card_exists: true
+- id: cut.match.action_cut_after_motion_onset_frames
+  value:
+  - 1
+  - 3
+  unit: frame
+  rule_type: universal
+  evidence_level: L0
+  source: direction from Smith & Henderson 2008 (L2)
+  card: cut.match-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#48
+  _card_exists: true
+- id: cut.match.anchor_position_tolerance_pct
+  value: 5
+  unit: '% frame'
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.match-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#47
+  _card_exists: true
+- id: cut.match.primary_anchor_count
+  value: 1
+  unit: count
+  rule_type: universal
+  evidence_level: L1
+  source: CapCut match-cut guide
+  card: cut.match-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#46
+  _card_exists: true
+- id: cut.murch.weights_pct
+  value:
+    emotion: 51
+    story: 23
+    rhythm: 10
+    eye_trace: 7
+    plane_2d: 5
+    space_3d: 4
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: Murch, In the Blink of an Eye (trích đoạn)
+  card: cut.rule-of-six-vertical
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#38
+  _card_exists: true
+- id: cut.natural.min_fragment_s
+  value: 1.2
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: testimonial_template.md
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#12
+  _card_exists: true
+- id: cut.natural.pause_cut_min_s
+  value: 0.7
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: testimonial_template.md
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#10
+  _card_exists: true
+- id: cut.natural.pause_keep_s
+  value: 0.3
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: testimonial_template.md
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#11
+  _card_exists: true
+- id: cut.pacing.feel_shot_len_s
+  value:
+  - 0.12
+  - 0.4
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L2
+  source: ant.lon 2 reels
+  card: cut.fast-to-feel-hold-to-understand
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#20
+  _card_exists: true
+- id: cut.pacing.hold_overlay_change_s
+  value:
+  - 2
+  - 4
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §3 + DW4RO3nDZOB
+  card: cut.hold-vs-cut
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#23
+  _card_exists: true
+- id: cut.pacing.max_min_ratio_min
+  value: 20
+  unit: ratio
+  rule_type: creator-specific
+  evidence_level: L0
+  source: 3 reels measured 50-79
+  card: cut.burst-then-breathe
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#22
+  _card_exists: true
+- id: cut.pacing.understand_shot_len_s
+  value:
+  - 3.2
+  - 9.5
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L2
+  source: ant.lon 2 reels
+  card: cut.fast-to-feel-hold-to-understand
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#21
+  _card_exists: true
+- id: cut.rough.beat_len_s
+  value:
+  - 1.5
+  - 4
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §3
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#5
+  _card_exists: true
+- id: cut.rough.framing_change_position
+  value: end_of_sentence
+  unit: enum
+  rule_type: owner-preference
+  evidence_level: L1
+  source: BO-NAO.md §A4
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#9
+  _card_exists: true
+- id: cut.rough.lead_s
+  value: 0.06
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#0
+  _card_exists: true
+- id: cut.rough.residual_gap_s
+  value:
+  - 0.04
+  - 0.25
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#4
+  _card_exists: true
+- id: cut.rough.silence_cut_min_s
+  value: 0.35
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#3
+  _card_exists: true
+- id: cut.rough.speaker_alone_max_info_s
+  value:
+  - 3
+  - 4
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: style-nha-cong-sinh.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#8
+  _card_exists: true
+- id: cut.rough.speaker_alone_max_s
+  value: 6
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §3
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#7
+  _card_exists: true
+- id: cut.rough.tail_end_sentence_s
+  value: 0.24
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#2
+  _card_exists: true
+- id: cut.rough.tail_mid_sentence_s
+  value: 0.17
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §1
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#1
+  _card_exists: true
+- id: cut.rough.visual_change_every_s
+  value:
+  - 2
+  - 4
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §3
+  card: cut.rough-cut-house-rules
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#6
+  _card_exists: true
+- id: cut.safe_zone.reels_ads_pct
+  value:
+    top: 14
+    bottom: 35
+    sides: 6
+  unit: '% frame'
+  rule_type: universal
+  evidence_level: L1
+  source: Meta Ads Guide via koldflux.com
+  card: cut.eye-trace-9x16
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#29
+  _card_exists: true
+- id: cut.size.face_y_when_tight_pct
+  value: 40
+  unit: '% height'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §4
+  card: cut.shot-size-by-sentence-role
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#35
+  _card_exists: true
+- id: cut.size.max_steps_per_sentence
+  value: 3
+  unit: count
+  rule_type: creator-specific
+  evidence_level: L2
+  source: DW4RO3nDZOB 0-3.72 s
+  card: cut.shot-size-escalation
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#36
+  _card_exists: true
+- id: cut.size.no_double_escalation_without_pullback
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: cut.shot-size-escalation
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#37
+  _card_exists: true
+- id: cut.size.scale_lead_pct
+  value: 100
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §4 (tạm)
+  card: cut.shot-size-by-sentence-role
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#32
+  _card_exists: true
+- id: cut.size.scale_punch_pct
+  value: 118
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: pacing-rules.md §4 (tạm)
+  card: cut.shot-size-by-sentence-role
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#34
+  _card_exists: true
+- id: cut.size.scale_push_pct
+  value: 109
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L0
+  source: CUT LAB nội suy
+  card: cut.shot-size-by-sentence-role
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#33
+  _card_exists: true
+- id: story.hook.questions_at_3s
+  value: 1
+  unit: count
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB
+  card: story.first-3s-information-control
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#41
+  _card_exists: true
+- id: story.hook.rehook_window_pct
+  value:
+  - 30
+  - 70
+  unit: '% duration'
+  rule_type: universal
+  evidence_level: L1
+  source: Instagram Creators (re-hook)
+  card: story.first-3s-information-control
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#43
+  _card_exists: true
+- id: story.hook.topic_known_by_s
+  value: 3
+  unit: s
+  rule_type: universal
+  evidence_level: L0
+  source: CUT LAB; Edits blog 4-s drop-off (L1)
+  card: story.first-3s-information-control
+  _lab: cut-lab
+  _origin: 2026-12-11_cycle02-story-cards/rules.yaml#42
+  _card_exists: true
+- id: motion.apple.card_morph_fr
+  value: 12
+  unit: frame@30
+  rule_type: creator-specific
+  evidence_level: L1
+  source: DEmotion
+  card: motion.apple-style-pacing
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#104
+  _card_exists: true
+- id: motion.apple.long_shot_min_s
+  value: 8
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: lab rút từ wilsonwu-ai (shot 18,5–20,6 s)
+  card: motion.apple-style-pacing
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#102
+  _card_exists: true
+- id: motion.apple.one_focal_point
+  value: true
+  unit: bool
+  rule_type: creator-specific
+  evidence_level: L2
+  source: wilsonwu-ai + Videly
+  card: motion.apple-style-pacing
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#101
+  _card_exists: true
+- id: motion.apple.short_shot_s
+  value:
+  - 0.6
+  - 1.4
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: wilsonwu-ai median 0,58–1,37
+  card: motion.apple-style-pacing
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#103
+  _card_exists: true
+- id: motion.apple.subject_area_pct
+  value:
+  - 5
+  - 20
+  unit: '% khung'
+  rule_type: creator-specific
+  evidence_level: L1
+  source: wilsonwu-ai median 9,7 % (khoảng do lab đặt)
+  card: motion.apple-style-pacing
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#100
+  _card_exists: true
+- id: motion.autozoom.camera_damping_ratio_min
+  value: 1
+  unit: ζ
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Screen-Studio-Effects focused/smooth ζ≈1,33–1,41
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#83
+  _card_exists: true
+- id: motion.autozoom.click_cluster_gap_ms
+  value: 2500
+  unit: ms
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#76
+  _card_exists: true
+- id: motion.autozoom.dwell_candidate_ms
+  value:
+  - 450
+  - 2600
+  unit: ms
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#78
+  _card_exists: true
+- id: motion.autozoom.never_override_manual
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#84
+  _card_exists: true
+- id: motion.autozoom.pan_lookahead_s
+  value: 1
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Screen-Studio-Effects
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#81
+  _card_exists: true
+- id: motion.autozoom.pan_target_avg_s
+  value: 0.5
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Screen-Studio-Effects
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#82
+  _card_exists: true
+- id: motion.autozoom.safe_zone_pct
+  value: 70
+  unit: '%'
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Screen-Studio-Effects
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#80
+  _card_exists: true
+- id: motion.autozoom.sample_interval_ms
+  value: 33
+  unit: ms
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#75
+  _card_exists: true
+- id: motion.autozoom.segment_padding_ms
+  value: 500
+  unit: ms
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#77
+  _card_exists: true
+- id: motion.autozoom.still_threshold_pct
+  value: 2
+  unit: '% cạnh màn'
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.auto-zoom-from-click-log
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#79
+  _card_exists: true
+- id: motion.blur.one_grammar_per_film
+  value: true
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#41
+  _card_exists: true
+- id: motion.blur.shutter_angle_deg
+  value: 180
+  unit: độ
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà v0; Adobe Help (khoảng 1–720)
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#40
+  _card_exists: true
+- id: motion.cursor.button_press_scale_pct
+  value:
+  - 100
+  - 94
+  - 101.5
+  - 100
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: 'nhịp nhà v0 (nguồn UI: 95–98 %)'
+  card: motion.cursor-click-choreography
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#111
+  _card_exists: true
+- id: motion.cursor.hover_dwell_fr
+  value: 9
+  unit: frame@30
+  rule_type: genre-convention
+  evidence_level: L1
+  source: DEmotion 0,3 s
+  card: motion.cursor-click-choreography
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#109
+  _card_exists: true
+- id: motion.cursor.path
+  value: curved-arc
+  unit: enum
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Videly
+  card: motion.cursor-click-choreography
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#112
+  _card_exists: true
+- id: motion.cursor.press_scale_pct
+  value:
+  - 100
+  - 70
+  - 100
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà v0
+  card: motion.cursor-click-choreography
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#110
+  _card_exists: true
+- id: motion.cursor.tilt_max_deg
+  value: 10
+  unit: độ
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Recordly
+  card: motion.cursor-click-choreography
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#113
+  _card_exists: true
+- id: motion.density.fast_ui_moves_per_s
+  value: 1.8
+  unit: cú/giây (tối thiểu)
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-gu-viet bổ sung 15/11; qc.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#114
+  _card_exists: true
+- id: motion.density.max_near_still_frames_pct
+  value: 15
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: qc.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#115
+  _card_exists: true
+- id: motion.duration.feedback_simple_ms
+  value: 100
+  unit: ms
+  rule_type: universal
+  evidence_level: L2
+  source: NN/g + M3 short2 + Fluent faster
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#29
+  _card_exists: true
+- id: motion.duration.token_large_move_fr
+  value: 12
+  unit: frame@30
+  rule_type: universal
+  evidence_level: L2
+  source: như trên
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#28
+  _card_exists: true
+- id: motion.duration.token_large_move_ms
+  value: 400
+  unit: ms
+  rule_type: universal
+  evidence_level: L2
+  source: M3 medium4 / Carbon slow-01 / Fluent slower
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#27
+  _card_exists: true
+- id: motion.easing.cut.cat_vao
+  value:
+  - 0.1
+  - 0.2
+  - 0.15
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 10
+    speed_x_avg: 2
+  ae_in:
+    influence_pct: 85
+    speed_x_avg: 0
+  use_for: đầu cảnh sau vết cắt (giữ vận tốc qua cắt)
+  source: owner kf.jsx cat_vao
+  rule_type: owner-preference
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#17
+  _card_exists: true
+- id: motion.easing.default_enter
+  value: enter.bung_expo
+  unit: easing-id
+  rule_type: owner-preference
+  evidence_level: L2
+  source: HIEU4 + M3/Fluent cùng hình
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#20
+  _card_exists: true
+- id: motion.easing.default_exit
+  value: exit.ra
+  unit: easing-id
+  rule_type: owner-preference
+  evidence_level: L1
+  source: kf.jsx
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#22
+  _card_exists: true
+- id: motion.easing.default_move_on_screen
+  value: move.apple_standard
+  unit: easing-id
+  rule_type: creator-specific
+  evidence_level: L1
+  source: wilsonwu-ai
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#21
+  _card_exists: true
+- id: motion.easing.draft.f9
+  value:
+  - 0.333
+  - 0
+  - 0.667
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 33.33
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 33.33
+    speed_x_avg: 0
+  use_for: CHỈ nháp, không giao
+  source: AE Easy Ease / Fluent easyEase
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#12
+  _card_exists: true
+- id: motion.easing.enter.apple_decel
+  value:
+  - 0
+  - 0
+  - 0.2
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 0
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 80
+    speed_x_avg: 0
+  use_for: vào kiểu Apple
+  source: Apple CSS (đếm bởi wilsonwu-ai)
+  rule_type: creator-specific
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#7
+  _card_exists: true
+- id: motion.easing.enter.bung_expo
+  value:
+  - 0.16
+  - 1
+  - 0.3
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 16
+    speed_x_avg: 6.25
+  ae_in:
+    influence_pct: 70
+    speed_x_avg: 0
+  use_for: MẶC ĐỊNH vào kiểu owner (bung)
+  source: owner HIEU4
+  rule_type: owner-preference
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#2
+  _card_exists: true
+- id: motion.easing.enter.carbon_expressive
+  value:
+  - 0
+  - 0
+  - 0.3
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 0
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 70
+    speed_x_avg: 0
+  use_for: vào biểu cảm (hook/CTA)
+  source: IBM Carbon entrance expressive
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#8
+  _card_exists: true
+- id: motion.easing.enter.decel_max
+  value:
+  - 0.1
+  - 0.9
+  - 0.2
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 10
+    speed_x_avg: 9
+  ae_in:
+    influence_pct: 80
+    speed_x_avg: 0
+  use_for: vào mạnh
+  source: Fluent 2 decelerateMax
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#1
+  _card_exists: true
+- id: motion.easing.enter.emphasized
+  value:
+  - 0.05
+  - 0.7
+  - 0.1
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 5
+    speed_x_avg: 14
+  ae_in:
+    influence_pct: 90
+    speed_x_avg: 0
+  use_for: vào mạnh, hero
+  source: Material 3 emphasized decelerate
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#0
+  _card_exists: true
+- id: motion.easing.enter.m3_standard
+  value:
+  - 0.2
+  - 0
+  - 0
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 20
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 100
+    speed_x_avg: 0
+  use_for: chuyển trạng thái UI
+  source: Material 3 standard
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#5
+  _card_exists: true
+- id: motion.easing.enter.standard_decel
+  value:
+  - 0
+  - 0
+  - 0
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 0
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 100
+    speed_x_avg: 0
+  use_for: vào vừa
+  source: M3 / Fluent decelerateMid
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#4
+  _card_exists: true
+- id: motion.easing.enter.strong_out
+  value:
+  - 0.23
+  - 1
+  - 0.32
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 23
+    speed_x_avg: 4.35
+  ae_in:
+    influence_pct: 68
+    speed_x_avg: 0
+  use_for: vào UI nhỏ, nút bật lại
+  source: Emil Kowalski STANDARDS
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#3
+  _card_exists: true
+- id: motion.easing.enter.vao
+  value:
+  - 0.18
+  - 0
+  - 0.15
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 18
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 85
+    speed_x_avg: 0
+  use_for: vào khi phần mềm không nhập được speed
+  source: owner kf.jsx vao
+  rule_type: owner-preference
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#6
+  _card_exists: true
+- id: motion.easing.exit.carbon
+  value:
+  - 0.2
+  - 0
+  - 1
+  - 0.9
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 20
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 0
+    speed_x_avg: null
+  use_for: exit UI
+  source: IBM Carbon exit productive
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#14
+  _card_exists: true
+- id: motion.easing.exit.expo_in
+  value:
+  - 1
+  - 0.11
+  - 1
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 100
+    speed_x_avg: 0.11
+  ae_in:
+    influence_pct: 0
+    speed_x_avg: null
+  use_for: zoom/đẩy vào vết cắt, tốc độ đỉnh ở frame cắt
+  source: Mixkit 131/209 .prproj (đọc file)
+  rule_type: genre-convention
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#16
+  _card_exists: true
+- id: motion.easing.exit.ra
+  value:
+  - 0.7
+  - 0
+  - 0.9
+  - 0.8
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 70
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 10
+    speed_x_avg: 2
+  use_for: rời khung, chạy vào vết cắt
+  source: owner kf.jsx ra
+  rule_type: owner-preference
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#13
+  _card_exists: true
+- id: motion.easing.exit.winui_fast_in
+  value:
+  - 1
+  - 0
+  - 1
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 100
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 0
+    speed_x_avg: null
+  use_for: exit gắt
+  source: WinUI timing and easing
+  rule_type: universal
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#15
+  _card_exists: true
+- id: motion.easing.f9_allowed_in_delivery
+  value: false
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: dung-mg-ae SKILL §1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#24
+  _card_exists: true
+- id: motion.easing.linear_requires_comment
+  value: true
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: dung-mg-ae SKILL §1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#25
+  _card_exists: true
+- id: motion.easing.mid_path_key_speed_zero_allowed
+  value: false
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-gu-viet.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#26
+  _card_exists: true
+- id: motion.easing.move.apple_standard
+  value:
+  - 0.4
+  - 0
+  - 0.6
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 40
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 40
+    speed_x_avg: 0
+  use_for: di chuyển trên màn, zoom/pan camera, cursor
+  source: Apple CSS (đếm bởi wilsonwu-ai)
+  rule_type: creator-specific
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#9
+  _card_exists: true
+- id: motion.easing.move.carbon_productive
+  value:
+  - 0.2
+  - 0
+  - 0.38
+  - 0.9
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 20
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 62
+    speed_x_avg: 0.26
+  use_for: thao tác UI nhanh
+  source: IBM Carbon standard productive
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#11
+  _card_exists: true
+- id: motion.easing.move.troi
+  value:
+  - 0.6
+  - 0
+  - 0.4
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 60
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 60
+    speed_x_avg: 0
+  use_for: camera drift giữa cảnh
+  source: owner kf.jsx troi
+  rule_type: owner-preference
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#10
+  _card_exists: true
+- id: motion.easing.never_ease_in_entrance
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: Emil STANDARDS + Apple CSS (wilsonwu-ai)
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#23
+  _card_exists: true
+- id: motion.easing.overshoot.back_ref
+  value:
+  - 0.34
+  - 1.56
+  - 0.64
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 34
+    speed_x_avg: 4.6
+  ae_in:
+    influence_pct: 36
+    speed_x_avg: 0
+  use_for: 'CHỈ tham khảo: vượt 9,8 % quãng'
+  source: CSS easeOutBack
+  rule_type: universal
+  evidence_level: L2
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#19
+  _card_exists: true
+- id: motion.easing.settle.dap
+  value:
+  - 0.3
+  - 0
+  - 0.1
+  - 1
+  unit: cubic-bezier
+  ae_out:
+    influence_pct: 30
+    speed_x_avg: 0
+  ae_in:
+    influence_pct: 90
+    speed_x_avg: 0
+  use_for: lắng sau overshoot
+  source: owner kf.jsx dap
+  rule_type: owner-preference
+  evidence_level: L1
+  card: motion.easing-library-bezier-ae
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#18
+  _card_exists: true
+- id: motion.enter.blur_fr
+  value:
+  - 4
+  - 7
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#39
+  _card_exists: true
+- id: motion.enter.blur_px
+  value:
+  - 6
+  - 22
+  unit: px
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#38
+  _card_exists: true
+- id: motion.enter.max_fr_ui_element
+  value: 18
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: đề xuất lab
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#33
+  _card_exists: true
+- id: motion.enter.min_fraction_by_frame
+  value:
+    fraction_pct: 70
+    by_frame:
+    - 2
+    - 4
+  unit: '%quãng / frame@30'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-gu-viet.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#34
+  _card_exists: true
+- id: motion.enter.opacity_fr
+  value: 2
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: POP-IN luật xưởng
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#37
+  _card_exists: true
+- id: motion.enter.scale_delay_fr
+  value:
+  - 1
+  - 2
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-easing.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#36
+  _card_exists: true
+- id: motion.enter.scale_from_pct
+  value:
+  - 92
+  - 96
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: Emil 0.9–0.97 + keyframe-easing
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#35
+  _card_exists: true
+- id: motion.enter.total_fr
+  value:
+  - 10
+  - 12
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L2
+  source: HIEU4 trung vị 12 + token 400 ms
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#30
+  _card_exists: true
+- id: motion.enter.total_fullscreen_fr
+  value:
+  - 15
+  - 18
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: đề xuất lab
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#32
+  _card_exists: true
+- id: motion.enter.total_small_fr
+  value:
+  - 6
+  - 9
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: đề xuất lab theo Carbon 'thời lượng theo quãng'
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#31
+  _card_exists: true
+- id: motion.exit.peak_speed_at_last_frame
+  value: true
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-gu-viet.md; Carbon exit
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#48
+  _card_exists: true
+- id: motion.exit.ratio_to_enter
+  value:
+  - 0.6
+  - 0.7
+  unit: ×
+  rule_type: universal
+  evidence_level: L2
+  source: NN/g 0,67–0,83 + HIEU4 0,6–0,7
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#47
+  _card_exists: true
+- id: motion.exit.same_direction_as_drift
+  value: true
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#49
+  _card_exists: true
+- id: motion.exit.small_ui_fr
+  value:
+  - 3
+  - 5
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: keyframe-gu-viet.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#46
+  _card_exists: true
+- id: motion.flashing.max_per_s
+  value: 3
+  unit: lần/giây
+  rule_type: universal
+  evidence_level: L2
+  source: checklist owner + chuẩn an toàn động kinh (WCAG 2.3.1)
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#116
+  _card_exists: true
+- id: motion.glass.bg_blur_px
+  value:
+  - 15
+  - 20
+  unit: px
+  rule_type: genre-convention
+  evidence_level: L1
+  source: DEmotion
+  card: motion.liquid-glass-panel
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#105
+  _card_exists: true
+- id: motion.glass.body_fill_pct
+  value:
+  - 10
+  - 20
+  unit: '%'
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Dream Chaser
+  card: motion.liquid-glass-panel
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#106
+  _card_exists: true
+- id: motion.glass.enter_by_refraction_not_fade
+  value: true
+  unit: bool
+  rule_type: creator-specific
+  evidence_level: L1
+  source: WWDC25 Meet Liquid Glass
+  card: motion.liquid-glass-panel
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#107
+  _card_exists: true
+- id: motion.glass.popup_anchor_at_trigger
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: WWDC25 + Emil origin-aware
+  card: motion.liquid-glass-panel
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#108
+  _card_exists: true
+- id: motion.hold.anchor_layer_drift_px_s
+  value: 0
+  unit: px/giây
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#45
+  _card_exists: true
+- id: motion.hold.drift_fullframe_px_s
+  value:
+  - 10
+  - 30
+  unit: px/giây (khung rộng 1080)
+  rule_type: owner-preference
+  evidence_level: L1
+  source: gu chiều sâu §3
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#42
+  _card_exists: true
+- id: motion.hold.drift_sharp_min_px_s
+  value: 30
+  unit: px/giây
+  rule_type: owner-preference
+  evidence_level: L1
+  source: driftOk ≥ 1 px/frame
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#43
+  _card_exists: true
+- id: motion.hold.read_min_s
+  value: 1
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: qc.md
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#44
+  _card_exists: true
+- id: motion.launch.end_card_hold_s
+  value: 4.2
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Cutsheet 51/59 phim
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#99
+  _card_exists: true
+- id: motion.launch.median_cuts_per_min
+  value: 17.9
+  unit: cut/phút
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Cutsheet 64 phim (người chấm)
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#97
+  _card_exists: true
+- id: motion.launch.median_cuts_per_min_auto
+  value: 13
+  unit: cut/phút
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Launchscene 11 066 phim (PySceneDetect)
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#98
+  _card_exists: true
+- id: motion.launch_linear.accent_colour_element_types
+  value: 1
+  unit: loại
+  rule_type: creator-specific
+  evidence_level: L1
+  source: Cutsheet Releases
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#96
+  _card_exists: true
+- id: motion.launch_linear.cuts_per_min
+  value:
+  - 10
+  - 14
+  unit: cut/phút
+  rule_type: creator-specific
+  evidence_level: L2
+  source: Cutsheet Linear Releases 12 + Diffs 11 shot/52 s
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#92
+  _card_exists: true
+- id: motion.launch_linear.logo_at_pct_runtime
+  value:
+  - 85
+  - 90
+  unit: '%'
+  rule_type: creator-specific
+  evidence_level: L2
+  source: Cutsheet 2 phim
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#94
+  _card_exists: true
+- id: motion.launch_linear.one_camera_move_per_shot
+  value: true
+  unit: bool
+  rule_type: creator-specific
+  evidence_level: L2
+  source: Cutsheet + Impractical
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#95
+  _card_exists: true
+- id: motion.launch_linear.product_on_screen_s
+  value: 0
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L2
+  source: Cutsheet 2 phim
+  card: motion.linear-style-launch-film
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#93
+  _card_exists: true
+- id: motion.layers.min_start_offset_fr
+  value: 2
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: luật xưởng
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#50
+  _card_exists: true
+- id: motion.overshoot.bounces_max
+  value: 1
+  unit: nhịp
+  rule_type: owner-preference
+  evidence_level: L1
+  source: luật xưởng
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#63
+  _card_exists: true
+- id: motion.overshoot.forbidden_on
+  value:
+  - body-text
+  - subtitles
+  - camera
+  - counting-numbers
+  unit: list
+  rule_type: owner-preference
+  evidence_level: L1
+  source: luật xưởng + HIEU4
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#62
+  _card_exists: true
+- id: motion.overshoot.max_scale_value_pct_legacy
+  value: 108
+  unit: '% scale'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: luật xưởng VIỆT POP
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#59
+  _card_exists: true
+- id: motion.overshoot.max_share_of_moves_pct
+  value: 9
+  unit: '%'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#61
+  _card_exists: true
+- id: motion.overshoot.max_travel_pct
+  value: 8
+  unit: '% quãng'
+  rule_type: universal
+  evidence_level: L2
+  source: Apple bounce 0,3–0,4 = 4,6–9,5 %; easeOutBack 9,8 %
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#57
+  _card_exists: true
+- id: motion.overshoot.max_visible_springs_per_film
+  value: 1
+  unit: lần
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#60
+  _card_exists: true
+- id: motion.overshoot.pop70_peak_pct_proposed
+  value: 102.4
+  unit: '% scale'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: đề xuất lab, CHỜ OWNER
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#58
+  _card_exists: true
+- id: motion.pop.keys_fr
+  value:
+    scale_from: 0
+    opacity_full: 2
+    peak: 3
+    settle: 5
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: POP-IN luật xưởng
+  card: motion.overshoot-pop-limit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#64
+  _card_exists: true
+- id: motion.ref_dna_overrides_defaults
+  value: true
+  unit: bool
+  rule_type: owner-preference
+  evidence_level: L1
+  source: luật xưởng
+  card: motion.house-timing-enter-hold-exit
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#117
+  _card_exists: true
+- id: motion.stagger.card_fr
+  value: 3
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà v0
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#52
+  _card_exists: true
+- id: motion.stagger.cluster_max_s
+  value: 0.8
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: HIEU4 0,6–0,8
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#54
+  _card_exists: true
+- id: motion.stagger.element_fr
+  value: 2
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà v0
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#51
+  _card_exists: true
+- id: motion.stagger.group_fr
+  value: 5
+  unit: frame@30
+  rule_type: owner-preference
+  evidence_level: L1
+  source: nhịp nhà v0
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#53
+  _card_exists: true
+- id: motion.stagger.max_clusters_per_scene
+  value: 1
+  unit: cụm
+  rule_type: owner-preference
+  evidence_level: L1
+  source: _KIEN-THUC-nguyen-ly-motion phần B
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#55
+  _card_exists: true
+- id: motion.stagger.order
+  value: reading-order (trên→dưới, trái→phải)
+  unit: enum
+  rule_type: universal
+  evidence_level: L2
+  source: Videly + luật xưởng
+  card: motion.stagger-build-on
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#56
+  _card_exists: true
+- id: motion.transition_zoom.flash_brightness
+  value: 15
+  unit: Brightness (B&C)
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit 131/209
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#90
+  _card_exists: true
+- id: motion.transition_zoom.in_fr
+  value: 21
+  unit: frame@29.97
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit 131/209
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#86
+  _card_exists: true
+- id: motion.transition_zoom.max_per_60s
+  value: 2
+  unit: lần
+  rule_type: owner-preference
+  evidence_level: L0
+  source: đề xuất lab
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#91
+  _card_exists: true
+- id: motion.transition_zoom.out_easing
+  value: exit.expo_in
+  unit: easing-id
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit .prproj + Ease and Wizz inExpo trong .aep 578/579/600
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#87
+  _card_exists: true
+- id: motion.transition_zoom.out_fr
+  value: 12
+  unit: frame@29.97
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit 131/209 (.prproj + ffmpeg)
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#85
+  _card_exists: true
+- id: motion.transition_zoom.peak_speed_at_cut
+  value: true
+  unit: bool
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit + gu owner
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#88
+  _card_exists: true
+- id: motion.transition_zoom.same_direction_across_cut
+  value: true
+  unit: bool
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Mixkit 131/209
+  card: motion.zoom-transition-cut-at-velocity-peak
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#89
+  _card_exists: true
+- id: motion.zoom_screen.camera_still_during_click
+  value: true
+  unit: bool
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Tenzen + Screen Studio
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#73
+  _card_exists: true
+- id: motion.zoom_screen.easing
+  value: move.apple_standard
+  unit: easing-id
+  rule_type: genre-convention
+  evidence_level: L1
+  source: ánh xạ lab
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#72
+  _card_exists: true
+- id: motion.zoom_screen.factor
+  value:
+  - 1.5
+  - 2
+  unit: ×
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Tenzen + Zoomcap + Dolly
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#65
+  _card_exists: true
+- id: motion.zoom_screen.factor_context
+  value: 1.3
+  unit: ×
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Zoomcap
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#66
+  _card_exists: true
+- id: motion.zoom_screen.factor_max
+  value: 2
+  unit: ×
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Tenzen + Dolly
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#67
+  _card_exists: true
+- id: motion.zoom_screen.hold_min_s
+  value: 2
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Zoomcap
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#70
+  _card_exists: true
+- id: motion.zoom_screen.lead_before_click_fr
+  value:
+  - 8
+  - 15
+  unit: frame@30
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Tenzen 0,25–0,5 s
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#69
+  _card_exists: true
+- id: motion.zoom_screen.travel_fr
+  value:
+  - 12
+  - 24
+  unit: frame@30
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Tenzen 0,4–0,8 s + Zoomcap 0,5–1 s
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#68
+  _card_exists: true
+- id: motion.zoom_screen.wide_before_first_zoom_s
+  value: 1
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: Videly
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#71
+  _card_exists: true
+- id: motion.zoom_screen.zooms_less_than_clicks
+  value: true
+  unit: bool
+  rule_type: genre-convention
+  evidence_level: L2
+  source: Tenzen + Recordly gom cụm
+  card: motion.screen-recording-smooth-zoom
+  _lab: motion-lab
+  _origin: 2026-12-11_cycle02-motion-cards/rules.yaml#74
+  _card_exists: true
+- id: workflow.autozoom.click_cluster_gap_s
+  value: 2.5
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: motion.auto-zoom-from-click-log
+  card: workflow.auto-zoom-click-log-pipeline
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#26
+  _card_exists: true
+- id: workflow.autozoom.log_sample_hz
+  value: 30
+  unit: Hz
+  rule_type: genre-convention
+  evidence_level: L1
+  source: motion.auto-zoom-from-click-log (Recordly)
+  card: workflow.auto-zoom-click-log-pipeline
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#25
+  _card_exists: true
+- id: workflow.autozoom.log_schema
+  value: JSONL {t,x,y,type} + meta {w,h,fps,screen_scale}
+  unit: —
+  rule_type: universal
+  evidence_level: L0
+  source: PIPELINE design proposal
+  card: workflow.auto-zoom-click-log-pipeline
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#29
+  _card_exists: true
+- id: workflow.autozoom.min_hold_s
+  value: 2
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: motion.auto-zoom-from-click-log
+  card: workflow.auto-zoom-click-log-pipeline
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#28
+  _card_exists: true
+- id: workflow.autozoom.zoom_factor
+  value: 1.75 (clamp 1.5-2.0)
+  unit: x
+  rule_type: genre-convention
+  evidence_level: L2
+  source: motion.auto-zoom-from-click-log
+  card: workflow.auto-zoom-click-log-pipeline
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#27
+  _card_exists: true
+- id: workflow.collect.max_results_per_query
+  value: 10
+  unit: results
+  rule_type: universal
+  evidence_level: L3
+  source: PIPELINE cycle01 measurement
+  card: workflow.web-data-collection-for-labs
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#35
+  _card_exists: true
+- id: workflow.collect.min_sources_for_L2
+  value: 2
+  unit: independent sources
+  rule_type: universal
+  evidence_level: L2
+  source: LAB_STANDARD evidence levels
+  card: workflow.web-data-collection-for-labs
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#37
+  _card_exists: true
+- id: workflow.collect.subtitle_langs_per_request
+  value: 1
+  unit: languages
+  rule_type: universal
+  evidence_level: L3
+  source: 2nd language immediately -> HTTP 429
+  card: workflow.web-data-collection-for-labs
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#36
+  _card_exists: true
+- id: workflow.corpus.invalid_card_excluded_from_training
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L3
+  source: build_corpus.py valid flag
+  card: workflow.corpus-build-and-validate
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#38
+  _card_exists: true
+- id: workflow.corpus.required_frontmatter_keys
+  value: 16
+  unit: keys
+  rule_type: universal
+  evidence_level: L3
+  source: CARD_SCHEMA
+  card: workflow.corpus-build-and-validate
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#39
+  _card_exists: true
+- id: workflow.easing.in_influence
+  value: (1-x2)*100
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: motion-lab rules.yaml
+  card: workflow.easing-token-to-ae-keyframes
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#32
+  _card_exists: true
+- id: workflow.easing.in_speed
+  value: ((1-y2)/(1-x2))*avg_speed
+  unit: property units/s
+  rule_type: universal
+  evidence_level: L1
+  source: motion-lab rules.yaml
+  card: workflow.easing-token-to-ae-keyframes
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#33
+  _card_exists: true
+- id: workflow.easing.influence_range
+  value: 0.1-100
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: AE Scripting Guide KeyframeEase
+  card: workflow.easing-token-to-ae-keyframes
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#34
+  _card_exists: true
+- id: workflow.easing.out_influence
+  value: x1*100
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: motion-lab rules.yaml (Carbon match)
+  card: workflow.easing-token-to-ae-keyframes
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#30
+  _card_exists: true
+- id: workflow.easing.out_speed
+  value: (y1/x1)*avg_speed
+  unit: property units/s
+  rule_type: universal
+  evidence_level: L1
+  source: motion-lab rules.yaml (no AE readback)
+  card: workflow.easing-token-to-ae-keyframes
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#31
+  _card_exists: true
+- id: workflow.loudness.integrated_target_lufs
+  value: -14
+  unit: LUFS ±0.5
+  rule_type: owner-preference
+  evidence_level: L1
+  source: sound.loudness-delivery-targets
+  card: workflow.loudness-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#16
+  _card_exists: true
+- id: workflow.loudness.meter_disagreement_max_lu
+  value: 0.2
+  unit: LU
+  rule_type: universal
+  evidence_level: L3
+  source: loudnorm vs ebur128 differ 0.05-0.14 LU on same file
+  card: workflow.loudness-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#18
+  _card_exists: true
+- id: workflow.loudness.min_file_s
+  value: 3
+  unit: s
+  rule_type: universal
+  evidence_level: L2
+  source: short-term window 3 s (EBU R128 via ffmpeg docs)
+  card: workflow.loudness-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#19
+  _card_exists: true
+- id: workflow.loudness.true_peak_max_dbtp
+  value: -1
+  unit: dBTP
+  rule_type: universal
+  evidence_level: L2
+  source: sound.loudness-delivery-targets
+  card: workflow.loudness-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#17
+  _card_exists: true
+- id: workflow.roughcut.lead_s
+  value: 0.06
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: cut.rough-cut-house-rules (owner pacing-rules §1)
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#10
+  _card_exists: true
+- id: workflow.roughcut.natural_min_keep_fragment_s
+  value: 0.7 / 0.3 / 1.2
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: cut.rough-cut-house-rules (testimonial_template)
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#14
+  _card_exists: true
+- id: workflow.roughcut.sentence_end_detect
+  value: last word ends with . ! ? …
+  unit: —
+  rule_type: universal
+  evidence_level: L3
+  source: rough_cut_from_words.py; fails if ASR drops punctuation
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#15
+  _card_exists: true
+- id: workflow.roughcut.silence_min_s
+  value: 0.35
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: cut.rough-cut-house-rules
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#13
+  _card_exists: true
+- id: workflow.roughcut.tail_end_s
+  value: 0.24
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: cut.rough-cut-house-rules
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#12
+  _card_exists: true
+- id: workflow.roughcut.tail_mid_s
+  value: 0.17
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: cut.rough-cut-house-rules
+  card: workflow.transcript-to-rough-cut
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#11
+  _card_exists: true
+- id: workflow.safebox.ads_union_px
+  value: x 120-888, y 288-1248 @1080x1920
+  unit: px
+  rule_type: universal
+  evidence_level: L2
+  source: typography.safe-zone-9x16
+  card: workflow.safe-box-9x16-check
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#22
+  _card_exists: true
+- id: workflow.safebox.edge_min_px
+  value: 60
+  unit: px
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ via TYPE LAB
+  card: workflow.safe-box-9x16-check
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#24
+  _card_exists: true
+- id: workflow.safebox.organic_px
+  value: x <= 918, y <= 1536 @1080x1920
+  unit: px
+  rule_type: universal
+  evidence_level: L2
+  source: typography.safe-zone-9x16 (owner + vargHQ)
+  card: workflow.safe-box-9x16-check
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#23
+  _card_exists: true
+- id: workflow.shots.codec_route_h264
+  value: proxy ProRes 640px via Remotion ffmpeg n7.1, then Topaz scdet
+  unit: —
+  rule_type: universal
+  evidence_level: L3
+  source: BBB 20 s run 3.9 s total
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#5
+  _card_exists: true
+- id: workflow.shots.long_shot_review_factor
+  value: 2
+  unit: x median shot length
+  rule_type: universal
+  evidence_level: L1
+  source: 'PIPELINE QC rule: shots > 2x median must be opened (possible missed cut)'
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#4
+  _card_exists: true
+- id: workflow.shots.min_shot_frames
+  value: 2
+  unit: frames
+  rule_type: universal
+  evidence_level: L3
+  source: shot_lengths.py default; merges double triggers
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#2
+  _card_exists: true
+- id: workflow.shots.scdet_threshold_default
+  value: 10
+  unit: scdet score 0-100
+  rule_type: universal
+  evidence_level: L3
+  source: ffmpeg default; synthetic P 1.00 / R 0.78; BBB 6/6 visual
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#1
+  _card_exists: true
+- id: workflow.shots.scdet_threshold_synthetic
+  value: 5
+  unit: scdet score 0-100
+  rule_type: universal
+  evidence_level: L3
+  source: shot_lengths.py run 2026-12-11 on synthetic 9-cut video (P 1.00 / R 0.89)
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#0
+  _card_exists: true
+- id: workflow.shots.truth_tolerance_frames
+  value: 1
+  unit: frames
+  rule_type: universal
+  evidence_level: L3
+  source: scoring convention used in tests
+  card: workflow.shot-length-measurement
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#3
+  _card_exists: true
+- id: workflow.vifont.pass_missing_chars
+  value: 0
+  unit: of 178 Vietnamese letters
+  rule_type: universal
+  evidence_level: L3
+  source: vi-font-check.js; 15/15 agree with TYPE LAB
+  card: workflow.vietnamese-font-check
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#20
+  _card_exists: true
+- id: workflow.vifont.trust_specimen_for_coverage
+  value: false
+  unit: bool
+  rule_type: universal
+  evidence_level: L3
+  source: GDI+ fallback drew missing Jost glyphs from another font
+  card: workflow.vietnamese-font-check
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#21
+  _card_exists: true
+- id: workflow.whisper.fp16
+  value: false
+  unit: bool
+  rule_type: universal
+  evidence_level: L3
+  source: CPU inference
+  card: workflow.whisper-local-transcript
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#9
+  _card_exists: true
+- id: workflow.whisper.load_time_s
+  value: 5.9
+  unit: s
+  rule_type: universal
+  evidence_level: L3
+  source: run.json 2026-12-11
+  card: workflow.whisper-local-transcript
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#8
+  _card_exists: true
+- id: workflow.whisper.model_load
+  value: load by FILE PATH only, never by model name + shared model_dir
+  unit: —
+  rule_type: universal
+  evidence_level: L3
+  source: openai/whisper __init__.py _download overwrites on checksum mismatch; observed warning 2026-12-11
+  card: workflow.whisper-local-transcript
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#6
+  _card_exists: true
+- id: workflow.whisper.rtf_cpu_large_v3_turbo
+  value: 1
+  unit: x audio duration (i5-12400F, 12 threads)
+  rule_type: universal
+  evidence_level: L3
+  source: harvard.MP3 23.48 s -> 23.5 s
+  card: workflow.whisper-local-transcript
+  _lab: pipeline-engineer
+  _origin: 2026-12-11_cycle02-workflow-cards/rules.yaml#7
+  _card_exists: true
+- id: radar.creator.profile_max_age_days
+  value: 60
+  unit: days
+  rule_type: universal
+  evidence_level: L0
+  source: đề xuất RADAR
+  card: trend.creator-kkasnoreal
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#3
+  _card_exists: true
+- id: radar.date.ytdlp_upload_date_tolerance_days
+  value: 1
+  unit: days
+  rule_type: universal
+  evidence_level: L3
+  source: 'so sánh Dd8TWrgTCV6: trang IG 2026-09-30, yt-dlp 20261001 (UTC)'
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#5
+  _card_exists: true
+- id: radar.selfedit.min_evidence_types
+  value: 2
+  unit: loại bằng chứng (trên 5 loại)
+  rule_type: universal
+  evidence_level: L1
+  source: research/2026-12-11_cycle01-creator-watchlist/README.md §3B
+  card: trend.creator-ant-lon
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#1
+  _card_exists: true
+- id: radar.selfedit.min_reels_viewed
+  value: 3
+  unit: reels
+  rule_type: universal
+  evidence_level: L1
+  source: Director brief lượt 2 (QC lượt 1)
+  card: trend.creator-ant-lon
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#2
+  _card_exists: true
+- id: radar.signal.momentum_window_days
+  value: 30
+  unit: days
+  rule_type: universal
+  evidence_level: L2
+  source: AGENTS.md §4
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#4
+  _card_exists: true
+- id: radar.trend.min_independent_creators
+  value: 3
+  unit: creators
+  rule_type: universal
+  evidence_level: L2
+  source: C:/Users/V2-M4/RND-EDITING/radar/AGENTS.md §6
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#0
+  _card_exists: true
+- id: trend.burst.flash_white_frames
+  value: 1
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner ref 086 @photovirus._
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#29
+  _card_exists: true
+- id: trend.burst.hold_after_s
+  value: 2.1
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#32
+  _card_exists: true
+- id: trend.burst.max_per_video
+  value: 2
+  unit: times
+  rule_type: owner-preference
+  evidence_level: L1
+  source: kho owner (watchlist S5)
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#33
+  _card_exists: true
+- id: trend.burst.negative_frames
+  value: 2
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner ref 086, 107
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#30
+  _card_exists: true
+- id: trend.burst.preset_whip_s
+  value: 0.16
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: https://finecut.io/ (project 25 fps → 4 frame)
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#34
+  _card_exists: true
+- id: trend.burst.whip_frames
+  value: 5
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner ref 086
+  card: trend.burst-then-breathe
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#31
+  _card_exists: true
+- id: trend.match-cut.fast_bg_change_frames
+  value:
+  - 4
+  - 6
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner ref 105 @berroxstudio
+  card: trend.graphic-match-cut-chain
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#26
+  _card_exists: true
+- id: trend.match-cut.max_scale_to_match_pct
+  value: 110
+  unit: '%'
+  rule_type: universal
+  evidence_level: L0
+  source: đề xuất RADAR
+  card: trend.graphic-match-cut-chain
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#28
+  _card_exists: true
+- id: trend.match-cut.motion_overlay_frames
+  value: 10
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kevinwinnik DbVkTC7Bah8 caption (2026-07-28)
+  card: trend.graphic-match-cut-chain
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#27
+  _card_exists: true
+- id: trend.match-cut.position_offset_max_pct
+  value: 5
+  unit: '% chiều rộng khung'
+  rule_type: genre-convention
+  evidence_level: L0
+  source: đề xuất RADAR, CUT LAB cần đo
+  card: trend.graphic-match-cut-chain
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#25
+  _card_exists: true
+- id: trend.mixed-type.colors_per_line
+  value: 1
+  unit: colors
+  rule_type: genre-convention
+  evidence_level: L1
+  source: 5 frame, 3 creator
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#36
+  _card_exists: true
+- id: trend.mixed-type.font_pair_example
+  value: Inter 400 + Instrument Serif 700 italic
+  unit: fonts
+  rule_type: creator-specific
+  evidence_level: L1
+  source: https://raw.githubusercontent.com/Maartenlouis/remotion-ads/main/references/ohneis-style.md
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#37
+  _card_exists: true
+- id: trend.mixed-type.max_same_frame_type_in_row
+  value: 2
+  unit: frames
+  rule_type: creator-specific
+  evidence_level: L1
+  source: ohneis-style.md ('never 3+ of the same frame type in a row')
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#38
+  _card_exists: true
+- id: trend.mixed-type.require_vietnamese_glyph_check
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: TYPE LAB lượt 1 (Jost thiếu tiếng Việt)
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#39
+  _card_exists: true
+- id: trend.mixed-type.serif_italic_words_per_line
+  value:
+  - 1
+  - 2
+  unit: words
+  rule_type: genre-convention
+  evidence_level: L1
+  source: 5 frame, 3 creator (ant.lon, snipzy.ae, editlobby)
+  card: trend.mixed-sans-serif-italic-line
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#35
+  _card_exists: true
+- id: trend.real-to-ai.face_must_stay_identical
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L1
+  source: 'Kult Studios: ''The same face… without losing a single feature'''
+  card: trend.real-to-ai-world
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#24
+  _card_exists: true
+- id: trend.real-to-ai.sets_per_sentence_max
+  value: 1
+  unit: bối cảnh / câu
+  rule_type: creator-specific
+  evidence_level: L2
+  source: https://kult-studios.com/en/kasno
+  card: trend.real-to-ai-world
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#23
+  _card_exists: true
+- id: trend.saas-launch.cursor_demo_share
+  value: 0.42
+  unit: tỉ lệ phim
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#20
+  _card_exists: true
+- id: trend.saas-launch.kinetic_type_share
+  value: 0.83
+  unit: tỉ lệ phim
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#18
+  _card_exists: true
+- id: trend.saas-launch.length_iqr_s
+  value:
+  - 61
+  - 96
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#15
+  _card_exists: true
+- id: trend.saas-launch.length_median_s
+  value: 79
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos (369 phim)
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#14
+  _card_exists: true
+- id: trend.saas-launch.mockup_3d_share
+  value: 0.59
+  unit: tỉ lệ phim
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#19
+  _card_exists: true
+- id: trend.saas-launch.product_shown_by_s
+  value: 17
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L0
+  source: 1 ví dụ ElevenLabs trên cutsheet.studio (sản phẩm 0:16.8); cần thêm mẫu
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#22
+  _card_exists: true
+- id: trend.saas-launch.scene_length_mean_s
+  value: 2.9
+  unit: s
+  rule_type: genre-convention
+  evidence_level: L1
+  source: RADAR tính 79 s / 27 cảnh
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#17
+  _card_exists: true
+- id: trend.saas-launch.scenes_median
+  value: 27
+  unit: scenes
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#16
+  _card_exists: true
+- id: trend.saas-launch.voiceover_share
+  value: 0.9
+  unit: tỉ lệ phim có phân tích âm thanh
+  rule_type: genre-convention
+  evidence_level: L1
+  source: https://launchscene.app/yc-launch-videos
+  card: trend.apple-clean-liquid-glass-ui
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#21
+  _card_exists: true
+- id: trend.spatial-text.max_sentences_per_video
+  value: hook + 1 câu chốt
+  unit: sentences
+  rule_type: owner-preference
+  evidence_level: L1
+  source: kho owner (watchlist.md S1)
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#6
+  _card_exists: true
+- id: trend.spatial-text.min_free_area_pct
+  value: 25
+  unit: '% diện tích khung'
+  rule_type: genre-convention
+  evidence_level: L0
+  source: ước lượng mắt trên screenshot
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#13
+  _card_exists: true
+- id: trend.spatial-text.return_to_face_after_scenes
+  value:
+  - 1
+  - 2
+  unit: scenes
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#11
+  _card_exists: true
+- id: trend.spatial-text.scene_length_s
+  value:
+  - 1.6
+  - 2.4
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#10
+  _card_exists: true
+- id: trend.spatial-text.text_colors_max
+  value: 2
+  unit: màu (trắng + 1 nhấn)
+  rule_type: genre-convention
+  evidence_level: L2
+  source: frame kkasnoreal + kho owner ref 069/082
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#8
+  _card_exists: true
+- id: trend.spatial-text.word_change_s
+  value:
+  - 0.15
+  - 0.4
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: kho owner DNA ref 069
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#9
+  _card_exists: true
+- id: trend.spatial-text.word_sync_tolerance_frames
+  value: 2
+  unit: frames
+  rule_type: universal
+  evidence_level: L0
+  source: 'đề xuất RADAR; Kult Studios: ''cut word by word to the voice'''
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#12
+  _card_exists: true
+- id: trend.spatial-text.words_on_screen
+  value:
+  - 1
+  - 3
+  unit: words
+  rule_type: genre-convention
+  evidence_level: L1
+  source: frame kkasnoreal DdWEsXMKQhk, DgXWvacMaLi; mr.k Dd8TWrgTCV6 (04_frames)
+  card: trend.spatial-text-in-scene
+  _lab: radar
+  _origin: 2026-12-11_cycle02-trend-cards/rules.yaml#7
+  _card_exists: true
+- id: sound.bridge.prelap_s
+  value: 0.5-2
+  unit: s
+  rule_type: universal
+  evidence_level: L1
+  source: valmera (applied to ambience by lab)
+  card: sound.sound-bridge
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#49
+  _card_exists: true
+- id: sound.burst.hold_sfx_count
+  value: 0
+  unit: cue
+  rule_type: creator-specific
+  evidence_level: L0
+  source: lab
+  card: sound.burst-then-breathe-audio
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#53
+  _card_exists: true
+- id: sound.burst.per_cut_sfx
+  value: false
+  unit: bool
+  rule_type: creator-specific
+  evidence_level: L0
+  source: inferred from owner density + zella pattern
+  card: sound.burst-then-breathe-audio
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#52
+  _card_exists: true
+- id: sound.burst.voice_gap_fit
+  value: true
+  unit: bool
+  rule_type: creator-specific
+  evidence_level: L1
+  source: CUT LAB DW4RO3nDZOB
+  card: sound.burst-then-breathe-audio
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#54
+  _card_exists: true
+- id: sound.delivery.apple_style_film
+  value: -16 LUFS / -1.5 dBTP
+  unit: LUFS/dBTP
+  rule_type: creator-specific
+  evidence_level: L1
+  source: github.com/wilsonwu-ai/apple-demo-video
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#8
+  _card_exists: true
+- id: sound.delivery.instagram_official_lufs
+  value: none_published
+  unit: '-'
+  rule_type: universal
+  evidence_level: L2
+  source: Meta ads guide; marxx.ai; sounddesignrv.com
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#6
+  _card_exists: true
+- id: sound.delivery.integrated_lufs
+  value: -14
+  unit: LUFS
+  rule_type: owner-preference
+  evidence_level: L1
+  source: BO-NAO §C8; gu-sfx-viet.md; I_nhac-sfx.md
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#0
+  _card_exists: true
+- id: sound.delivery.integrated_tolerance
+  value: 0.5
+  unit: LU
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner + lab đo ebur128 vs loudnorm lệch 0,1-0,14 LU (L3)
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#1
+  _card_exists: true
+- id: sound.delivery.open_question_master_conflict
+  value: VML 10_11 = -10.5 LUFS/+0.7 dBFS vs TRAM 4 = -13.9 LUFS/-1.4 dBTP
+  unit: '-'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: D:/claude 05_kho-ref/107 DNA.md; gu-sfx-viet.md
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#9
+  _card_exists: true
+- id: sound.delivery.tiktok_official_lufs
+  value: unverified
+  unit: '-'
+  rule_type: universal
+  evidence_level: L0
+  source: 'trang TikTok không đọc được; sounddesignrv: đo mâu thuẫn'
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#7
+  _card_exists: true
+- id: sound.delivery.true_peak_max
+  value: -1
+  unit: dBTP
+  rule_type: universal
+  evidence_level: L2
+  source: Spotify (official), Apple Podcasts (official), loudmeter (đo AAC/Opus)
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#2
+  _card_exists: true
+- id: sound.delivery.true_peak_safe_with_limiter
+  value: -1.5
+  unit: dBTP
+  rule_type: universal
+  evidence_level: L3
+  source: limiter-test biến thể D (TP đo -1,48)
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#3
+  _card_exists: true
+- id: sound.delivery.youtube_observed_reference
+  value: -14
+  unit: LUFS (turn-down only, third-party)
+  rule_type: universal
+  evidence_level: L2
+  source: iZotope; loudmeter.net; sounddesignrv.com
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#5
+  _card_exists: true
+- id: sound.delivery.youtube_official_lufs
+  value: none_published
+  unit: '-'
+  rule_type: universal
+  evidence_level: L1
+  source: support.google.com/youtube/answer/14106294 (2026-12-11)
+  card: sound.loudness-delivery-targets
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#4
+  _card_exists: true
+- id: sound.duck.attack_ms
+  value: 80-150
+  unit: ms
+  rule_type: owner-preference
+  evidence_level: L1
+  source: I_nhac-sfx.md
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#17
+  _card_exists: true
+- id: sound.duck.depth_tracks_voice_level
+  value: voice -6 dB -> depth 12.3 -> 7.0 dB (thr -26, r 8)
+  unit: dB
+  rule_type: universal
+  evidence_level: L3
+  source: duck-test C1 vs C2
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#20
+  _card_exists: true
+- id: sound.duck.level_voice_first
+  value: required before sidechain ducking
+  unit: '-'
+  rule_type: universal
+  evidence_level: L3
+  source: duck-test C2
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#21
+  _card_exists: true
+- id: sound.duck.release_ms
+  value: 300-450
+  unit: ms
+  rule_type: owner-preference
+  evidence_level: L1
+  source: I_nhac-sfx.md
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#18
+  _card_exists: true
+- id: sound.duck.sidechain_threshold_formula
+  value: thr = voiceRMS - D*r/(r-1); measured depth exceeds formula by 1-3 dB
+  unit: dBFS
+  rule_type: universal
+  evidence_level: L3
+  source: duck-test C1-C6
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#19
+  _card_exists: true
+- id: sound.duck.voice_minus_music_db
+  value: 8-12
+  unit: dB
+  rule_type: owner-preference
+  evidence_level: L1
+  source: BO-NAO §C6
+  card: sound.music-under-voice-ducking
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#16
+  _card_exists: true
+- id: sound.jl.dialogue_split_s
+  value: 0.5-2
+  unit: s
+  rule_type: universal
+  evidence_level: L1
+  source: valmera
+  card: sound.jl-cut-audio-lead
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#47
+  _card_exists: true
+- id: sound.jl.observed_short_form_s
+  value: 0.3
+  unit: s
+  rule_type: creator-specific
+  evidence_level: L1
+  source: CUT LAB DW4RO3nDZOB
+  card: sound.jl-cut-audio-lead
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#48
+  _card_exists: true
+- id: sound.jl.smoothing_offset_frames
+  value: 1-10
+  unit: frame
+  rule_type: universal
+  evidence_level: L2
+  source: firecut docs + valmera
+  card: sound.jl-cut-audio-lead
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#46
+  _card_exists: true
+- id: sound.limiter.attack_ms
+  value: 5
+  unit: ms
+  rule_type: universal
+  evidence_level: L3
+  source: limiter-test (giá trị đã thử)
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#12
+  _card_exists: true
+- id: sound.limiter.ceiling
+  value: -1.5
+  unit: dBFS
+  rule_type: universal
+  evidence_level: L3
+  source: limiter-test D
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#11
+  _card_exists: true
+- id: sound.limiter.ffmpeg_alimiter_level
+  value: 0 (must disable auto-level)
+  unit: '-'
+  rule_type: universal
+  evidence_level: L3
+  source: 'limiter-test E: level=1 -> I -13.1, TP +0.3'
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#14
+  _card_exists: true
+- id: sound.limiter.loudnorm_as_processor
+  value: forbidden_for_music_final
+  unit: '-'
+  rule_type: universal
+  evidence_level: L3
+  source: 'cycle01: loudnorm 1-pass LRA 5.3 -> 2.5'
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#15
+  _card_exists: true
+- id: sound.limiter.oversample_factor
+  value: 4
+  unit: x
+  rule_type: universal
+  evidence_level: L3
+  source: limiter-test (B fail -0.7 dBTP; C pass -0.98)
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#10
+  _card_exists: true
+- id: sound.limiter.release_ms
+  value: 50
+  unit: ms
+  rule_type: universal
+  evidence_level: L3
+  source: limiter-test (giá trị đã thử)
+  card: sound.true-peak-limiter-oversampled
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#13
+  _card_exists: true
+- id: sound.music.clean_bpm_24fps
+  value: 80,90,96,120,144,160
+  unit: BPM
+  rule_type: universal
+  evidence_level: L2
+  source: math
+  card: sound.music-first-bpm-grid
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#44
+  _card_exists: true
+- id: sound.music.clean_bpm_25fps
+  value: 100,125,150
+  unit: BPM
+  rule_type: universal
+  evidence_level: L2
+  source: math
+  card: sound.music-first-bpm-grid
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#43
+  _card_exists: true
+- id: sound.music.clean_bpm_30fps
+  value: 90,100,120,150,180
+  unit: BPM
+  rule_type: universal
+  evidence_level: L2
+  source: math
+  card: sound.music-first-bpm-grid
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#42
+  _card_exists: true
+- id: sound.music.frames_per_beat
+  value: 60*fps/BPM
+  unit: frame
+  rule_type: universal
+  evidence_level: L2
+  source: math; owner I_nhac-sfx; wilsonwu-ai
+  card: sound.music-first-bpm-grid
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#41
+  _card_exists: true
+- id: sound.music.grid_from_origin
+  value: round(n*fpb) from first downbeat; never accumulate rounded values
+  unit: '-'
+  rule_type: universal
+  evidence_level: L2
+  source: math
+  card: sound.music-first-bpm-grid
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#45
+  _card_exists: true
+- id: sound.music.lift_on_commit_cut_db
+  value: 5.1
+  unit: dB (third-party loudness envelope)
+  rule_type: creator-specific
+  evidence_level: L1
+  source: cutsheet.studio Linear Diffs
+  card: sound.music-lift-on-cut
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#55
+  _card_exists: true
+- id: sound.sfx.align
+  value: peak_not_file_start
+  unit: '-'
+  rule_type: universal
+  evidence_level: L2
+  source: owner + igly + bouncecolor + zella
+  card: sound.sfx-peak-alignment
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#34
+  _card_exists: true
+- id: sound.sfx.global_ceiling
+  value: floor(duration_s/5)
+  unit: cut sounds
+  rule_type: genre-convention
+  evidence_level: L1
+  source: zellahq.com (third-party)
+  card: sound.sfx-density-limit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#26
+  _card_exists: true
+- id: sound.sfx.hits_per_video_max
+  value: 3
+  unit: hits
+  rule_type: owner-preference
+  evidence_level: L1
+  source: sfx-stacks Recipe 5 (owner)
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#33
+  _card_exists: true
+- id: sound.sfx.level_hit_db
+  value: -3.7
+  unit: dB vs voice+music
+  rule_type: owner-preference
+  evidence_level: L1
+  source: gu-sfx-viet.md
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#28
+  _card_exists: true
+- id: sound.sfx.level_mid_tier_db
+  value: unknown (temp -10)
+  unit: dB
+  rule_type: owner-preference
+  evidence_level: L0
+  source: open question
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#31
+  _card_exists: true
+- id: sound.sfx.level_ui_db
+  value: -17
+  unit: dB vs voice+music
+  rule_type: owner-preference
+  evidence_level: L1
+  source: gu-sfx-viet.md
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#30
+  _card_exists: true
+- id: sound.sfx.level_whoosh_db
+  value: -16
+  unit: dB vs voice+music
+  rule_type: owner-preference
+  evidence_level: L1
+  source: gu-sfx-viet.md
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#29
+  _card_exists: true
+- id: sound.sfx.max_overlap
+  value: 2
+  unit: SFX
+  rule_type: owner-preference
+  evidence_level: L1
+  source: I_nhac-sfx.md
+  card: sound.sfx-density-limit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#25
+  _card_exists: true
+- id: sound.sfx.max_prominent_per_window
+  value: 1
+  unit: per 0.5 s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: BO-NAO §B3; I_nhac-sfx.md
+  card: sound.sfx-density-limit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#24
+  _card_exists: true
+- id: sound.sfx.no_adjacent_cut_sfx
+  value: true
+  unit: bool
+  rule_type: genre-convention
+  evidence_level: L1
+  source: zellahq.com
+  card: sound.sfx-density-limit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#27
+  _card_exists: true
+- id: sound.sfx.no_sfx_per_caption_change
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: owner gu-sfx-viet + igly
+  card: sound.sfx-visible-cause-only
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#23
+  _card_exists: true
+- id: sound.sfx.peak_offset_click_s
+  value: 0.01
+  unit: s (median)
+  rule_type: universal
+  evidence_level: L1
+  source: igly (196 SFX)
+  card: sound.sfx-peak-alignment
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#35
+  _card_exists: true
+- id: sound.sfx.peak_offset_hit_s
+  value: 0.07
+  unit: s (median)
+  rule_type: universal
+  evidence_level: L1
+  source: igly
+  card: sound.sfx-peak-alignment
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#37
+  _card_exists: true
+- id: sound.sfx.peak_offset_whoosh_s
+  value: 0.16
+  unit: s (median; range 0.03-0.85)
+  rule_type: universal
+  evidence_level: L1
+  source: igly
+  card: sound.sfx-peak-alignment
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#36
+  _card_exists: true
+- id: sound.sfx.pop_peak_frame
+  value: first-visible
+  unit: '-'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: MOTION handoff + igly
+  card: sound.sfx-stack-text-pop
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#40
+  _card_exists: true
+- id: sound.sfx.riser_align
+  value: end_on_event
+  unit: '-'
+  rule_type: genre-convention
+  evidence_level: L2
+  source: owner + zella + igly
+  card: sound.sfx-stack-riser-hit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#38
+  _card_exists: true
+- id: sound.sfx.sub_tail_max_s
+  value: 1.3
+  unit: s
+  rule_type: owner-preference
+  evidence_level: L1
+  source: gu-sfx-viet.md
+  card: sound.sfx-level-tiers
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#32
+  _card_exists: true
+- id: sound.sfx.sync_tolerance_frames
+  value: 1
+  unit: frame @30
+  rule_type: universal
+  evidence_level: L1
+  source: zellahq (50 ms early reads sloppy)
+  card: sound.sfx-visible-cause-only
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#39
+  _card_exists: true
+- id: sound.sfx.visible_cause_required
+  value: true
+  unit: bool
+  rule_type: universal
+  evidence_level: L2
+  source: owner BO-NAO §B3 + igly + bouncecolor + zella
+  card: sound.sfx-visible-cause-only
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#22
+  _card_exists: true
+- id: sound.silence.gap_fast_edit_frames
+  value: 2-4
+  unit: frame @30
+  rule_type: owner-preference
+  evidence_level: L0
+  source: lab cycle01 Recipe 5
+  card: sound.silence-before-hit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#50
+  _card_exists: true
+- id: sound.silence.gap_music_led
+  value: 1 beat - 1 bar
+  unit: beat
+  rule_type: genre-convention
+  evidence_level: L1
+  source: faderpro (snippet)
+  card: sound.silence-before-hit
+  _lab: sound-lab
+  _origin: 2026-12-11_cycle02-sound-cards/rules.yaml#51
+  _card_exists: true
+- id: typography.behind.min_chars
+  value: '5'
+  unit: chars
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner KC
+  card: typography.text-behind-subject
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#34
+  _card_exists: true
+- id: typography.behind.occlusion_pct
+  value: 20-40
+  unit: '% of text height'
+  rule_type: genre-convention
+  evidence_level: L2
+  source: owner KC; R&D 001; ref 070
+  card: typography.text-behind-subject
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#33
+  _card_exists: true
+- id: typography.behind.premiere_tracking_hair
+  value: Better Quality
+  unit: —
+  rule_type: universal
+  evidence_level: L1
+  source: Adobe helpx mask tracking 2026-11-10
+  card: typography.text-behind-subject
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#35
+  _card_exists: true
+- id: typography.caption.cluster_min_hold_s
+  value: '1.9'
+  unit: s (cluster 4-5 words, system A)
+  rule_type: owner-preference
+  evidence_level: L1
+  source: viet-typo §7 (CHỐT 2026-11-09)
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#22
+  _card_exists: true
+- id: typography.caption.group_size_px_9x16
+  value: 80-96
+  unit: px on 1920 H
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ craft §4
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#23
+  _card_exists: true
+- id: typography.caption.no_split_numbers_names
+  value: 'true'
+  unit: —
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ craft §2
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#19
+  _card_exists: true
+- id: typography.caption.page_break_silence_ms
+  value: 250 (owner) / 400 (Remotion default)
+  unit: ms
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner kinetic-captions KC; vargHQ
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#21
+  _card_exists: true
+- id: typography.caption.reading_cps_max
+  value: '20'
+  unit: chars/s
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ citing Netflix/BBC
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#20
+  _card_exists: true
+- id: typography.caption.single_word_max_video_s
+  value: '20'
+  unit: s (outside hook/punchline)
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ craft §2
+  card: typography.caption-chunking-mode
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#18
+  _card_exists: true
+- id: typography.caption.sync_lead_frames
+  value: 1-2
+  unit: frames before onset
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ citing ITU-R BT.1359
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#17
+  _card_exists: true
+- id: typography.caption1.big_tier_pct_h
+  value: 6-8
+  unit: '% H'
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 re-check + vargHQ 5.7-7.8 %
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#15
+  _card_exists: true
+- id: typography.caption1.center_y_pct_h
+  value: 55-62
+  unit: '% H'
+  rule_type: creator-specific
+  evidence_level: L2
+  source: owner HE-CHU §2 + R&D 001
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#13
+  _card_exists: true
+- id: typography.caption1.entry_state_s
+  value: 0.07-0.20
+  unit: s (2-5 f@25)
+  rule_type: creator-specific
+  evidence_level: L1
+  source: R&D 001 re-check (K-1)
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#16
+  _card_exists: true
+- id: typography.caption1.hold_s
+  value: 0.10-0.30
+  unit: s (=3-8 f@25, 3-9 f@30)
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 + CUT LAB 25 fps
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#12
+  _card_exists: true
+- id: typography.caption1.small_tier_pct_h
+  value: '2'
+  unit: '% H'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner + R&D 001 re-check (K-2)
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#14
+  _card_exists: true
+- id: typography.caption1.words_per_card
+  value: '1'
+  unit: words
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 (5 reels @ant.lon)
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#11
+  _card_exists: true
+- id: typography.colorpop.ae_range_selector
+  value: Based On=Words; Shape=Square; Smoothness=0%
+  unit: —
+  rule_type: universal
+  evidence_level: L2
+  source: Flexile + Adobe helpx
+  card: typography.color-pop-active-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#26
+  _card_exists: true
+- id: typography.colorpop.duration_s
+  value: 0.12-0.20
+  unit: s (3-5 f@25, 4-6 f@30)
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 R09, R01
+  card: typography.color-pop-active-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#24
+  _card_exists: true
+- id: typography.colorpop.states
+  value: '3'
+  unit: color states
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 R09
+  card: typography.color-pop-active-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#25
+  _card_exists: true
+- id: typography.curve.orbit_ring
+  value: radius ~45% W, ~180° in 1.5 s (38 f@25, 45 f@30)
+  unit: —
+  rule_type: creator-specific
+  evidence_level: L1
+  source: owner ref 071
+  card: typography.curved-text-3d-track
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#52
+  _card_exists: true
+- id: typography.curve.path_perpendicular
+  value: 'On'
+  unit: —
+  rule_type: creator-specific
+  evidence_level: L1
+  source: ref 119 Bhavya + Adobe helpx
+  card: typography.curved-text-3d-track
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#51
+  _card_exists: true
+- id: typography.flicker.duration_long_s
+  value: '0.8'
+  unit: s (20 f@25, 24 f@30)
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 R09
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#31
+  _card_exists: true
+- id: typography.flicker.duration_short_s
+  value: '0.45'
+  unit: s (11 f@25, 14 f@30)
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R&D 001 R09
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#30
+  _card_exists: true
+- id: typography.flicker.max_words
+  value: '3'
+  unit: words
+  rule_type: universal
+  evidence_level: L0
+  source: TYPE LAB inference
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#32
+  _card_exists: true
+- id: typography.flicker.opacity
+  value: '0'
+  unit: '%'
+  rule_type: universal
+  evidence_level: L2
+  source: R09 + Creative COW + webcre8tor + Skillshare
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#27
+  _card_exists: true
+- id: typography.flicker.randomize_order
+  value: 'On'
+  unit: —
+  rule_type: universal
+  evidence_level: L2
+  source: idem
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#28
+  _card_exists: true
+- id: typography.flicker.seed_range
+  value: 0-15 (R09) / 0-30 (webcre8tor)
+  unit: int
+  rule_type: creator-specific
+  evidence_level: L2
+  source: R09; F2
+  card: typography.random-flicker-reveal
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#29
+  _card_exists: true
+- id: typography.font.vi_fail_list
+  value: Jost, Instrument Serif, DM Serif Display, Bebas Neue
+  unit: —
+  rule_type: universal
+  evidence_level: L3
+  source: TYPE LAB cmap + render 2026-12-11
+  card: typography.vietnamese-font-selection
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#46
+  _card_exists: true
+- id: typography.font.vi_missing_letters_max
+  value: '0'
+  unit: of 178 Vietnamese letters
+  rule_type: universal
+  evidence_level: L3
+  source: TYPE LAB cmap test 2026-12-11
+  card: typography.vietnamese-font-selection
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#45
+  _card_exists: true
+- id: typography.font.vi_pass_list
+  value: League Spartan, Questrial, Josefin Sans, Be Vietnam Pro, Inter, Montserrat, Playfair Display(+Italic), Fraunces Italic, Noto Serif Display Italic, Anton
+  unit: —
+  rule_type: universal
+  evidence_level: L3
+  source: TYPE LAB cmap + render 2026-12-11
+  card: typography.vietnamese-font-selection
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#47
+  _card_exists: true
+- id: typography.house.accent_colors_per_cluster_max
+  value: '1'
+  unit: colors
+  rule_type: owner-preference
+  evidence_level: L1
+  source: viet-typo §7; HE-CHU §1
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#7
+  _card_exists: true
+- id: typography.house.big_text_pct_h
+  value: 10-13
+  unit: '% H'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: _HE-CHU-ANTLON §1
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#6
+  _card_exists: true
+- id: typography.house.case
+  value: lowercase (proper nouns keep caps)
+  unit: —
+  rule_type: owner-preference
+  evidence_level: L1
+  source: viet-typo-capcut style-guide §3 (2026-11-09)
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#3
+  _card_exists: true
+- id: typography.house.font_count
+  value: '2'
+  unit: fonts
+  rule_type: owner-preference
+  evidence_level: L1
+  source: D:/claude/03_memory font-chi-futura-regular.md (CHỐT 2026-11-12)
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#0
+  _card_exists: true
+- id: typography.house.font_emotion
+  value: Playfair Display
+  unit: font
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner memory 2026-11-13
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#2
+  _card_exists: true
+- id: typography.house.font_info
+  value: SFU Futura Regular
+  unit: font
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner memory 2026-11-12
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#1
+  _card_exists: true
+- id: typography.house.numbers_font
+  value: SFU Futura (never Playfair)
+  unit: —
+  rule_type: owner-preference
+  evidence_level: L1
+  source: owner memory; BO-NAO §B3
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#9
+  _card_exists: true
+- id: typography.house.size_ratio_small_to_big
+  value: '0.25'
+  unit: ratio
+  rule_type: owner-preference
+  evidence_level: L1
+  source: _HE-CHU-ANTLON §1
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#4
+  _card_exists: true
+- id: typography.house.small_text_pct_h
+  value: 2.5-3
+  unit: '% H'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: _HE-CHU-ANTLON §1
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#5
+  _card_exists: true
+- id: typography.house.text_over_face
+  value: forbidden
+  unit: —
+  rule_type: owner-preference
+  evidence_level: L1
+  source: viet-typo §5b (CHỐT 2026-11-08)
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#10
+  _card_exists: true
+- id: typography.house.vi_line_overlap_pct
+  value: 5-10
+  unit: '% of cap height'
+  rule_type: owner-preference
+  evidence_level: L1
+  source: _HE-CHU-ANTLON §4
+  card: typography.house-type-system
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#8
+  _card_exists: true
+- id: typography.kinetic.max_same_type_in_row
+  value: '2'
+  unit: beats
+  rule_type: creator-specific
+  evidence_level: L1
+  source: ohneis template
+  card: typography.kinetic-captions-mixed-font
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#54
+  _card_exists: true
+- id: typography.kinetic.per_word_anim_max_f30
+  value: '6'
+  unit: frames @30
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ craft §3
+  card: typography.kinetic-captions-mixed-font
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#55
+  _card_exists: true
+- id: typography.kinetic.transitions
+  value: hard cut only
+  unit: —
+  rule_type: creator-specific
+  evidence_level: L1
+  source: ohneis template
+  card: typography.kinetic-captions-mixed-font
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#53
+  _card_exists: true
+- id: typography.safezone.ads_union_box_1080x1920
+  value: x 120-888, y 288-1248
+  unit: px
+  rule_type: universal
+  evidence_level: L2
+  source: vargHQ + Meta(Terrads/Koldflux) + TikTok(AdCheckLab) + YouTube(Koldflux)
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#39
+  _card_exists: true
+- id: typography.safezone.centered_max_width_px
+  value: '696'
+  unit: px
+  rule_type: universal
+  evidence_level: L1
+  source: vargHQ
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#44
+  _card_exists: true
+- id: typography.safezone.meta_reels_ads
+  value: top 14%, bottom 35%, sides 6%
+  unit: '% (269/672/65 px)'
+  rule_type: universal
+  evidence_level: L2
+  source: Terrads, Koldflux citing Meta Ads Guide
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#40
+  _card_exists: true
+- id: typography.safezone.organic_bottom_y_max
+  value: 1536-1540
+  unit: px
+  rule_type: universal
+  evidence_level: L2
+  source: owner KC §4 + vargHQ (agree)
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#43
+  _card_exists: true
+- id: typography.safezone.tiktok_infeed_ads
+  value: top 240, bottom 660, sides 120 px + right action column
+  unit: px
+  rule_type: universal
+  evidence_level: L1
+  source: AdCheckLab citing TikTok Ads Manager
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#41
+  _card_exists: true
+- id: typography.safezone.youtube_vertical_ads
+  value: top 288, bottom 672, left 48, right 192
+  unit: px
+  rule_type: universal
+  evidence_level: L2
+  source: Koldflux measuring Google overlay PNG
+  card: typography.safe-zone-9x16
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#42
+  _card_exists: true
+- id: typography.serif.max_words_per_cluster
+  value: '2'
+  unit: words
+  rule_type: genre-convention
+  evidence_level: L2
+  source: vargHQ + R&D 001 + owner
+  card: typography.serif-italic-accent
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#36
+  _card_exists: true
+- id: typography.serif.roman_italic_crossfade_f30
+  value: '3'
+  unit: frames @30
+  rule_type: genre-convention
+  evidence_level: L1
+  source: vargHQ serif
+  card: typography.serif-italic-accent
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#38
+  _card_exists: true
+- id: typography.serif.scale_vs_sans
+  value: 1.15 (ohneis) / 2.5-3 (owner, @ant.lon)
+  unit: x
+  rule_type: creator-specific
+  evidence_level: L1
+  source: ohneis template; owner
+  card: typography.serif-italic-accent
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#37
+  _card_exists: true
+- id: typography.space.drift_max_px_1080p
+  value: '2'
+  unit: px
+  rule_type: universal
+  evidence_level: L0
+  source: TYPE LAB QC threshold (proposal)
+  card: typography.space-anchored-text
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#50
+  _card_exists: true
+- id: typography.space.tracker_choice
+  value: static cam→none; 2D object→point track; plane→planar+corner pin; moving 3D cam→3D Camera Tracker
+  unit: —
+  rule_type: universal
+  evidence_level: L2
+  source: Adobe helpx, Boris FX, DVResolve, CapCut docs
+  card: typography.space-anchored-text
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#48
+  _card_exists: true
+- id: typography.space.word_hold_s
+  value: 0.15-0.30
+  unit: s (4-8 f@25)
+  rule_type: creator-specific
+  evidence_level: L1
+  source: owner refs 077, 083 (kkasnoreal)
+  card: typography.space-anchored-text
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#49
+  _card_exists: true
+- id: workflow.timing.convert_by_seconds
+  value: true (never copy frame counts across fps)
+  unit: —
+  rule_type: universal
+  evidence_level: L2
+  source: CUT LAB 25 fps finding + this QC
+  card: typography.caption-single-word
+  _lab: type-lab
+  _origin: 2026-12-11_cycle02-type-cards/rules.yaml#56
+  _card_exists: true

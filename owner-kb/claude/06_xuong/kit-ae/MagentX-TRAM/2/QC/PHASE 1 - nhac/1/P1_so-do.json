@@ -1,0 +1,14 @@
+{
+ "video_s": 55.844,
+ "drop_video_s": 3.6333,
+ "drop_bai_s": 26.39,
+ "nhac_bat_dau_tu_giay_cua_bai": 22.757,
+ "giong_goc_LUFS": -20.7,
+ "giong_goc_dinh_dBFS": -2.6,
+ "giong_nen_dinh_dBFS": -7.9,
+ "nhac_tho_LUFS": -13.3,
+ "nhac_da_dat_LUFS": -30.3,
+ "nhac_thap_hon_giong_LU": 9.6,
+ "mix_LUFS": -11.3,
+ "mix_dinh_dBFS": -1.0
+}

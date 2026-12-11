@@ -1,0 +1,43 @@
+﻿#,tang,muc,t_moc,bat_dau,ket_thuc,file,dinh_dBFS
+0,A,hook · PROMPT đập,1.0,0.96,1.86,02 Impact & Boom/impact-mid-futuristic-thump-01.wav,-13.6
+1,A,hook · PROMPT sub,1.0,0.975,1.19,02 Impact & Boom/impact-pure-sub-fall-01.wav,-16.6
+2,A,riser vào drop (khí),7.947,4.928,8.189,03 Riser & Suspense/riser-airy-build-01.wav,-17.6
+3,A,riser vào drop (sáng),7.947,5.546,8.154,03 Riser & Suspense/riser-futuristic-build-01.wav,-19.6
+4,A,hút ngược vào drop,7.887,6.259,8.627,01 Whoosh & Transition/whoosh-reversed-breath-rush-01.mp3,-23.6
+5,A,DROP · sub,7.967,7.878,9.178,02 Impact & Boom/impact-futuristic-sub-fall-02.wav,-12.6
+6,A,DROP · thump (vòng tròn nở),7.967,7.424,8.824,02 Impact & Boom/impact-heavy-futuristic-thump-01.wav,-13.6
+7,B,"""Trâm"" pound",9.067,9.024,9.624,02 Impact & Boom/impact-light-film-thump-03.wav,-16.2
+8,A,"""khỏi được?""",22.433,22.392,23.092,02 Impact & Boom/impact-mid-futuristic-thump-02.wav,-16.6
+9,A,"""cấu trúc""",27.067,27.027,27.727,02 Impact & Boom/impact-mid-futuristic-thump-01.wav,-17.6
+10,A,"riser ""khác hẳn nhau…"" → 808",44.247,41.259,44.307,03 Riser & Suspense/riser-massive-build-02.wav,-17.6
+11,A,riser 808 (sáng),44.247,41.133,44.293,03 Riser & Suspense/riser-sibilant-build-02.wav,-22.6
+12,A,808 · thẻ anh Hiếu mở,44.267,43.724,45.324,02 Impact & Boom/impact-heavy-futuristic-thump-01.wav,-12.6
+13,A,808 · sub,44.267,44.178,45.378,02 Impact & Boom/impact-futuristic-sub-fall-02.wav,-14.6
+14,A,"""14 tầng"" slam",46.067,46.026,46.726,02 Impact & Boom/impact-mid-futuristic-thump-02.wav,-16.6
+15,B,"""14 tầng"" lấp lánh",46.167,46.167,47.367,09 Magic & Sparkle/magic-brief-twinkle-01.mp3,-25.2
+16,A,"CTA ""ưu đãi""",54.667,54.627,55.427,02 Impact & Boom/impact-mid-futuristic-thump-01.wav,-13.6
+17,A,CTA sub,54.667,54.578,55.578,02 Impact & Boom/impact-futuristic-sub-fall-02.wav,-17.6
+18,B,CTA viền mint quét,54.717,54.717,56.317,09 Magic & Sparkle/magic-sparkle-magic-shimmer-01.mp3,-26.2
+19,A,kết · đuôi trầm,56.0,55.955,56.255,02 Impact & Boom/impact-light-film-thump-01.wav,-26.6
+20,C,X hook → A,1.867,1.455,2.924,01 Whoosh & Transition/whoosh-futuristic-pass-02.wav,-21.3
+21,C,zoom xuyên T1 → TikTok,10.4,10.247,11.358,01 Whoosh & Transition/whoosh-lens-rush-01.mp3,-21.3
+22,C,TikTok → Higgsfield,13.767,13.448,15.448,01 Whoosh & Transition/whoosh-futuristic-pass-04.wav,-22.3
+23,C,Create → History,15.233,14.875,16.615,01 Whoosh & Transition/whoosh-futuristic-pass-06.wav,-22.3
+24,C,pixel → A,17.533,17.222,19.161,01 Whoosh & Transition/whoosh-futuristic-pass-03.wav,-22.3
+25,C,thẻ mở → đơn thuốc,18.4,17.888,19.846,01 Whoosh & Transition/whoosh-futuristic-pass-01.wav,-21.3
+26,C,zoom xuyên nút → T2,23.133,22.98,24.091,01 Whoosh & Transition/whoosh-lens-rush-01.mp3,-21.3
+27,C,pixel → A,25.033,24.354,26.574,01 Whoosh & Transition/whoosh-futuristic-pass-05.wav,-22.3
+28,C,lướt → ống ngắm,27.467,26.744,29.588,01 Whoosh & Transition/whoosh-futuristic-pass-08.wav,-20.3
+29,C,thẻ bay lên → A,34.9,34.488,35.957,01 Whoosh & Transition/whoosh-futuristic-pass-02.wav,-21.3
+30,C,pixel → 2 output,38.8,38.325,40.486,01 Whoosh & Transition/whoosh-futuristic-pass-07.wav,-22.3
+31,C,lướt → A5,43.0,42.671,45.162,01 Whoosh & Transition/whoosh-futuristic-pass-09.wav,-25.3
+32,C,lướt → CTA,47.067,46.848,48.746,01 Whoosh & Transition/whoosh-futuristic-pass-10.wav,-20.3
+33,C,X → CTA cuối,51.233,50.922,52.861,01 Whoosh & Transition/whoosh-futuristic-pass-03.wav,-21.3
+34,C,pixel · gợn số,17.533,17.343,17.565,05 Glitch & Static/glitch-crisp-dropout-09.wav,-26.3
+35,C,pixel · gợn số,25.033,24.843,25.065,05 Glitch & Static/glitch-crisp-dropout-09.wav,-26.3
+36,C,pixel · gợn số,38.8,38.609,38.832,05 Glitch & Static/glitch-crisp-dropout-09.wav,-26.3
+37,B,chạm bình luận,12.0,11.998,12.138,04 UI & Click/ui-pointer-tick-01.wav,-25.2
+38,B,dán prompt,14.067,14.064,14.168,04 UI & Click/ui-pointer-tick-02.wav,-25.2
+39,B,bấm Generate,14.867,14.837,15.072,04 UI & Click/ui-interface-key-tick-01.wav,-25.2
+40,B,"bấm ""Tự kê đơn""",23.0,22.996,23.173,04 UI & Click/ui-pointer-tick-03.wav,-25.2
+41,B,"toast ""Đã sao chép""",13.333,13.333,13.933,04 UI & Click/ui-plop-notification-01.mp3,-28.2

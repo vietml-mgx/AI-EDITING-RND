@@ -1,0 +1,1107 @@
+{
+ "dur": 54.4,
+ "sr": 48000,
+ "lib": "G:/Duc Viet/SFX",
+ "events": [
+  {
+   "t": 2.313,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-01.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the A1 roi xuong",
+   "tang": "C"
+  },
+  {
+   "t": 2.353,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -30.0,
+   "align": "peak",
+   "tag": "the A1 cham",
+   "tang": "B"
+  },
+  {
+   "t": 3.453,
+   "f": "04 UI & Click/ui-wrong-answer-tone-01.mp3",
+   "pk": -35.0,
+   "align": "peak",
+   "tag": "nhan \"chua dep\"",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 3.95,
+   "f": "03 Riser & Suspense/riser-airy-build-01.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "hook riser (khi)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 3.95,
+   "f": "03 Riser & Suspense/riser-futuristic-build-01.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "hook riser (sang)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 3.95,
+   "f": "03 Riser & Suspense/riser-sub-build-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "hook riser (sub)",
+   "tang": "A",
+   "fi": 0.8,
+   "fo": 0.06,
+   "cut0": 2.6
+  },
+  {
+   "t": 4.27,
+   "f": "01 Whoosh & Transition/whoosh-reversed-breath-rush-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "hut nguoc vao drop",
+   "tang": "A",
+   "fo": 0.03
+  },
+  {
+   "t": 4.3,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "DROP · sub",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.3
+  },
+  {
+   "t": 4.3,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "DROP · thump",
+   "tang": "A",
+   "fo": 0.3
+  },
+  {
+   "t": 4.3,
+   "f": "06 Sci-Fi & Machine/scifi-light-data-zap-01.wav",
+   "pk": -23.0,
+   "align": "peak",
+   "tag": "DROP · lop cao",
+   "tang": "A"
+  },
+  {
+   "t": 4.3,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-02.wav",
+   "pk": -29.5,
+   "align": "peak",
+   "tag": "A-roll thu vao widget",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 5.2,
+   "f": "04 UI & Click/ui-stepped-interface-tone-01.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "\"phan nho\" bat len",
+   "tang": "B"
+  },
+  {
+   "t": 5.233,
+   "f": "06 Sci-Fi & Machine/scifi-light-data-zap-01.wav",
+   "pk": -27.0,
+   "align": "start",
+   "tag": "donut chay",
+   "tang": "B"
+  },
+  {
+   "t": 6.033,
+   "f": "04 UI & Click/ui-one-interface-tone-04.wav",
+   "pk": -33.0,
+   "align": "peak",
+   "tag": "dong \"phan lon\"",
+   "tang": "B"
+  },
+  {
+   "t": 6.6,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "dau \"?\"",
+   "tang": "B"
+  },
+  {
+   "t": 7.363,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "sticker \"it ai de y\"",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 8.133,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-02.wav",
+   "pk": -27.5,
+   "align": "peak",
+   "tag": "widget bay len → the Tram",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 8.333,
+   "f": "04 UI & Click/ui-pip-01.wav",
+   "pk": -25.0,
+   "align": "start",
+   "tag": "bong bong hello",
+   "tang": "B"
+  },
+  {
+   "t": 8.467,
+   "f": "09 Magic & Sparkle/magic-brief-twinkle-01.mp3",
+   "pk": -28.0,
+   "align": "start",
+   "tag": "sao lap lanh",
+   "tang": "B",
+   "len": 1.0,
+   "fo": 0.4
+  },
+  {
+   "t": 9.25,
+   "f": "04 UI & Click/ui-title-appear-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "sticker ten Tram",
+   "tang": "B",
+   "fo": 0.4
+  },
+  {
+   "t": 9.367,
+   "f": "04 UI & Click/ui-pip-03.wav",
+   "pk": -28.0,
+   "align": "start",
+   "tag": "tim",
+   "tang": "B"
+  },
+  {
+   "t": 9.887,
+   "f": "09 Magic & Sparkle/magic-sparkle-shine-ding-01.mp3",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "sticker logo MagentX",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 10.533,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-03.wav",
+   "pk": -28.5,
+   "align": "peak",
+   "tag": "the → A2",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 11.067,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-02.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the dep roi",
+   "tang": "C"
+  },
+  {
+   "t": 11.12,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -24.0,
+   "align": "peak",
+   "tag": "dau ✓ dep",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 11.366999999999999,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-02.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the xau roi",
+   "tang": "C",
+   "pan": 0.3
+  },
+  {
+   "t": 11.42,
+   "f": "04 UI & Click/ui-wrong-answer-tone-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "dau ✗ xau",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 12.867,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "pill A2 1",
+   "tang": "B",
+   "st": 0
+  },
+  {
+   "t": 13.867,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "pill A2 2",
+   "tang": "B",
+   "st": 2
+  },
+  {
+   "t": 14.833,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "pill A2 3",
+   "tang": "B",
+   "st": 4
+  },
+  {
+   "t": 15.367,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-04.wav",
+   "pk": -27.5,
+   "align": "peak",
+   "tag": "A2 → MG2",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 15.967,
+   "f": "07 Foley & Object/foley-object-pencil-writing-01.mp3",
+   "pk": -30.0,
+   "align": "start",
+   "tag": "mui ten ve",
+   "tang": "B",
+   "cut0": 0.3,
+   "len": 0.5,
+   "fi": 0.03,
+   "fo": 0.1
+  },
+  {
+   "t": 16.233,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-03.wav",
+   "pk": -31.5,
+   "align": "peak",
+   "tag": "polaroid video bay vao",
+   "tang": "C"
+  },
+  {
+   "t": 16.72,
+   "f": "04 UI & Click/ui-error-alert-01.mp3",
+   "pk": -24.0,
+   "align": "peak",
+   "tag": "sticker \"kem\"",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 17.133,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -29.5,
+   "align": "peak",
+   "tag": "iris S3 → S4",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 17.6,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "sticker \"thieu\"",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 18.35,
+   "f": "04 UI & Click/ui-one-interface-tone-03.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "the canh 1",
+   "tang": "B",
+   "st": 0,
+   "pan": -0.35
+  },
+  {
+   "t": 18.650000000000002,
+   "f": "04 UI & Click/ui-one-interface-tone-03.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "the canh 2",
+   "tang": "B",
+   "st": 1,
+   "pan": 0.0
+  },
+  {
+   "t": 18.883,
+   "f": "04 UI & Click/ui-one-interface-tone-03.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "the canh 3",
+   "tang": "B",
+   "st": 2,
+   "pan": 0.35
+  },
+  {
+   "t": 18.933,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "sticker ≠ 1",
+   "tang": "B",
+   "st": -2
+  },
+  {
+   "t": 19.1,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "sticker ≠ 2",
+   "tang": "B",
+   "st": -2
+  },
+  {
+   "t": 19.467,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-06.wav",
+   "pk": -28.5,
+   "align": "peak",
+   "tag": "S4 → S5 (no o mat)",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 20.567,
+   "f": "04 UI & Click/ui-stepped-interface-tone-04.wav",
+   "pk": -27.0,
+   "align": "start",
+   "tag": "chip Seedance 2.5",
+   "tang": "B"
+  },
+  {
+   "t": 21.367,
+   "f": "04 UI & Click/ui-pip-01.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "anh input net",
+   "tang": "B"
+  },
+  {
+   "t": 21.587,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -24.0,
+   "align": "peak",
+   "tag": "✓ input net",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 21.82,
+   "f": "14 Music & Sting/music-reverse-swell-01.mp3",
+   "pk": -22.0,
+   "align": "peak",
+   "tag": "swell nhac vao lai",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 21.852999999999998,
+   "f": "04 UI & Click/ui-wrong-answer-tone-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "✗ input mo",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 21.86,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "nhac vao lai · sub",
+   "tang": "A",
+   "fo": 0.6,
+   "len": 1.6
+  },
+  {
+   "t": 22.367,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-01.wav",
+   "pk": -27.5,
+   "align": "peak",
+   "tag": "MG2 → A3",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 22.767,
+   "f": "04 UI & Click/ui-one-interface-tone-06.wav",
+   "pk": -22.0,
+   "align": "start",
+   "tag": "cong tac anh input",
+   "tang": "B"
+  },
+  {
+   "t": 23.633000000000003,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-04.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "danh sach model roi",
+   "tang": "C"
+  },
+  {
+   "t": 23.917,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "dong chon 1",
+   "tang": "B"
+  },
+  {
+   "t": 24.25,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "dong chon 2",
+   "tang": "B"
+  },
+  {
+   "t": 24.583000000000002,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "dong chon 3",
+   "tang": "B"
+  },
+  {
+   "t": 24.867,
+   "f": "04 UI & Click/ui-pip-03.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "bong \"?\"",
+   "tang": "B"
+  },
+  {
+   "t": 25.337,
+   "f": "03 Riser & Suspense/riser-massive-build-02.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "riser cau hoi",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 25.337,
+   "f": "03 Riser & Suspense/riser-sibilant-build-02.wav",
+   "pk": -24.0,
+   "align": "peak",
+   "tag": "riser cau hoi (sang)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 25.367,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-02.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "HIT \"Khong\"",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.7
+  },
+  {
+   "t": 25.367,
+   "f": "02 Impact & Boom/impact-pure-sub-fall-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "HIT \"Khong\" · sub",
+   "tang": "A"
+  },
+  {
+   "t": 25.367,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-05.wav",
+   "pk": -29.5,
+   "align": "peak",
+   "tag": "cat A3 → MG3",
+   "tang": "C"
+  },
+  {
+   "t": 27.267,
+   "f": "04 UI & Click/ui-title-appear-01.mp3",
+   "pk": -30.0,
+   "align": "peak",
+   "tag": "\"xin nhat\"",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 27.467,
+   "f": "01 Whoosh & Transition/whoosh-swipe-01.wav",
+   "pk": -22.0,
+   "align": "peak",
+   "tag": "gach do vuong mien",
+   "tang": "B"
+  },
+  {
+   "t": 27.7,
+   "f": "01 Whoosh & Transition/whoosh-motion-graphic-glide-01.wav",
+   "pk": -30.5,
+   "align": "peak",
+   "tag": "camera MG3 lao toi",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 27.967,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -26.5,
+   "align": "peak",
+   "tag": "MG3 lao toi → A4 (zoom)",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 27.967,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-02.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "MG3 → A4 cham",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 28.25,
+   "f": "04 UI & Click/ui-one-interface-tone-01.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "chip model 1",
+   "tang": "B",
+   "st": 0
+  },
+  {
+   "t": 28.417,
+   "f": "04 UI & Click/ui-one-interface-tone-01.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "chip model 2",
+   "tang": "B",
+   "st": 2
+  },
+  {
+   "t": 28.583000000000002,
+   "f": "04 UI & Click/ui-one-interface-tone-01.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "chip model 3",
+   "tang": "B",
+   "st": 4
+  },
+  {
+   "t": 29.467,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-08.wav",
+   "pk": -27.5,
+   "align": "peak",
+   "tag": "A4 → MG4",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 29.867,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "chip 1080p",
+   "tang": "B"
+  },
+  {
+   "t": 30.487,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ giu mat",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 32.053000000000004,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ 30 giay",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 32.8,
+   "f": "03 Riser & Suspense/riser-airy-build-02.wav",
+   "pk": -27.0,
+   "align": "peak",
+   "tag": "thanh thoi luong chay",
+   "tang": "B",
+   "fo": 0.05
+  },
+  {
+   "t": 32.833,
+   "f": "11 Bell & Reward/bell-tiny-right-ding-01.mp3",
+   "pk": -27.0,
+   "align": "start",
+   "tag": "thanh day \"30 giay\"",
+   "tang": "B"
+  },
+  {
+   "t": 33.1,
+   "f": "05 Glitch & Static/glitch-data-dropout-01.wav",
+   "pk": -26.5,
+   "align": "peak",
+   "tag": "pixel Seedance → Omni",
+   "tang": "C"
+  },
+  {
+   "t": 33.1,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-whoosh-02.wav",
+   "pk": -30.5,
+   "align": "peak",
+   "tag": "pixel · whoosh",
+   "tang": "C"
+  },
+  {
+   "t": 33.667,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "chip 4K",
+   "tang": "B"
+  },
+  {
+   "t": 34.453,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ thoai tieng Viet",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 34.533,
+   "f": "04 UI & Click/ui-futuristic-interface-01.mp3",
+   "pk": -28.0,
+   "align": "start",
+   "tag": "song am",
+   "tang": "B"
+  },
+  {
+   "t": 35.853,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ nghe that",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 36.567,
+   "f": "05 Glitch & Static/glitch-data-shuffle-dropout-01.wav",
+   "pk": -26.5,
+   "align": "peak",
+   "tag": "pixel/vuot Omni → Kling",
+   "tang": "C"
+  },
+  {
+   "t": 36.567,
+   "f": "01 Whoosh & Transition/whoosh-swipe-01.wav",
+   "pk": -29.5,
+   "align": "peak",
+   "tag": "vuot ngang",
+   "tang": "C"
+  },
+  {
+   "t": 36.917,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-whoosh-03.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "Kling xoay nguoi",
+   "tang": "C"
+  },
+  {
+   "t": 37.2,
+   "f": "04 UI & Click/ui-pip-02.wav",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "chip Kling",
+   "tang": "B"
+  },
+  {
+   "t": 37.553000000000004,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ chuyen dong manh",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 38.3,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -25.0,
+   "align": "peak",
+   "tag": "sticker \"gia mem hon\"",
+   "tang": "B",
+   "fo": 0.2
+  },
+  {
+   "t": 39.287000000000006,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -26.0,
+   "align": "peak",
+   "tag": "✓ test nhieu ban",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 40.5,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-02.wav",
+   "pk": -27.5,
+   "align": "peak",
+   "tag": "MG4 → A5",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 41.733,
+   "f": "04 UI & Click/ui-machine-keys-several-ticks-01.wav",
+   "pk": -27.0,
+   "align": "start",
+   "tag": "so credit chay 1",
+   "tang": "B"
+  },
+  {
+   "t": 41.733000000000004,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-01.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the credit roi",
+   "tang": "C"
+  },
+  {
+   "t": 41.867,
+   "f": "04 UI & Click/ui-pip-03.wav",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "chip −120",
+   "tang": "B"
+  },
+  {
+   "t": 42.067,
+   "f": "07 Foley & Object/foley-object-fast-clock-ticking-01.mp3",
+   "pk": -27.0,
+   "align": "start",
+   "tag": "kim dong ho quay",
+   "tang": "B",
+   "cut0": 1.1,
+   "len": 0.9,
+   "fi": 0.05,
+   "fo": 0.2
+  },
+  {
+   "t": 42.133,
+   "f": "04 UI & Click/ui-machine-keys-several-ticks-01.wav",
+   "pk": -28.0,
+   "align": "start",
+   "tag": "so credit chay 2",
+   "tang": "B"
+  },
+  {
+   "t": 42.133,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-02.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the thoi gian roi",
+   "tang": "C",
+   "pan": 0.3
+  },
+  {
+   "t": 43.08,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-04.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "2 the bay ra",
+   "tang": "C"
+  },
+  {
+   "t": 43.300000000000004,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-whoosh-01.wav",
+   "pk": -31.5,
+   "align": "peak",
+   "tag": "the loi vao",
+   "tang": "C"
+  },
+  {
+   "t": 43.367,
+   "f": "04 UI & Click/ui-error-alert-01.mp3",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "THE LOI LAT DO",
+   "tang": "A",
+   "fo": 0.3
+  },
+  {
+   "t": 43.367,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "the loi · pound",
+   "tang": "A",
+   "fo": 0.3
+  },
+  {
+   "t": 43.367,
+   "f": "05 Glitch & Static/glitch-crisp-dropout-02.wav",
+   "pk": -23.0,
+   "align": "peak",
+   "tag": "the loi · glitch",
+   "tang": "A"
+  },
+  {
+   "t": 44.067,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -22.0,
+   "align": "start",
+   "tag": "pill A5 1",
+   "tang": "B",
+   "st": 0
+  },
+  {
+   "t": 44.733,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -22.0,
+   "align": "start",
+   "tag": "pill A5 2",
+   "tang": "B",
+   "st": 2
+  },
+  {
+   "t": 45.333,
+   "f": "04 UI & Click/ui-one-interface-tone-02.wav",
+   "pk": -22.0,
+   "align": "start",
+   "tag": "pill A5 3",
+   "tang": "B",
+   "st": 4
+  },
+  {
+   "t": 45.803,
+   "f": "03 Riser & Suspense/riser-futuristic-build-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "riser vao logo",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 45.803,
+   "f": "03 Riser & Suspense/riser-airy-build-04.wav",
+   "pk": -22.0,
+   "align": "peak",
+   "tag": "riser vao logo (khi)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 45.833,
+   "f": "02 Impact & Boom/impact-heavy-futuristic-thump-01.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "HIT logo AIMM",
+   "tang": "A",
+   "fo": 0.5,
+   "cut0": 0.9,
+   "len": 1.8
+  },
+  {
+   "t": 45.833,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -16.0,
+   "align": "peak",
+   "tag": "HIT logo AIMM · sub",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.3
+  },
+  {
+   "t": 45.983,
+   "f": "09 Magic & Sparkle/magic-sparkle-magic-shimmer-01.mp3",
+   "pk": -28.0,
+   "align": "start",
+   "tag": "logo AIMM lap lanh",
+   "tang": "B",
+   "len": 2.2,
+   "fo": 0.8
+  },
+  {
+   "t": 46.867000000000004,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-03.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "the ho so anh Hieu",
+   "tang": "C"
+  },
+  {
+   "t": 47.067,
+   "f": "04 UI & Click/ui-title-appear-01.mp3",
+   "pk": -31.0,
+   "align": "peak",
+   "tag": "ten \"anh Hieu\"",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 48.019999999999996,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -28.0,
+   "align": "peak",
+   "tag": "✓ hang 1",
+   "tang": "B",
+   "fo": 0.3,
+   "st": 0
+  },
+  {
+   "t": 49.153,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -28.0,
+   "align": "peak",
+   "tag": "✓ hang 2",
+   "tang": "B",
+   "fo": 0.3,
+   "st": 2
+  },
+  {
+   "t": 49.986999999999995,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -28.0,
+   "align": "peak",
+   "tag": "✓ hang 3",
+   "tang": "B",
+   "fo": 0.3,
+   "st": 4
+  },
+  {
+   "t": 50.1,
+   "f": "09 Magic & Sparkle/magic-sparkle-shine-ding-01.mp3",
+   "pk": -25.0,
+   "align": "start",
+   "tag": "logo MagentX",
+   "tang": "B",
+   "fo": 0.3
+  },
+  {
+   "t": 50.667,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -15.0,
+   "align": "peak",
+   "tag": "CTA impact",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.8
+  },
+  {
+   "t": 50.667,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "CTA impact · sub",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 1.0
+  },
+  {
+   "t": 50.667,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-03.wav",
+   "pk": -29.5,
+   "align": "peak",
+   "tag": "MG5 → A6 (CTA)",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 51.067,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -24.0,
+   "align": "start",
+   "tag": "go \"Mastery\"",
+   "tang": "B",
+   "len": 0.55,
+   "fo": 0.08
+  },
+  {
+   "t": 51.9,
+   "f": "01 Whoosh & Transition/whoosh-light-glide-brief-02.wav",
+   "pk": -33.5,
+   "align": "peak",
+   "tag": "nut link roi",
+   "tang": "C"
+  },
+  {
+   "t": 51.967,
+   "f": "04 UI & Click/ui-cursor-move-01.mp3",
+   "pk": -29.0,
+   "align": "start",
+   "tag": "con tro di",
+   "tang": "B"
+  },
+  {
+   "t": 52.233,
+   "f": "04 UI & Click/ui-desk-pointer-press-01.mp3",
+   "pk": -22.0,
+   "align": "peak",
+   "tag": "BAM nut link",
+   "tang": "B",
+   "len": 0.3
+  },
+  {
+   "t": 52.253,
+   "f": "04 UI & Click/ui-one-interface-tone-05.wav",
+   "pk": -25.0,
+   "align": "start",
+   "tag": "bam · tone",
+   "tang": "B"
+  },
+  {
+   "t": 52.5,
+   "f": "04 UI & Click/ui-pip-01.wav",
+   "pk": -31.0,
+   "align": "start",
+   "tag": "mui ten nay",
+   "tang": "B",
+   "st": -3
+  },
+  {
+   "t": 53.72,
+   "f": "02 Impact & Boom/impact-light-film-thump-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "ket · duoi tram",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 0.66
+  },
+  {
+   "t": 53.72,
+   "f": "09 Magic & Sparkle/magic-brief-twinkle-01.mp3",
+   "pk": -27.0,
+   "align": "peak",
+   "tag": "ket · lap lanh",
+   "tang": "B",
+   "fo": 0.3,
+   "len": 0.66
+  }
+ ]
+}

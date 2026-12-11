@@ -1,0 +1,1 @@
+const d=require(process.argv[2]).data;const n=+process.env.N||4500;for(const k of process.argv.slice(3)){const v=d[k];console.log('#### '+k+' '+v.u);console.log(String(v.text||v.err).replace(/<<<[^>]*>>>/g,'').replace(/\n{2,}/g,'\n').slice(0,n));}

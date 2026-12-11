@@ -1,0 +1,3 @@
+file 'C:/Users/ceomg/viet-work/tram4/render/khuc/k0.mov'
+file 'C:/Users/ceomg/viet-work/tram4/render/khuc/k1.mov'
+file 'C:/Users/ceomg/viet-work/tram4/render/khuc/k2.mov'

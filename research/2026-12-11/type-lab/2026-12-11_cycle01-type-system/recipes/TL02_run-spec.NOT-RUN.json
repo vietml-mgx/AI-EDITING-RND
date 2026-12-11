@@ -1,0 +1,570 @@
+{
+ "_note": "NOT RUN (2026-12-11). Prepared while After Effects was unavailable. Before running: create the AE lock file (AGENTS.md 5c rule 1), confirm ae_status, and confirm the open project is saved. Run with: node <RND-ROOT>\\_shared\\tools\\mcp-call.mjs <this file> <out.json>",
+ "command": "C:\\Users\\V2-M4\\AppData\\Local\\OpenClawGatewayMSIX\\agent-node\\node-v24.22.3-win-x64\\node.exe",
+ "args": [
+  "C:\\Users\\V2-M4\\.surehand\\ae\\server\\surehand-ae.mjs"
+ ],
+ "timeoutMs": 240000,
+ "textChars": 120000,
+ "calls": [
+  {
+   "tool": "ae_status",
+   "arguments": {}
+  },
+  {
+   "tool": "ae_run_script",
+   "arguments": {
+    "code": "/*\n  TL02_caption-1word-colorpop-slideup.jsx\n  TYPE LAB - Cycle 01 (2026-12-11) - Recipe 2: one-word caption + colour-pop on entry + slide-up\n  STATUS: NOT RUN. Written while After Effects was unavailable. Nothing in this file has been executed.\n  Target: After Effects 2027 (27.0), ExtendScript (ES3). ASCII only; Vietnamese text uses \\uXXXX escapes.\n\n  WHAT IT BUILDS\n    For each word set (VI = house example, REF = words of the reference reel) three comps, 1080x1920, 30 fps, 3 s, BG #022A32:\n      ..._A_hardcut       word replaces word by a hard cut (what R&D 001 originally reported)\n      ..._B_slideup       each word slides up 40 px in 3 frames + opacity 0->100 in 2 frames + motion blur (owner keyframe taste)\n      ..._C_slideup-crop  same slide, no fade, word rises from behind a crop line (per-word alpha track matte; owner note on the creator's tutorial)\n    One text layer per word (the creator also uses one clip per word). Caption slot: centre of frame, y = 58 % of height (chest).\n    Emphasis word (\"emph\") = serif, 2.5x the caption size. Colour-pop = Fill effect with HOLD keyframes:\n      mode \"toWhite\"  : dark accent -> bright accent -> white      (reference: reel R09, \"Here's\", \"easy\", \"way\")\n      mode \"toAccent\" : light tint -> dark -> final accent colour  (reference: reel R01, \"editors\")\n\n  HOW TO RUN: same as TL01. Surehand: code = <this file> + \"\\nreturn TL02_RESULT;\"\n*/\n\nvar TL02_DEFAULTS = {\n    savePath: \"D:/r&d OpenClaw/EDITING LAB/01_TYPE-LAB/2026-12-11_cycle01-type-system/02_projects/2026-12-11_tl02_caption-colorpop-slideup.aep\",\n    save: true,\n    newProject: true,\n    width: 1080, height: 1920, fps: 30, durationSec: 3,\n    bgColor: [2 / 255, 42 / 255, 50 / 255],        // #022A32\n    white: [1, 1, 1],\n    centerYPct: 58,                                 // owner: 55-62 % ; R&D 001: 1100-1250 px on 1920\n    startFrame: 6,\n    serifStyle: \"Italic\",                           // open question for the owner (upright vs italic). Reference = italic.\n    lowercase: true,                                // house rule: everything lowercase (proper nouns handled by keepCase on the word)\n    slidePx: 40, slideFrames: 3, fadeFrames: 2,     // owner taste: in over 2-4 frames\n    driftPxPerSec: 15,                              // owner taste: 10-30 px/s drift while holding\n    exitFrames: 4, exitPx: 30,                      // owner taste: out over 3-5 frames (last word only; other words are replaced by a cut)\n    shutterAngle: 180,\n    variants: [\"A_hardcut\", \"B_slideup\", \"C_slideup-crop\"],\n    sets: [\n        { id: \"VI\",\n          captionFontSize: 64, captionTracking: -20, emphScale: 2.5, emphTracking: -30,\n          accent: [0, 247 / 255, 169 / 255],        // #00F7A9\n          popOffsets: [0, 1, 3],                    // frames after the word's in-point: dark, bright, final\n          words: [\n            { t: \"\\u0111\\u1eebng\", d: 7 },\n            { t: \"bao gi\\u1edd\", d: 18, role: \"emph\", pop: \"toWhite\" },\n            { t: \"c\\u1eaft\", d: 7 },\n            { t: \"khi\", d: 6 },\n            { t: \"ch\\u01b0a\", d: 7 },\n            { t: \"h\\u1ebft\", d: 7 },\n            { t: \"c\\u00e2u\", d: 22, pop: \"toAccent\" } ] },\n        { id: \"REF\",\n          captionFontSize: 150, captionTracking: -20, emphScale: 1, emphTracking: -30,\n          accent: [73 / 255, 0, 1],                 // #4900FF, hex read on screen in reel R10 (hue of the pop itself is NOT measured)\n          popOffsets: [0, 2, 4],                    // reference strip is sampled every 2 frames: dark @0.00, bright @0.07, white @0.13 s\n          words: [\n            { t: \"here's\", d: 6, pop: \"toWhite\" },\n            { t: \"an\", d: 4, pop: \"toWhite\" },\n            { t: \"easy\", d: 6, pop: \"toWhite\" },\n            { t: \"way\", d: 6, pop: \"toWhite\" } ] }\n    ]\n};\n\n/* ---------- helpers ---------- */\n\nfunction TL02_merge(base, over) {\n    var out = {}, k;\n    for (k in base) { if (base.hasOwnProperty(k)) { out[k] = base[k]; } }\n    if (over) { for (k in over) { if (over.hasOwnProperty(k)) { out[k] = over[k]; } } }\n    return out;\n}\nfunction TL02_lower(s) { return String(s).toLowerCase(); }\nfunction TL02_mix(a, b, t) { return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]; }\nfunction TL02_hex(c) {\n    var s = \"#\", i, v;\n    for (i = 0; i < 3; i++) { v = Math.round(c[i] * 255).toString(16).toUpperCase(); if (v.length < 2) { v = \"0\" + v; } s += v; }\n    return s;\n}\n\nfunction TL02_findFont(cands, log) {\n    var i, c, arr, f, g, k, groups, fam, sty, sub;\n    for (i = 0; i < cands.length; i++) {\n        c = cands[i]; f = null;\n        try {\n            if (c.ps) { arr = app.fonts.getFontsByPostScriptName(c.ps); if (arr && arr.length > 0) { f = arr[0]; } }\n            else if (c.family) { arr = app.fonts.getFontsByFamilyNameAndStyleName(c.family, c.style); if (arr && arr.length > 0) { f = arr[0]; } }\n            else if (c.familyContains) {\n                groups = app.fonts.allFonts;\n                for (g = 0; g < groups.length && !f; g++) {\n                    for (k = 0; k < groups[g].length; k++) {\n                        fam = TL02_lower(groups[g][k].familyName); sty = TL02_lower(groups[g][k].styleName);\n                        if (fam.indexOf(TL02_lower(c.familyContains)) >= 0 && sty === TL02_lower(c.style)) { f = groups[g][k]; break; }\n                    }\n                }\n            }\n        } catch (e) { log.push(\"font lookup error for candidate \" + i + \": \" + e.toString()); }\n        if (f) {\n            sub = false;\n            try { sub = f.isSubstitute; } catch (e2) { sub = false; }\n            if (!sub) { return { ps: f.postScriptName, family: f.familyName, style: f.styleName, candidateIndex: i }; }\n            log.push(\"candidate \" + i + \" resolved to a substitute font, rejected\");\n        }\n    }\n    return null;\n}\n\nfunction TL02_fontPlan(serifStyle) {\n    return {\n        sans: { houseCount: 3, cands: [\n            { familyContains: \"sfu futura\", style: \"Regular\" },\n            { familyContains: \"futura\", style: \"Regular\" },\n            { familyContains: \"futura\", style: \"Book\" },\n            { family: \"Inter\", style: \"Regular\" },\n            { family: \"Arial\", style: \"Regular\" } ] },\n        serif: { houseCount: 1, cands: [\n            { family: \"Playfair Display\", style: serifStyle },\n            { family: \"Georgia\", style: serifStyle },\n            { family: \"Times New Roman\", style: serifStyle } ] }\n    };\n}\n\nfunction TL02_keys(p, fps, asHex) {\n    var a = [], k, v;\n    for (k = 1; k <= p.numKeys; k++) {\n        v = p.keyValue(k);\n        a.push({ frame: Math.round(p.keyTime(k) * fps), value: asHex ? TL02_hex(v) : v });\n    }\n    return a;\n}\n\n/* Cap height of a font at a given size, measured on a temporary layer (letter \"H\"), then removed. */\nfunction TL02_capHeight(comp, ps, size) {\n    var tmp = comp.layers.addText(\"H\");\n    var sp = tmp.property(\"ADBE Text Properties\").property(\"ADBE Text Document\");\n    var doc = sp.value;\n    doc.font = ps; doc.fontSize = size;\n    sp.setValue(doc);\n    var h = tmp.sourceRectAtTime(0, false).height;\n    tmp.remove();\n    return h;\n}\n\n/* ---------- one word ---------- */\n\nfunction TL02_buildWord(comp, set, w, idx, inF, outF, isLast, variant, fonts, A, warnings) {\n    var W = A.width, H = A.height, fps = A.fps;\n    var isEmph = (w.role === \"emph\");\n    var font = isEmph ? fonts.serif : fonts.sans;\n    var txt = (A.lowercase && !w.keepCase) ? String(w.t).toLowerCase() : String(w.t);\n    var yC = H * A.centerYPct / 100;\n    var name = \"W\" + (idx < 9 ? \"0\" : \"\") + (idx + 1) + \"_\" + txt.replace(/[^a-zA-Z0-9]+/g, \"-\");\n\n    var layer = comp.layers.addText(txt);\n    layer.name = name;\n    var sp = layer.property(\"ADBE Text Properties\").property(\"ADBE Text Document\");\n    var doc = sp.value;\n    doc.font = font.ps;\n    doc.fontSize = Math.round(set.captionFontSize * (isEmph ? set.emphScale : 1));\n    doc.applyFill = true; doc.fillColor = A.white; doc.applyStroke = false;\n    doc.tracking = isEmph ? set.emphTracking : set.captionTracking;\n    doc.justification = ParagraphJustification.CENTER_JUSTIFY;\n    sp.setValue(doc);\n\n    // never wider than 86 % of the frame (TikTok/Reels right-hand UI column is about 120-140 px)\n    var rect = layer.sourceRectAtTime(0, false), guard = 0, maxW = W * 0.86;\n    while (rect.width > maxW && guard < 6) {\n        doc = sp.value; doc.fontSize = Math.floor(doc.fontSize * maxW / rect.width); sp.setValue(doc);\n        rect = layer.sourceRectAtTime(0, false); guard++;\n    }\n\n    layer.inPoint = inF / fps;\n    layer.outPoint = outF / fps;\n\n    var tr = layer.property(\"ADBE Transform Group\");\n    tr.property(\"ADBE Anchor Point\").setValue([rect.left + rect.width / 2, rect.top + rect.height / 2, 0]);\n    var pos = tr.property(\"ADBE Position\");\n    var op = tr.property(\"ADBE Opacity\");\n    var dur = outF - inF;\n    var slideF = Math.min(A.slideFrames, Math.max(1, Math.floor(dur / 2)));   // very short words get a shorter slide\n    var slides = (variant !== \"A_hardcut\");\n\n    if (!slides) {\n        pos.setValue([W / 2, yC, 0]);\n    } else {\n        var tIn = inF / fps, tLand = (inF + slideF) / fps, tOut = outF / fps;\n        var yEnd = yC - A.driftPxPerSec * (tOut - tLand);\n        pos.setValueAtTime(tIn, [W / 2, yC + A.slidePx, 0]);\n        pos.setValueAtTime(tLand, [W / 2, yC, 0]);\n        if (isLast) {\n            var tExit = (outF - A.exitFrames) / fps;\n            yEnd = yC - A.driftPxPerSec * (tExit - tLand);\n            pos.setValueAtTime(tExit, [W / 2, yEnd, 0]);\n            pos.setValueAtTime(tOut, [W / 2, yEnd - A.exitPx, 0]);\n        } else {\n            pos.setValueAtTime(tOut, [W / 2, yEnd, 0]);\n        }\n        var k;\n        for (k = 1; k <= pos.numKeys; k++) { pos.setSpatialTangentsAtKey(k, [0, 0, 0], [0, 0, 0]); }\n        // landing key: arrive with a strong ease-out (influence 85 %), leave slowly into the drift (same values as the Director's smoke test)\n        pos.setTemporalEaseAtKey(2, [new KeyframeEase(0, 85)], [new KeyframeEase(0, 20)]);\n        if (isLast) { pos.setTemporalEaseAtKey(3, [new KeyframeEase(0, 20)], [new KeyframeEase(0, 60)]); }\n\n        if (variant === \"B_slideup\") {\n            op.setValueAtTime(tIn, 0);\n            op.setValueAtTime((inF + Math.min(A.fadeFrames, slideF)) / fps, 100);\n        }\n        if (isLast) {\n            op.setValueAtTime((outF - A.exitFrames) / fps, 100);\n            op.setValueAtTime(tOut, 0);\n        }\n        layer.motionBlur = true;\n    }\n\n    // colour-pop: Fill effect, HOLD keyframes (this exact technique worked in the Director's smoke test on this machine)\n    var popRead = null;\n    if (w.pop) {\n        layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Fill\");\n        var col = layer.property(\"ADBE Effect Parade\").property(\"ADBE Fill\").property(\"ADBE Fill-0002\");\n        var c0, c1, c2, o = set.popOffsets;\n        if (w.pop === \"toAccent\") {\n            c0 = TL02_mix(set.accent, A.white, 0.5);        // light tint\n            c1 = TL02_mix(set.accent, A.bgColor, 0.6);      // dark, dim\n            c2 = set.accent;                                // final = accent\n        } else {\n            c0 = TL02_mix(set.accent, A.bgColor, 0.5);      // dark accent\n            c1 = set.accent;                                // bright accent\n            c2 = A.white;                                   // final = white\n        }\n        col.setValueAtTime((inF + o[0]) / fps, [c0[0], c0[1], c0[2], 1]);\n        col.setValueAtTime((inF + o[1]) / fps, [c1[0], c1[1], c1[2], 1]);\n        col.setValueAtTime((inF + o[2]) / fps, [c2[0], c2[1], c2[2], 1]);\n        var c;\n        for (c = 1; c <= col.numKeys; c++) { col.setInterpolationTypeAtKey(c, KeyframeInterpolationType.HOLD); }\n        popRead = TL02_keys(layer.property(\"ADBE Effect Parade\").property(\"ADBE Fill\").property(\"ADBE Fill-0002\"), fps, true);\n    }\n\n    // crop line: per-word solid used as alpha track matte; its bottom edge sits 8 px under the ink box\n    var matteName = null;\n    if (variant === \"C_slideup-crop\") {\n        var padX = 60, padTop = 200, padBottom = 8;\n        var mw = Math.round(rect.width + 2 * padX), mh = Math.round(rect.height + padTop + padBottom);\n        var matte = comp.layers.addSolid([1, 1, 1], \"MATTE_\" + name, mw, mh, 1, A.durationSec);\n        matte.inPoint = inF / fps; matte.outPoint = outF / fps;\n        var top = yC - rect.height / 2 - padTop, bottom = yC + rect.height / 2 + padBottom;\n        matte.property(\"ADBE Transform Group\").property(\"ADBE Position\").setValue([W / 2, (top + bottom) / 2, 0]);\n        layer = comp.layer(name);                 // re-fetch after adding a layer\n        layer.setTrackMatte(matte, TrackMatteType.ALPHA);\n        matte.enabled = false;                    // matte keeps working with its video switch off\n        matteName = matte.name;\n    }\n\n    // ---- read back (plain values) ----\n    layer = comp.layer(name);\n    var docR = layer.property(\"ADBE Text Properties\").property(\"ADBE Text Document\").value;\n    var rectR = layer.sourceRectAtTime((inF + slideF + 1) / fps, false);\n    var trR = layer.property(\"ADBE Transform Group\");\n    var hasMatte = null;\n    try { hasMatte = layer.hasTrackMatte; } catch (em) { hasMatte = null; }\n    if (docR.font !== font.ps) { warnings.push(\"FONT MISMATCH on '\" + txt + \"': asked \" + font.ps + \", layer reports \" + docR.font); }\n    return {\n        layer: layer.name, text: docR.text, role: isEmph ? \"emph\" : \"caption\",\n        fontOnLayer: docR.font, fontSize: docR.fontSize, tracking: docR.tracking,\n        inFrame: Math.round(layer.inPoint * fps), outFrame: Math.round(layer.outPoint * fps), slideFramesUsed: slides ? slideF : 0,\n        inkWidthPctOfW: Math.round(rectR.width / W * 1000) / 10, inkHeightPx: Math.round(rectR.height), inkHeightPctOfH: Math.round(rectR.height / H * 1000) / 10,\n        positionKeys: TL02_keys(trR.property(\"ADBE Position\"), fps, false),\n        positionStatic: trR.property(\"ADBE Position\").numKeys === 0 ? trR.property(\"ADBE Position\").value : null,\n        opacityKeys: TL02_keys(trR.property(\"ADBE Opacity\"), fps, false),\n        popKeys: popRead, motionBlur: layer.motionBlur, trackMatte: matteName, hasTrackMatte: hasMatte\n    };\n}\n\n/* ---------- main ---------- */\n\nfunction TL02_main(userArgs) {\n    var A = TL02_merge(TL02_DEFAULTS, userArgs);\n    var result = { script: \"TL02_caption-1word-colorpop-slideup.jsx\", status: \"started\", aeVersion: app.version, warnings: [], fontLog: [], comps: [] };\n\n    if (A.newProject) {\n        var hasItems = app.project.numItems > 0, dirty = false;\n        try { dirty = app.project.dirty; } catch (e0) { dirty = hasItems; }\n        if (hasItems && (dirty || !app.project.file)) {\n            result.status = \"ABORTED: the open project has unsaved changes or was never saved. Nothing was created.\";\n            return result;\n        }\n        if (hasItems) { app.newProject(); }\n    }\n\n    var plan = TL02_fontPlan(A.serifStyle);\n    var fonts = { sans: TL02_findFont(plan.sans.cands, result.fontLog), serif: TL02_findFont(plan.serif.cands, result.fontLog) };\n    if (!fonts.sans || !fonts.serif) {\n        result.status = \"ABORTED: no usable font found. Nothing was created.\";\n        return result;\n    }\n    result.fonts = { sans: fonts.sans, sansIsHouseFont: fonts.sans.candidateIndex < plan.sans.houseCount,\n                     serif: fonts.serif, serifIsHouseFont: fonts.serif.candidateIndex < plan.serif.houseCount };\n    result.houseFontOK = result.fonts.sansIsHouseFont && result.fonts.serifIsHouseFont;\n    if (!result.houseFontOK) { result.warnings.push(\"House fonts not installed in this Windows account: result uses fallback fonts and CANNOT be signed off as house style.\"); }\n\n    var s, v, i, set, comp, info, f, w, outF;\n    for (s = 0; s < A.sets.length; s++) {\n        set = A.sets[s];\n        for (v = 0; v < A.variants.length; v++) {\n            comp = app.project.items.addComp(\"TL02_caption_\" + set.id + \"_\" + A.variants[v] + \"_\" + A.width + \"x\" + A.height + \"_\" + A.fps + \"fps\", A.width, A.height, 1, A.durationSec, A.fps);\n            comp.layers.addSolid(A.bgColor, \"BG_022A32\", A.width, A.height, 1, A.durationSec);\n            comp.motionBlur = (A.variants[v] !== \"A_hardcut\");\n            comp.shutterAngle = A.shutterAngle;\n            info = { comp: comp.name, variant: A.variants[v], set: set.id, fps: comp.frameRate, shutterAngle: comp.shutterAngle,\n                     capHeightCaptionPx: null, capHeightCaptionPctOfH: null, words: [] };\n            try {\n                info.capHeightCaptionPx = Math.round(TL02_capHeight(comp, fonts.sans.ps, set.captionFontSize) * 10) / 10;\n                info.capHeightCaptionPctOfH = Math.round(info.capHeightCaptionPx / A.height * 1000) / 10;\n            } catch (ec) { result.warnings.push(\"cap height not measured: \" + ec.toString()); }\n            f = A.startFrame;\n            for (i = 0; i < set.words.length; i++) {\n                w = set.words[i];\n                outF = f + w.d;\n                info.words.push(TL02_buildWord(comp, set, w, i, f, outF, i === set.words.length - 1, A.variants[v], fonts, A, result.warnings));\n                f = outF;\n            }\n            info.lastFrameUsed = f;\n            info.numLayers = comp.numLayers;\n            result.comps.push(info);\n        }\n    }\n\n    result.status = \"built\";\n    var saved = { requested: A.save, path: A.savePath, done: false, error: null };\n    if (A.save) {\n        try {\n            var fobj = new File(A.savePath);\n            if (!fobj.parent.exists) { saved.error = \"target folder does not exist: \" + fobj.parent.fsName; }\n            else { app.project.save(fobj); saved.done = true; saved.exists = fobj.exists; saved.fsName = fobj.fsName; }\n        } catch (es) { saved.error = es.toString(); }\n    }\n    result.saved = saved;\n    return result;\n}\n\nvar TL02_RESULT = TL02_main((typeof args !== \"undefined\") ? args : null);\ntry { $.writeln(TL02_RESULT.toSource()); } catch (eW) {}\n\nreturn TL02_RESULT;\n",
+    "args": {},
+    "undoGroup": "TYPE LAB TL02 caption colorpop slideup"
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_A_entry",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_A_hardcut_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_a_hardcut_entry_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_A_tail",
+   "_frames": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_A_hardcut_1080x1920_30fps",
+    "times": [
+     1.866667,
+     1.9,
+     1.933333,
+     1.966667,
+     2,
+     2.033333,
+     2.066667,
+     2.1,
+     2.466667,
+     2.5,
+     2.533333,
+     2.566667,
+     2.6,
+     2.633333,
+     2.666667,
+     2.7
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_a_hardcut_tail_f56-63_f74-81.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_A_matchref",
+   "_frames": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_A_hardcut_1080x1920_30fps",
+    "times": [
+     0.2,
+     0.266667,
+     0.333333,
+     0.4,
+     0.466667,
+     0.533333,
+     0.6,
+     0.666667,
+     0.733333,
+     0.8,
+     0.866667,
+     0.933333
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_a_hardcut_match-ref-grid_f06-28_step2.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_A_every",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_A_hardcut_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_a_hardcut_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_B_entry",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_B_slideup_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_b_slideup_entry_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_B_tail",
+   "_frames": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_B_slideup_1080x1920_30fps",
+    "times": [
+     1.866667,
+     1.9,
+     1.933333,
+     1.966667,
+     2,
+     2.033333,
+     2.066667,
+     2.1,
+     2.466667,
+     2.5,
+     2.533333,
+     2.566667,
+     2.6,
+     2.633333,
+     2.666667,
+     2.7
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_b_slideup_tail_f56-63_f74-81.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_B_matchref",
+   "_frames": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_B_slideup_1080x1920_30fps",
+    "times": [
+     0.2,
+     0.266667,
+     0.333333,
+     0.4,
+     0.466667,
+     0.533333,
+     0.6,
+     0.666667,
+     0.733333,
+     0.8,
+     0.866667,
+     0.933333
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_b_slideup_match-ref-grid_f06-28_step2.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_B_every",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_B_slideup_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_b_slideup_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_C_entry",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_C_slideup-crop_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_c_slideup-crop_entry_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_vi_C_tail",
+   "_frames": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81
+   ],
+   "arguments": {
+    "comp": "TL02_caption_VI_C_slideup-crop_1080x1920_30fps",
+    "times": [
+     1.866667,
+     1.9,
+     1.933333,
+     1.966667,
+     2,
+     2.033333,
+     2.066667,
+     2.1,
+     2.466667,
+     2.5,
+     2.533333,
+     2.566667,
+     2.6,
+     2.633333,
+     2.666667,
+     2.7
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_vi_c_slideup-crop_tail_f56-63_f74-81.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_C_matchref",
+   "_frames": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_C_slideup-crop_1080x1920_30fps",
+    "times": [
+     0.2,
+     0.266667,
+     0.333333,
+     0.4,
+     0.466667,
+     0.533333,
+     0.6,
+     0.666667,
+     0.733333,
+     0.8,
+     0.866667,
+     0.933333
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_c_slideup-crop_match-ref-grid_f06-28_step2.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl02_ref_C_every",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "arguments": {
+    "comp": "TL02_caption_REF_C_slideup-crop_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667
+    ],
+    "columns": 8,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl02_caption_ref_c_slideup-crop_f05-20_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_run_script",
+   "arguments": {
+    "code": "var f = app.project.file ? app.project.file.fsName : null;\nvar n = app.project.numItems;\napp.project.save();\nreturn {savedTo: f, numItems: n};\n",
+    "undoGroup": ""
+   }
+  }
+ ]
+}

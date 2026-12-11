@@ -1,0 +1,848 @@
+{
+ "dur": 56.3,
+ "sr": 48000,
+ "lib": "G:/Duc Viet/SFX",
+ "events": [
+  {
+   "t": 7.947,
+   "f": "03 Riser & Suspense/riser-airy-build-03.wav",
+   "pk": -15.8,
+   "align": "peak",
+   "tag": "riser ngắn vào drop",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 7.967,
+   "f": "02 Impact & Boom/impact-pure-sub-curve-02.wav",
+   "pk": -10.8,
+   "align": "peak",
+   "tag": "DROP · sub gọn",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.8
+  },
+  {
+   "t": 7.967,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "DROP · tick thẻ tròn",
+   "tang": "B"
+  },
+  {
+   "t": 44.247,
+   "f": "03 Riser & Suspense/riser-futuristic-build-02.wav",
+   "pk": -15.8,
+   "align": "peak",
+   "tag": "riser ngắn vào 808",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 44.267,
+   "f": "02 Impact & Boom/impact-pure-sub-curve-02.wav",
+   "pk": -10.8,
+   "align": "peak",
+   "tag": "808 · sub gọn",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.8
+  },
+  {
+   "t": 1.0,
+   "f": "02 Impact & Boom/impact-light-film-thump-16.wav",
+   "pk": -14.8,
+   "align": "peak",
+   "tag": "PROMPT đập (nhẹ)",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.5
+  },
+  {
+   "t": 22.433,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -14.8,
+   "align": "peak",
+   "tag": "\"khỏi được?\" (nhẹ)",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.5
+  },
+  {
+   "t": 27.067,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -14.8,
+   "align": "peak",
+   "tag": "\"cấu trúc\" (nhẹ)",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.5
+  },
+  {
+   "t": 46.067,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -14.8,
+   "align": "peak",
+   "tag": "\"14 tầng\" (nhẹ)",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.5
+  },
+  {
+   "t": 54.667,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -14.8,
+   "align": "peak",
+   "tag": "\"ưu đãi\" (nhẹ)",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.5
+  },
+  {
+   "t": 0.1,
+   "f": "04 UI & Click/ui-classic-chat-plop-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 1",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": 0.3
+  },
+  {
+   "t": 0.2,
+   "f": "04 UI & Click/ui-message-plop-ding-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 2",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": -0.3
+  },
+  {
+   "t": 0.3,
+   "f": "04 UI & Click/ui-classic-chat-plop-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 3",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": 0.3
+  },
+  {
+   "t": 0.4,
+   "f": "04 UI & Click/ui-message-plop-ding-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 4",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": -0.3
+  },
+  {
+   "t": 0.5,
+   "f": "04 UI & Click/ui-classic-chat-plop-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 5",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": 0.3
+  },
+  {
+   "t": 0.6,
+   "f": "04 UI & Click/ui-message-plop-ding-01.mp3",
+   "pk": -26.0,
+   "align": "start",
+   "tag": "hook · bong bóng 6",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15,
+   "pan": -0.3
+  },
+  {
+   "t": 8.167,
+   "f": "04 UI & Click/ui-pointer-twin-tick-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "sticker hi!",
+   "tang": "B"
+  },
+  {
+   "t": 9.233,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "tim",
+   "tang": "B"
+  },
+  {
+   "t": 9.4,
+   "f": "04 UI & Click/ui-light-tick-02.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "pill MagentX",
+   "tang": "B"
+  },
+  {
+   "t": 9.767,
+   "f": "04 UI & Click/ui-lens-spin-tick-01.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "X xoay",
+   "tang": "B"
+  },
+  {
+   "t": 11.733,
+   "f": "04 UI & Click/ui-pointer-tick-04.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "tim like",
+   "tang": "B"
+  },
+  {
+   "t": 12.867,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "reply hiện",
+   "tang": "B"
+  },
+  {
+   "t": 19.933,
+   "f": "04 UI & Click/ui-tick-mark-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "chip \"của người khác\"",
+   "tang": "B"
+  },
+  {
+   "t": 22.1,
+   "f": "04 UI & Click/ui-light-tick-02.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "icon !",
+   "tang": "B"
+  },
+  {
+   "t": 23.333,
+   "f": "04 UI & Click/ui-pointer-twin-tick-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "tròn Trâm T2",
+   "tang": "B"
+  },
+  {
+   "t": 39.8,
+   "f": "04 UI & Click/ui-tick-mark-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "chip \"cùng 1 ảnh input\"",
+   "tang": "B"
+  },
+  {
+   "t": 41.267,
+   "f": "04 UI & Click/ui-flint-twin-tick-01.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "nhãn đi xin",
+   "tang": "B"
+  },
+  {
+   "t": 42.4,
+   "f": "04 UI & Click/ui-flint-twin-tick-02.wav",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "nhãn phân tầng",
+   "tang": "B"
+  },
+  {
+   "t": 48.067,
+   "f": "04 UI & Click/ui-tick-mark-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "\"tặng kèm\"",
+   "tang": "B"
+  },
+  {
+   "t": 15.367,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 15.567,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 15.767,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 15.967,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 16.167,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 16.367,
+   "f": "04 UI & Click/ui-light-tick-01.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "ô gen bật",
+   "tang": "B"
+  },
+  {
+   "t": 15.6,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "tem \"không giống\"",
+   "tang": "B"
+  },
+  {
+   "t": 15.8,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "tem \"không giống\"",
+   "tang": "B"
+  },
+  {
+   "t": 16.0,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "tem \"không giống\"",
+   "tang": "B"
+  },
+  {
+   "t": 16.2,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "tem \"không giống\"",
+   "tang": "B"
+  },
+  {
+   "t": 16.4,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-02.wav",
+   "pk": -21.0,
+   "align": "peak",
+   "tag": "tem \"không giống\"",
+   "tang": "B"
+  },
+  {
+   "t": 20.933,
+   "f": "04 UI & Click/ui-tick-mark-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "tag \"khác\" 1",
+   "tang": "B"
+  },
+  {
+   "t": 21.6,
+   "f": "04 UI & Click/ui-tick-mark-01.mp3",
+   "pk": -17.0,
+   "align": "peak",
+   "tag": "tag \"khác\" 2",
+   "tang": "B"
+  },
+  {
+   "t": 48.533,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "thẻ level",
+   "tang": "B"
+  },
+  {
+   "t": 48.633,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "thẻ level",
+   "tang": "B"
+  },
+  {
+   "t": 48.733,
+   "f": "04 UI & Click/ui-card-tick-01.mp3",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "thẻ level",
+   "tang": "B"
+  },
+  {
+   "t": 12.0,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "chạm bình luận",
+   "tang": "B"
+  },
+  {
+   "t": 13.2,
+   "f": "04 UI & Click/ui-pointer-tick-02.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "nhấn giữ",
+   "tang": "B"
+  },
+  {
+   "t": 14.067,
+   "f": "04 UI & Click/ui-pointer-tick-03.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "dán",
+   "tang": "B"
+  },
+  {
+   "t": 14.867,
+   "f": "04 UI & Click/ui-interface-key-tick-01.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "Generate",
+   "tang": "B"
+  },
+  {
+   "t": 23.0,
+   "f": "04 UI & Click/ui-pointer-tick-04.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "Tự kê đơn",
+   "tang": "B"
+  },
+  {
+   "t": 25.0,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -14.0,
+   "align": "peak",
+   "tag": "gửi",
+   "tang": "B"
+  },
+  {
+   "t": 13.333,
+   "f": "04 UI & Click/ui-plop-notification-01.mp3",
+   "pk": -16.0,
+   "align": "start",
+   "tag": "toast \"Đã sao chép\"",
+   "tang": "B",
+   "len": 0.7,
+   "fo": 0.3
+  },
+  {
+   "t": 14.2,
+   "f": "04 UI & Click/ui-message-plop-ding-01.mp3",
+   "pk": -17.0,
+   "align": "start",
+   "tag": "toast \"đã dán prompt\"",
+   "tang": "B",
+   "len": 0.7,
+   "fo": 0.3
+  },
+  {
+   "t": 16.967,
+   "f": "04 UI & Click/ui-check-mark-02.mp3",
+   "pk": -17.0,
+   "align": "start",
+   "tag": "\"video gốc\" sáng viền",
+   "tang": "B",
+   "len": 0.8,
+   "fo": 0.3
+  },
+  {
+   "t": 21.867,
+   "f": "04 UI & Click/ui-shopping-app-whoosh-01.mp3",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "sheet iOS trượt lên",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 12.2,
+   "f": "04 UI & Click/ui-shopping-app-whoosh-01.mp3",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "khung bình luận trượt lên",
+   "tang": "C",
+   "fo": 0.2
+  },
+  {
+   "t": 12.433,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -19.0,
+   "align": "start",
+   "tag": "gõ phím 373",
+   "tang": "B",
+   "len": 0.48,
+   "fo": 0.06
+  },
+  {
+   "t": 23.833,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -18.0,
+   "align": "start",
+   "tag": "gõ phím 715",
+   "tang": "B",
+   "len": 0.42,
+   "fo": 0.06
+  },
+  {
+   "t": 24.4,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -17.0,
+   "align": "start",
+   "tag": "gõ phím 732",
+   "tang": "B",
+   "len": 0.65,
+   "fo": 0.06
+  },
+  {
+   "t": 20.567,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -19.0,
+   "align": "start",
+   "tag": "gõ phím 617",
+   "tang": "B",
+   "len": 0.42,
+   "fo": 0.06
+  },
+  {
+   "t": 21.333,
+   "f": "04 UI & Click/ui-keys-typing-01.wav",
+   "pk": -19.0,
+   "align": "start",
+   "tag": "gõ phím 640",
+   "tang": "B",
+   "len": 0.32,
+   "fo": 0.06
+  },
+  {
+   "t": 15.533,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 15.667,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 15.8,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 15.933,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.067,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.2,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.333,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.467,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.6,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.733,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 16.867,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 17.0,
+   "f": "04 UI & Click/ui-basic-tick-01.mp3",
+   "pk": -23.0,
+   "align": "start",
+   "tag": "đếm credit",
+   "tang": "B"
+  },
+  {
+   "t": 27.6,
+   "f": "04 UI & Click/ui-brief-pip-01.mp3",
+   "pk": -20.0,
+   "align": "start",
+   "tag": "REC bíp",
+   "tang": "B",
+   "len": 0.35,
+   "fo": 0.15
+  },
+  {
+   "t": 30.633,
+   "f": "07 Foley & Object/foley-phone-aperture-01.mp3",
+   "pk": -15.0,
+   "align": "peak",
+   "tag": "khung mặt bắt nét",
+   "tang": "B"
+  },
+  {
+   "t": 32.033,
+   "f": "04 UI & Click/ui-lens-aperture-tick-01.wav",
+   "pk": -16.0,
+   "align": "peak",
+   "tag": "lưới 1/3",
+   "tang": "B"
+  },
+  {
+   "t": 33.5,
+   "f": "09 Magic & Sparkle/magic-sparkle-shine-ding-01.mp3",
+   "pk": -18.0,
+   "align": "start",
+   "tag": "nguồn sáng",
+   "tang": "B",
+   "len": 1.0,
+   "fo": 0.4
+  },
+  {
+   "t": 40.933,
+   "f": "01 Whoosh & Transition/whoosh-swipe-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "thanh trượt",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 42.133,
+   "f": "01 Whoosh & Transition/whoosh-swipe-01.wav",
+   "pk": -19.0,
+   "align": "peak",
+   "tag": "thanh trượt",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 1.867,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-02.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "X hook",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 10.4,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-speeding-01.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "zoom T1",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 13.767,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-04.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "đẩy trái",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 15.233,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-05.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "đẩy lên",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 18.4,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-01.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "thẻ mở",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 23.133,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-speeding-02.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "zoom nút",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 27.467,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-twin-01.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "lướt ống ngắm",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 34.9,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-03.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "thẻ bay",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 39.067,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-11.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "khung so sánh trồi",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 43.0,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-twin-02.wav",
+   "pk": -23.0,
+   "align": "peak",
+   "tag": "lướt A5",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 44.267,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-06.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "thẻ Hiếu",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 47.067,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-twin-03.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "lướt CTA",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 51.233,
+   "f": "01 Whoosh & Transition/whoosh-firm-glide-brief-02.wav",
+   "pk": -18.0,
+   "align": "peak",
+   "tag": "X CTA",
+   "tang": "C",
+   "fo": 0.1
+  },
+  {
+   "t": 17.533,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-04.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "pixel",
+   "tang": "C"
+  },
+  {
+   "t": 25.033,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-04.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "pixel",
+   "tang": "C"
+  },
+  {
+   "t": 38.8,
+   "f": "05 Glitch & Static/glitch-brief-broken-burst-04.wav",
+   "pk": -20.0,
+   "align": "peak",
+   "tag": "pixel",
+   "tang": "C"
+  },
+  {
+   "t": 54.717,
+   "f": "09 Magic & Sparkle/magic-sparkle-shine-ding-01.mp3",
+   "pk": -17.0,
+   "align": "start",
+   "tag": "CTA viền mint",
+   "tang": "B",
+   "len": 1.2,
+   "fo": 0.5
+  }
+ ]
+}

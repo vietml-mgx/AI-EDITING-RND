@@ -1,0 +1,16 @@
+﻿TRAM 4 · PHASE 3 · LẦN 9b — đoạn 40,5–45,8 s, BẢN A (Việt đã chọn)
+Việt: "t chọn bản A, đoạn lỗi nằm ở đâu tự nhiên khung hình dịch xuống, t ko muốn điều đó, zoom in nhẹ (thẻ đỏ nằm sau đầu nhân vật) hoặc làm gì khác keyframe cho mượt đi
+thêm glow nhẹ và mask blur viền nhẹ feather nhiều, cho text"
+
+Đã sửa:
+1. Hết "khung dịch xuống": lần 9 zoom quanh MẶT nên mọi thứ dưới mặt trôi xuống. Giờ zoom nhẹ quanh GIỮA NGƯỜI, 100 → ~105,5 %,
+   keyframe lò xo êm (gần như không nảy), vào mềm, rồi trôi chậm thêm 0,8 % tới hết đoạn → đầu nhích nhẹ lên, không trượt khung.
+2. Thẻ đỏ "lỗi nằm ở đâu?" nằm SAU ĐẦU Trâm: tách người bằng matte (RVM) đặt đè lên thẻ; tóc che phần đáy thẻ, chữ trên thẻ vẫn đọc trọn.
+   Gợn sóng đỏ + quầng đỏ cũng đi sau đầu.
+3. Chữ A-roll: blur viền nhẹ + glow quầng rộng (feather nhiều), 3 mức để chọn:
+   mức 1 · khẽ   (blur 0,5 · glow bán kính 28 · cường độ 0,35)
+   mức 2 · vừa   (blur 0,9 · glow 46 · 0,5)   ← clip 6 s dùng mức này
+   mức 3 · rõ    (blur 1,3 · glow 68 · 0,7)
+
+File: sheet 3 mức (7 khung mỗi mức) · cận chữ 1:1 · cận thẻ đỏ sau đầu 1:1 · clip 6 s mức 2 có tiếng.
+Chọn xong mức glow → mình áp vào video (chữ A-roll cả video cho đồng bộ) và render full lần 9.

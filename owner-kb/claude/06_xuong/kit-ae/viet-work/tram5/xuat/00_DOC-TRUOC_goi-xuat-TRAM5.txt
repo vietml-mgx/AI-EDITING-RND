@@ -1,0 +1,31 @@
+TRAM 5 · GÓI XUẤT (16/11) — video Trâm "xin prompt → prompt phân tầng" (AI Media Mastery), 56,3 s, 1080×1920, 30 fps
+
+1) BẢN HOÀN CHỈNH CHẤT LƯỢNG CAO (giọng + nhạc, CHƯA có SFX — SFX để riêng cho Việt chọn)
+   - TRAM5_HOAN-CHINH_HQ_ProRes422HQ_1080x1920.mov  → ProRes 422 HQ 10-bit + âm thanh PCM 24-bit (để dựng tiếp / kéo CapCut)
+   - TRAM5_HOAN-CHINH_HQ_1080x1920.mp4              → H.264 CRF 14 + AAC 320k (để xem / đăng)
+   - Âm thanh: −13,4 LUFS, true peak −1,3 dBTP. Hình = comp P2_TR_MIX (Phase 1 chốt + Phase 2 chốt, chuyển cảnh xen kẽ 3 loại).
+
+2) NHẠC NỀN NGUYÊN BẢN
+   - TRAM5_NHAC-NEN_hiphop-92B-da-ghep_48k.wav  → bài "TRAM 5 - hiphop 92 B" đã ghép theo bản dựng (drop 7,97 s · break 42,99 s · 808 44,27 s · CTA hạ từ 50,95 s), mức nguyên (trong bản mix đã hạ −8 dB dưới giọng).
+   - LƯU Ý BẢN QUYỀN: bài tạo bằng Suno gói free (v6-mini) → KHÔNG có quyền thương mại. Chạy quảng cáo cần tạo lại bằng gói trả phí hoặc dùng nhạc có license.
+
+3) 3 PHƯƠNG ÁN SOUND DESIGN (SFX) — mỗi phương án 3 file
+   - TRAM5_SFX-<n>-<ten>_48k.wav   → CHỈ lớp SFX, dài đúng 56,3 s, bắt đầu từ giây 0 → kéo vào CapCut đặt ở đầu timeline là khớp. Đã limiter (đỉnh ≤ −1 dBFS).
+   - TRAM5_SFX-<n>-<ten>_ban-xem.mp4 → bản xem đã mix giọng + nhạc + SFX (720p) để so 3 phương án.
+   - TRAM5_SFX-<n>-<ten>_cue.csv    → danh sách từng tiếng: tầng, mô tả, giây, file thư viện, mức.
+   SFX 1 · THƯA & NẶNG  — theo gu Việt đo từ FINAL_1: ít cú mà nặng (drop, "khỏi được?", "cấu trúc", 808, "14 tầng", "ưu đãi"), riser vào drop, mỗi chuyển cảnh 1 whoosh nhỏ, gần như không tick UI. Mức so với giọng+nhạc: hit −4,4 dB · UI −19 · whoosh −17.
+   SFX 2 · UI GIÒN      — kiểu video sản phẩm Apple/SaaS: mọi pop/tem có tick, plop thông báo, gõ phím khi gõ chữ, đếm credit, máy ảnh bắt nét, trượt thanh so sánh; chỉ 2 cú trầm gọn (drop + 808). Hit −6,2 · UI −22 · whoosh −17,5.
+   SFX 3 · ĐIỆN ẢNH     — riser dài vào 2 drop, film thump nhiều lớp, reverse swell vào mỗi MG, glitch data cho chuyển cảnh pixel, nền máy chiếu ở đoạn ống ngắm, lấp lánh cho 14 tầng / CTA. Hit −3,3 · UI −18 · whoosh −14,4.
+   - Mix thử cả 3: −13,3…−13,4 LUFS, true peak −1,4 dBTP.
+   - LƯU Ý: SFX lấy từ thư viện EditAtlas (G:\Duc Viet\SFX) — chưa rõ license thương mại (xem _DOC-TRUOC.txt trong thư viện).
+
+4) COLOR GRADE CINEMATIC TALKING HEAD — 3 look, 3 file (chỉ grade A-roll Trâm; MG / chữ / UI giữ nguyên màu)
+   - TRAM5_GRADE-1-TEAL-TOI.mp4 (+ _nhe 720p)         → theo style nhà VML 10_11: bóng teal, da giữ ấm, đen sâu, highlight hạ, vignette nhẹ, grain nhẹ.
+   - TRAM5_GRADE-2-FILM-AM-MEM.mp4 (+ _nhe)            → film ấm mềm kiểu Hàn/Nhật: ấm, đen hơi nâng, bóng xanh rêu nhẹ, highlight kem, bloom rất nhẹ.
+   - TRAM5_GRADE-3-MOODY-TUONG-PHAN.mp4 (+ _nhe)       → lạnh tổng thể, tương phản mạnh, da ấm nổi lên, vignette đậm dẫn mắt vào mặt.
+   - Quy trình (rút từ tài liệu grade talking head: PremiumBeat, B&H, Avery Peck…): sửa trước (cân trắng / phơi sáng / tương phản) → giữ da (không đẩy cast vào da) → look nhẹ tay → vignette kín đáo → texture (grain, bloom) để riêng.
+   - Làm trong AE: Lumetri (Basic + Creative + Vignette) + Color Balance 3 vùng (tách màu bóng / trung / sáng) + Glow nhẹ + Noise; lớp chỉnh đặt trong comp GOC.
+   - LUT .cube để áp thẳng trong CapCut / DaVinci: TRAM5_LUT-1-TEAL-TOI.cube · TRAM5_LUT-2-FILM-AM-MEM.cube · TRAM5_LUT-3-MOODY-TUONG-PHAN.cube (33³)
+     · LUT chỉ chứa phần MÀU (không có vignette / grain / glow — thêm riêng trong CapCut nếu muốn).
+     · LUT được fit từ chính footage Trâm (22 cặp frame gốc ↔ đã grade; sai số kiểm < 0,5/255) → khớp nhất với clip cùng bối cảnh / cùng máy; áp lên footage khác có thể lệch, chỉnh độ mạnh (intensity) 60–100 %.
+     · Áp lên footage GỐC chưa chỉnh màu (cat_tho), không áp chồng lên bản đã grade.

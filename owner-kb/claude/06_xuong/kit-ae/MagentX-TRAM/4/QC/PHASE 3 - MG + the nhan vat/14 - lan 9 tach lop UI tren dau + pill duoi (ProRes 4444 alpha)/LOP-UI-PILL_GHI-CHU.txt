@@ -1,0 +1,23 @@
+TRAM 4 · Phase 3 lần 9 · tách lớp UI trên đầu + pill dưới (15/11)
+Việt: "ok thêm cho t lớp pill ở trên đầu nền trong suốt"
+
+CẢ 2 FILE: ProRes 4444, alpha premultiplied (loại CapCut của Việt đọc tốt), 1080×1920, 30 fps, 54,4 s, không tiếng.
+Đặt ở 0:00 trên footage A-roll là khớp từng frame với bản lần 9 (giữ co/nở chuyển cảnh + pound/rung).
+
+1) TRAM4_P3-lan9_LOP-UI-tren-dau_prores4444-alpha.mov (197 MB)
+   - Toàn bộ UI kính ở dải trên đầu của 6 đoạn A-roll: thẻ Seedance "chưa đẹp", thẻ đẹp/xấu, công tắc ảnh input,
+     danh sách chọn model, 3 chip model, thẻ credit + thời gian, thẻ lỗi đỏ, ô comment "Mastery", nút AI Media Mastery, con trỏ.
+   - Kính mờ: phần nền mờ trong thẻ đã được dựng sẵn từ chính footage A-roll (mờ 36, đúng hình thẻ),
+     nên đặt đúng 0:00 thì thẻ giống hệt bản lần 9 (đã đo: lệch < 0,1/255 trong vùng thẻ).
+     → Nếu dời / đổi tốc độ lớp này so với footage thì nền mờ trong thẻ sẽ lệch hình.
+   - Thẻ lỗi đỏ đoạn 44 s: đã đục sẵn đúng hình đầu Trâm (matte RVM) → đặt lên footage thì đầu Trâm che đáy thẻ như bản lần 9.
+   - KHÔNG có: chữ dưới, pill dưới, mũi tên, footage, MG.
+
+2) TRAM4_P3-lan9_LOP-PILL-duoi_prores4444-alpha.mov (78 MB)
+   - 3 pill đoạn 13 s (ảnh input / prompt / model, xanh), 3 pill đoạn 44 s (input / prompt / model, pill đang nói = đỏ),
+     mũi tên xanh "link bên dưới" đoạn cuối.
+
+Bộ đủ lớp lần 9: LỚP CHỮ (folder 13) + LỚP UI + LỚP PILL (folder này) + footage A-roll = các đoạn A-roll của bản lần 9.
+
+Ảnh soát: so-lop-UI / so-lop-PILL (trái = bản lần 9, phải = lớp tách trên nền ca-rô), the-loi-sau-dau_1-1 (thẻ lỗi bị đầu đục).
+Script: _AE\script\jsx\p3_tach_ui.jsx · render: _AE\script\p3_render_lop.ps1 · comp trong TRAM4.aep: folder "9_TACH LOP lan 9".

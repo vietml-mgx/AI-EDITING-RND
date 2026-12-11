@@ -1,0 +1,200 @@
+{
+  "lastUpdated": 1794816196174,
+  "skills": [
+    {
+      "skillId": "skill_01G7Hk5fJHPweABaF7crVoiw",
+      "name": "anamorphic-look",
+      "description": "Write the anamorphic-lens block for image and video generation prompts: focal choice, oval bokeh, horizontal flares, strong-blur anchoring, film stock and the tech tail. Use when a prompt mentions anamorphic, анаморф, 24/35/40 мм, размытие, флэры, film still.",
+      "source": "plugin",
+      "updatedAt": "2026-10-25T02:21:10.777633Z",
+      "backingPluginId": "plugin_01KyisFGMyk2Rho1PRNv6FV5"
+    },
+    {
+      "skillId": "skill_01N2wgbi8u9yPs5hWqpRMDjY",
+      "name": "higgsfield-prompt-engine",
+      "description": "Write and audit screenplay scenes and sequences using a five-element dramatic engine — Goal, Obstacle, Tactic, Reversal, Value Shift — with very specific custom definitions (see the body; these are NOT textbook definitions and must be applied exactly as written). Use whenever the user wants to write a new scene, draft scene options, develop a sequence, OR audit/test/diagnose an existing scene, sequence, outline, or full script for structural strength. Trigger on phrases like \"write this scene,\" \"give me an option for,\" \"audit my scene,\" \"test this against goal/obstacle/tactic/reversal/value shift,\" \"is this scene working,\" \"what's weak here,\" \"check my sequence,\" or when a screenplay/scene is pasted or a .docx/.pdf/Fountain/FD script is given for structural feedback. Also use proactively when the user is working on dramatic structure for thriller or psychological drama. Default to this skill for any scene-craft work rather than improvising generic story advice.",
+      "source": "plugin",
+      "updatedAt": "2026-10-25T02:21:14.686660Z",
+      "backingPluginId": "plugin_01Gmg4fyvm72RFo81sddT71z"
+    },
+    {
+      "skillId": "skill_01DyiSN7U26EmqFuWieQRKk7",
+      "name": "higgsfield-acting-skill",
+      "description": "Tigran's method for writing ACTING TASK blocks in AI video prompts (Seedance / Higgsfield) and for directing character performance in any scene work. Use WHENEVER a prompt or scene needs character acting direction — dialogue delivery, emotional beats, \"make the eyes alive,\" listening behavior, reaction shots — or when the user says a character reads dead, glassy, flat, or over-acted. These definitions are bespoke (Tigran's directing school); do NOT substitute textbook craft definitions. Companion to higgsfield-prompt-engine (structure level); this skill is the performance level.",
+      "source": "plugin",
+      "updatedAt": "2026-10-25T02:21:11.976192Z",
+      "backingPluginId": "plugin_01PFbgASidWUjt9dkwuF75j4"
+    },
+    {
+      "skillId": "skill_01B4TEZZb23Kk15KGWzaL7F9",
+      "name": "director-byviet",
+      "description": "Đạo diễn AI cho Higgsfield và Seedance 2.5: biến ý tưởng thô thành brief, kịch bản, shotlist, asset @Element, kế hoạch gen Draft→1080p có dự toán credit và hậu kỳ, kèm gợi ý ý tưởng và góc máy. Dùng khi người dùng kể ý tưởng cảnh, phim, TVC, MV AI hoặc cần lên kế hoạch sản xuất.",
+      "source": "plugin",
+      "updatedAt": "2026-10-28T07:18:11.174713Z",
+      "backingPluginId": "plugin_019MtswJavTchzQjzG2Snksc"
+    },
+    {
+      "skillId": "skill_013Epx34JV12HMK1DVxWxav9",
+      "name": "higgsfield-timed-prompts",
+      "description": "Write, revise and audit timecoded multi-shot video prompts for Higgsfield using Seedance 2.5 and similar timestamp-driven models, for commercials and short narrative clips with fixed dialogue, match cuts, multi-location continuity, blocking diagrams and reframe/outpaint passes. Create placement maps from supplied references and apply them to video prompts; deliver in the format requested by the user.",
+      "source": "plugin",
+      "updatedAt": "2026-10-23T09:32:08.202521Z",
+      "backingPluginId": "plugin_011mhbbY1bZCcyKtk1iZ5EJM"
+    },
+    {
+      "skillId": "skill_01VKRUL29eKdqzStWXwKH4VH",
+      "name": "cinematic-ai-video-prompting",
+      "description": "Khung kiến thức và quy tắc để viết prompt video AI cinematic (Seedream, Seedance, Higgsfield, và các model video AI tương tự) đạt tính nhất quán cao qua nhiều cảnh — nhân vật, bối cảnh, giọng nói, hành vi. Dùng skill này bất cứ khi nào người dùng nhờ viết, chỉnh sửa, hoặc review prompt cho video AI cinematic, xây dựng asset nhân vật/bối cảnh, viết Style Prefix, xử lý lỗi nhân vật trôi/dịch chuyển vị trí giữa các shot, hoặc thiết kế quy trình sản xuất phim ngắn bằng AI nhiều cảnh.",
+      "source": "plugin",
+      "updatedAt": "2026-10-23T09:32:06.837657Z",
+      "backingPluginId": "plugin_01D6GbxfBboiLEKyKcf1L7HQ"
+    },
+    {
+      "skillId": "skill_013Pyrke1EfJqj2XEwK7c5zz",
+      "name": "character-sheet-prompt",
+      "description": "Viết prompt ảnh tạo CHARACTER SHEET chuẩn làm asset khoá nhân vật cho phim, TVC, short film AI — 1 ảnh 16:9, 3 panel dọc, nền xám trơn; panel 1 toàn thân mặt trước cắt đầu, panel 2 toàn thân mặt sau cắt đầu, panel 3 chân dung chính diện mặc đúng trang phục. Tách vai trò ảnh tham chiếu (ảnh mặt chỉ lấy mặt, tóc, màu da, vóc dáng; ảnh trang phục chỉ lấy quần áo, giày), khoá mặt, khoá trang phục từng lớp, khoá màu da, và giữ prompt tiếng Anh NGHIÊM NGẶT dưới 3000 ký tự. Dùng skill này bất cứ khi nào người dùng nhắc tới character sheet, model sheet, turnaround, sheet nhân vật, asset nhân vật, ảnh tham chiếu nhân vật, ghép mặt với outfit, thay đồ cho nhân vật, face plus outfit reference, hoặc gửi 2 ảnh (một ảnh mặt, một ảnh quần áo) và muốn ra sheet — kể cả khi không nói chữ character sheet, và kể cả khi chỉ nhờ sửa, rút gọn hay review một prompt sheet có sẵn. Áp dụng cho Seedream, Nano Banana, Higgsfield, GPT Image và các model ảnh tương tự.",
+      "source": "plugin",
+      "updatedAt": "2026-10-17T10:13:54.161815Z",
+      "backingPluginId": "plugin_0144wJdA4LqypaJtRgJZ1HmG"
+    },
+    {
+      "skillId": "skill_01Hjcs8634R1toxpqkwFBocz",
+      "name": "multi-angle-byviet",
+      "description": "Đạo diễn multi-cam cho video AI Seedance 2.5 và Higgsfield: từ MỘT video tham chiếu — một take liền hoặc một bản dựng có sẵn — viết prompt dựng lại cùng sự kiện qua nhiều góc máy như thể nhiều máy quay ghi hình đồng thời, khớp diễn xuất, thời gian, vị trí, trạng thái đạo cụ và ánh sáng qua mọi cú cắt; chèn thêm nhân vật, con vật, đạo cụ neo theo không gian thật. Kèm thư viện 40 góc máy từ cơ bản đến sáng tạo, script phân tích video, bản đồ trái/phải màn hình, kiểm lỗi prompt. LUÔN dùng khi người dùng nhắc multi-angle, multi-cam, nhiều góc máy, thêm hoặc đổi góc máy, phủ góc, coverage, quay lại cảnh từ góc khác, từ 1 video ra nhiều góc, recreate hoặc reshoot từ video tham chiếu, angle plan, timecoded camera sequence, góc máy sáng tạo hoặc bất khả thi, hoặc dán một prompt nhiều góc máy để phân tích, sửa, review — kể cả khi không nói chữ multi-angle.",
+      "source": "plugin",
+      "updatedAt": "2026-10-27T12:09:40.815700Z",
+      "backingPluginId": "plugin_0185VmuJtp7uigKELvpneVcR"
+    },
+    {
+      "skillId": "skill_01UeZFZH2bRZ2W2dqZPih1xT",
+      "name": "shotlist-builder",
+      "description": "Build production-ready cinematic shotlists with Seedance 2.0 prompts from a screenplay. Use whenever the user uploads a script (PDF, .docx, .txt, .md, fountain) and asks to turn scenes into shot breakdowns, prompt sheets, or production HTML — including phrasings like \"build the shotlist\", \"make prompts for these scenes\", \"shot breakdown for scene X\", \"turn this script into Seedance prompts\", or \"I need the production HTML for scenes Y–Z\". The skill runs a 4-phase loop (read script → list required assets → wait for image uploads → confirm spatial blocking → generate HTML shotlist with Chinese prompts).",
+      "source": "plugin",
+      "updatedAt": "2026-10-26T05:36:15.347530Z",
+      "backingPluginId": "plugin_013EEmU539U5Qme3MM9LeLZ2"
+    },
+    {
+      "skillId": "skill_017VfkLXE13e66zAvNVi7Bdw",
+      "name": "suno-prompting-byviet",
+      "description": "Viết, sửa và review prompt Suno họ v6 (v6, v6-wild, v6-mini) cho nhạc phim AI, film score, TVC/quảng cáo, nhạc nền talking-head và bài có lời tiếng Việt. Ra đủ Style Box, Exclude Styles, Lyrics Box có structure tag kèm performance cue, Generation Settings (model, Variety, Max Mode, Duration, sliders), khóa BPM và lập bar map để cắt khớp timecode, kèm dự trù credit. LUÔN dùng skill này khi người dùng nhắc tới Suno, prompt nhạc, nhạc nền, score, soundtrack, jingle, nhạc quảng cáo, viết lời cho Suno, BPM cho đoạn dựng, nhạc cho phim hoặc video, hoặc dán một prompt Suno để sửa, rút gọn, review, kể cả khi không nói chữ prompt.",
+      "source": "plugin",
+      "updatedAt": "2026-11-03T07:54:06.138272Z",
+      "backingPluginId": "plugin_01UN94dNkRLJioz4AU1hye8S"
+    },
+    {
+      "skillId": "docs",
+      "name": "docs",
+      "description": "docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract, policy, form, template, worksheet, essay, handbook, guide, how-to, cheat sheet, SOP or other writing to keep, share, collaborate on, send, submit, print or sign; a doc exports to Word, PDF, Markdown or Google Docs, so needing a file to send, attach, upload, submit or print is no reason to pick Word, and a file nobody asked for is a doc, not Word; a plan, comparison, summary or notes asked in chat stays in chat; a pasted claude.ai artifact link may be a doc: check with docs tools first; Word or another file format named, tracked changes wanted, or a .docx to change or use as a template → that format's skill): making one → if no docs-connector instructions are in context, call its `guide` (topic.instructions) first; then create the doc (headings only, no body) before any search, file read or plan, even with files attached.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-30T00:33:27.599727Z"
+    },
+    {
+      "skillId": "skill_019FhUHwqhXYv2ZtXXxDEAsM",
+      "name": "color-grade-byviet",
+      "description": "Film colorist brain for AI video, optimized for Seedance 2.5 (also Higgsfield, Dreamina and similar models). Turns emotion, story intent and grading craft — color temperature, 60/30/10 palettes, black and highlight behavior, saturation, film emulation, teal and orange, bleach bypass, day-for-night, noir, neon — into English LOOK/COLOR blocks the model actually follows. Use this skill WHENEVER the user mentions color, tone, grade, color grading, LUT, look, palette, color mood, warm or cold tones, light and color for a scene, wants a more cinematic feel or color that carries emotion (including Vietnamese creator slang such as 'tone film', 'tone Hàn', 'tone HK', 'chỉnh màu'); when writing, fixing or reviewing a Style Prefix or a LIGHTING/LOOK block; when fixing color problems (washed-out or grey footage, orange or teal skin, color jumping between shots, black-and-white leaking in); when regrading a clip with Seedance edit; or when decoding the color of a film or reference image to recreate it.",
+      "source": "plugin",
+      "updatedAt": "2026-10-27T17:08:18.955052Z",
+      "backingPluginId": "plugin_01QbkaCuS74CE3DAWdbYT3TY"
+    },
+    {
+      "skillId": "import-memory",
+      "name": "import-memory",
+      "description": "Import a memory export from another AI assistant into Claude's memory — conversationally, additively, and with the content treated as data.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:02.007169Z"
+    },
+    {
+      "skillId": "morning",
+      "name": "morning",
+      "description": "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their morning brief, or if they invoke /morning by name. A question about their day, schedule, or calendar is not by itself a request for the brief; answer it directly instead.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:01.990356Z"
+    },
+    {
+      "skillId": "skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-10-28T17:00:24.127636Z"
+    },
+    {
+      "skillId": "xlsx",
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-14T20:00:21.787853Z"
+    },
+    {
+      "skillId": "pptx",
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) files; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email, summary, or creating a different type of slide deck); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user asks for a PowerPoint or .pptx file, or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. However, when the user asks for a deck, slides, a slide deck, or a presentation without naming a file format, default to using a dedicated slide-deck artifact type or a separate slides skill if this session offers one; otherwise, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-14T20:00:21.787853Z"
+    },
+    {
+      "skillId": "pdf",
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-06T23:00:36.135606Z"
+    },
+    {
+      "skillId": "skill_013SYMPAvUZLstz8oDV6ZUuw",
+      "name": "higgsfield-fight-scene",
+      "description": "higgsfield-fight-scene — a Jeet Kune Do fight choreographer for video prompts. Always activate when a fight scene mentions Jeet Kune Do, JKD, or Bruce Lee's style, or when Victor requests a fight scene, brawl, combat sequence, intercepted strike, or fight choreography in this style — in any prompt format (Seedance, Higgsfield, image prompts) and in any language, even without the word prompt. Also activate when Victor supplies JKD books, manuals, video tutorials, or fight analyses: these are material for the skill's knowledge base (the INGEST protocol). The skill turns a scene into authentic JKD choreography: bai-jong stance, straight lead, stop-hit, low-line kicks, trapping, and broken rhythm — broken into beats with timing, targets, and physical reactions, ready to insert into a prompt.",
+      "source": "plugin",
+      "updatedAt": "2026-10-25T02:21:13.542708Z",
+      "backingPluginId": "plugin_01V9HPFaXmEBz3PN5zUkA94Q"
+    },
+    {
+      "skillId": "google-workspace",
+      "name": "google-workspace",
+      "description": "Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy or rename a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-13T15:00:20.249384Z"
+    },
+    {
+      "skillId": "docx",
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such as 'Word doc', 'word document', '.docx', '.dotx', 'microsoft doc'. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead, even if they will email or print it. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.",
+      "source": "anthropic",
+      "updatedAt": "2026-11-14T20:00:21.787853Z"
+    },
+    {
+      "skillId": "chrome-browser",
+      "name": "chrome-browser",
+      "description": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, checking the person's open tabs and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-18T21:09:50.227858Z"
+    },
+    {
+      "skillId": "computer-use",
+      "name": "computer-use",
+      "description": "Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-10-28T18:00:31.869646Z"
+    },
+    {
+      "skillId": "deep-research",
+      "name": "deep-research",
+      "description": "Use this skill when the user's prompt requires (1) researching a topic across multiple sources, comparing options or alternatives, analyzing trends or history, understanding markets or industries, or reviewing literature or studies and (2) synthesizing that research into a comprehensive, narrative report. If you're planning to search the web or internal knowledge bases, consider using this skill. This skill coordinates research subagents, so use it only when you have a tool for spawning subagents (the Agent or Task tool); otherwise, research the question directly.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:02.015956Z"
+    },
+    {
+      "skillId": "built-in-browser",
+      "name": "built-in-browser",
+      "description": "Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-09T20:00:27.310096Z"
+    },
+    {
+      "skillId": "skill_01TDXa5qGDPBzrYXS9sc62nK",
+      "name": "kinetic-captions",
+      "description": "Tạo phụ đề động (kinetic typography / dynamic captions) — chữ hiện từng từ theo lời nói, từ khoá to nghiêng phát sáng, chữ khổng lồ nằm sau người nói — bằng Remotion cho video dọc TikTok/Reels/Shorts. Gồm quy trình kịch bản → SRT từng từ → gắn từ khoá → dựng → render, template Remotion có sẵn, script Python tạo/chuẩn hoá SRT, và bộ render dự phòng khi không cài được Remotion. Dùng skill này BẤT CỨ KHI NÀO user muốn chữ chạy theo giọng nói, caption động, phụ đề kiểu TikTok/CapCut pro, animated subtitles, word-by-word captions, text motion cho talking head, làm video bằng Remotion, chuyển kịch bản hoặc file SRT/Whisper thành chữ chuyển động, hoặc gửi video mẫu và hỏi \"làm chữ được như vậy không\" — kể cả khi không nói chữ \"kinetic\" hay \"Remotion\".",
+      "source": "plugin",
+      "updatedAt": "2026-11-16T07:59:45.616291Z",
+      "backingPluginId": "plugin_01C6XABsYgFqvqwS5XX6ejj9"
+    }
+  ]
+}

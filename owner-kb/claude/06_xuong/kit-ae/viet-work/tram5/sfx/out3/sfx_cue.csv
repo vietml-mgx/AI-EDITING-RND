@@ -1,0 +1,54 @@
+﻿#,tang,muc,t_moc,bat_dau,ket_thuc,file,dinh_dBFS
+0,A,hút vào PROMPT,0.98,-0.648,1.72,01 Whoosh & Transition/whoosh-reversed-breath-rush-01.mp3,-20.6
+1,A,PROMPT · film thump,1.0,0.986,2.186,02 Impact & Boom/impact-heavy-film-thump-03.wav,-11.6
+2,A,riser điện ảnh vào drop,7.947,0.447,7.947,03 Riser & Suspense/riser-film-tension-lift-01.mp3,-16.6
+3,A,riser massive vào drop,7.947,2.138,9.41,03 Riser & Suspense/riser-massive-build-03.wav,-16.6
+4,A,DROP · massive thump,7.967,7.836,9.436,02 Impact & Boom/impact-heavy-massive-thump-02.wav,-9.6
+5,A,DROP · sub dài,7.967,7.647,8.947,02 Impact & Boom/impact-futuristic-sub-fall-01.wav,-12.6
+6,B,DROP · lấp lánh vòng tròn,8.017,8.017,9.617,09 Magic & Sparkle/magic-sparkle-discovery-01.mp3,-25.4
+7,B,"""Trâm""",9.067,9.014,9.614,02 Impact & Boom/impact-mid-film-thump-10.wav,-14.4
+8,C,swell vào đơn thuốc,18.4,16.6,22.243,14 Music & Sting/music-reverse-swell-01.mp3,-20.2
+9,C,swell vào ống ngắm,27.467,25.667,31.31,14 Music & Sting/music-reverse-swell-01.mp3,-20.2
+10,C,swell vào 2 output,38.8,37.0,42.643,14 Music & Sting/music-reverse-swell-01.mp3,-20.2
+11,A,"""khỏi được?""",22.433,22.388,23.288,02 Impact & Boom/impact-heavy-film-thump-05.wav,-13.6
+12,A,"""cấu trúc""",27.067,27.015,27.915,02 Impact & Boom/impact-mid-film-thump-12.wav,-13.6
+13,A,"riser ""khác hẳn nhau"" → 808",44.247,40.594,44.322,03 Riser & Suspense/riser-massive-build-04.wav,-15.6
+14,A,riser 808 (sáng),44.247,40.29,44.377,03 Riser & Suspense/riser-sibilant-build-04.wav,-19.6
+15,A,808 · massive thump,44.267,44.261,45.861,02 Impact & Boom/impact-heavy-massive-thump-05.wav,-9.6
+16,A,808 · sub,44.267,44.178,45.378,02 Impact & Boom/impact-futuristic-sub-fall-02.wav,-12.6
+17,B,14 thẻ xoắn bay lên,44.4,44.4,46.0,09 Magic & Sparkle/magic-sparkle-ascending-01.mp3,-23.4
+18,A,"""14 tầng""",46.067,46.049,47.049,02 Impact & Boom/impact-heavy-film-thump-07.wav,-12.6
+19,B,"""14 tầng"" ánh",46.067,46.067,47.467,09 Magic & Sparkle/magic-chime-shimmer-01.mp3,-22.4
+20,A,"swell vào ""ưu đãi""",54.647,52.847,58.49,14 Music & Sting/music-reverse-swell-01.mp3,-20.6
+21,A,CTA · film thump,54.667,54.472,55.572,02 Impact & Boom/impact-heavy-film-thump-09.wav,-11.6
+22,B,CTA viền mint quét,54.717,54.717,56.517,09 Magic & Sparkle/magic-sparkle-magic-shimmer-01.mp3,-22.4
+23,A,kết,56.0,55.977,56.277,02 Impact & Boom/impact-light-film-thump-02.wav,-22.6
+24,B,nền máy chiếu (ống ngắm),27.567,27.567,32.086,06 Sci-Fi & Machine/scifi-film-projector-01.mp3,-33.4
+25,B,bắt nét mặt,30.633,30.473,30.973,07 Foley & Object/foley-phone-aperture-01.mp3,-21.4
+26,B,nắng chiều vào,33.5,33.5,35.1,09 Magic & Sparkle/magic-revive-swell-01.mp3,-23.4
+27,C,pixel · glitch data,17.533,17.167,18.367,05 Glitch & Static/glitch-data-dropout-01.wav,-19.2
+28,C,pixel · warp,17.533,17.486,18.404,09 Magic & Sparkle/magic-pixel-warp-01.mp3,-24.2
+29,C,pixel · glitch data,25.033,24.853,25.853,05 Glitch & Static/glitch-data-dropout-02.wav,-19.2
+30,C,pixel · warp,25.033,24.986,25.904,09 Magic & Sparkle/magic-pixel-warp-01.mp3,-24.2
+31,C,pixel · glitch data,38.8,38.397,39.061,05 Glitch & Static/glitch-data-shuffle-dropout-02.wav,-19.2
+32,C,pixel · warp,38.8,38.753,39.671,09 Magic & Sparkle/magic-pixel-warp-01.mp3,-24.2
+33,B,tem không giống,15.6,15.579,15.852,05 Glitch & Static/glitch-brief-broken-burst-04.wav,-26.4
+34,B,tem không giống,15.8,15.778,16.069,05 Glitch & Static/glitch-brief-broken-burst-05.wav,-26.4
+35,B,tem không giống,16.0,15.988,16.15,05 Glitch & Static/glitch-brief-broken-burst-01.wav,-26.4
+36,B,tem không giống,16.2,16.178,16.371,05 Glitch & Static/glitch-brief-broken-burst-02.wav,-26.4
+37,B,tem không giống,16.4,16.397,16.92,05 Glitch & Static/glitch-brief-broken-burst-03.wav,-26.4
+38,C,X hook,1.867,1.281,3.702,01 Whoosh & Transition/whoosh-futuristic-pass-12.wav,-23.2
+39,C,zoom T1,10.4,10.247,11.358,01 Whoosh & Transition/whoosh-lens-rush-01.mp3,-18.2
+40,C,đẩy trái,13.767,13.417,15.139,01 Whoosh & Transition/whoosh-futuristic-pass-14.wav,-20.2
+41,C,đẩy lên,15.233,13.764,15.8,01 Whoosh & Transition/whoosh-futuristic-pass-16.wav,-20.2
+42,C,zoom nút,23.133,22.98,24.091,01 Whoosh & Transition/whoosh-lens-rush-01.mp3,-19.2
+43,C,lướt ống ngắm,27.467,26.93,30.466,01 Whoosh & Transition/whoosh-futuristic-pass-15.wav,-18.2
+44,C,thẻ bay,34.9,34.183,37.103,01 Whoosh & Transition/whoosh-futuristic-pass-17.wav,-19.2
+45,C,lướt A5,43.0,42.341,44.344,01 Whoosh & Transition/whoosh-futuristic-pass-18.wav,-23.2
+46,C,lướt CTA,47.067,46.623,48.104,01 Whoosh & Transition/whoosh-futuristic-pass-19.wav,-18.2
+47,C,X CTA,51.233,50.639,52.3,01 Whoosh & Transition/whoosh-futuristic-pass-20.wav,-19.2
+48,C,thanh trượt,40.933,38.323,42.215,01 Whoosh & Transition/whoosh-motion-graphic-glide-01.wav,-22.2
+49,C,thanh trượt,42.133,39.523,43.415,01 Whoosh & Transition/whoosh-motion-graphic-glide-01.wav,-22.2
+50,B,chạm,12.0,11.998,12.138,04 UI & Click/ui-pointer-tick-01.wav,-24.4
+51,B,Generate,14.867,14.837,15.072,04 UI & Click/ui-interface-key-tick-01.wav,-24.4
+52,B,Tự kê đơn,23.0,22.996,23.173,04 UI & Click/ui-pointer-tick-03.wav,-24.4

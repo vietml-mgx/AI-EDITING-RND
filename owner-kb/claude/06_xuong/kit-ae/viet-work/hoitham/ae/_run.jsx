@@ -1,0 +1,1 @@
+try { $.evalFile("G:/Duc Viet/MagentX/TEST ANIMATION/1411/AIMM_HOI-THAM/05_SCRIPT/ae/jsx/h1_build.jsx"); } catch (e) { var f = new File("C:/Users/ceomg/viet-work/hoitham/ae/_done_h1.txt"); f.encoding = "UTF-8"; f.open("w"); f.write("LAUNCH ERROR " + e.toString() + " @line " + e.line + " file " + e.fileName); f.close(); }

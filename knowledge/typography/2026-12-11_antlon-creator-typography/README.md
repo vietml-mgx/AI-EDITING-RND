@@ -8,8 +8,15 @@ technique: short-form editorial caption system (word-by-word + serif/sans pairin
 difficulty: intermediate
 application: [short-form 9:16, Instagram Reels, YouTube Shorts, creator talking-head, tutorial reels, SaaS promo]
 status: approved
-evidence_level: L2 (mixed: L0–L2, no L3)
+evidence_level: L2
 ---
+
+> **ĐÍNH CHÍNH 2026-12-11 (từ lượt 1–2, Director ghi)** — bản này chưa bị sửa nội dung gốc; đọc kèm:
+> - **fps:** CUT LAB đo luồng @ant.lon ở 25 fps (Instagram giữ fps gốc). Mọi số frame trong bài này quy theo 30 fps là SAI; dùng số đã quy đổi lại theo giây @25/@30 trong type-lab\research\2026-12-11_cycle02-type-cards\README.md (vd. flicker randomize 14 → 11 f@25; text flicker 24 → 20 f@25; color-pop "Here's" 3 f@25; caption 1 từ 3–8 f@25).
+> - **K-1:** caption không phải "hard cut" — vào gần như cắt, có trạng thái chuyển 2–5 f@25.
+> - **K-2:** phụ đề có HAI bậc cỡ (≈2 % và 6–8 % chiều cao khung), không phải một.
+> - **Font:** Bebas Neue thiếu 92/178 chữ cái có dấu tiếng Việt (TYPE LAB đo L3) → KHÔNG dùng cho chữ Việt có dấu. Jost cũng thiếu 92/178.
+> - **Vùng an toàn trên:** dùng 288 px (hộp an toàn quảng cáo gộp 9:16, L2), không phải ~250 px.
 
 > **DIRECTOR REVIEW — 2026-12-11 — APPROVED (observational study)**
 > - Evidence: các mô tả "creator dùng kỹ thuật X" đạt **L1–L2**. Thông số animator/easing/glow ghi "INFERRED" là **L0**. Font chỉ là closest match (**L0**). Chưa có kết quả **L3**: REPLICATE: NOT PERFORMED.
@@ -30,7 +37,7 @@ Chi tiết từng phần nằm trong các file đánh số (xem [00-INDEX.md](00
 | INFERRED / UNVERIFIED | L0 (chỉ nằm ở "Leads / unverified") |
 | TESTED | L3 — **chưa có** |
 
-**Trạng thái pipeline:** DISCOVER ✅ · COLLECT ✅ · ANALYZE ✅ · **REPLICATE: NOT PERFORMED** · DOCUMENT ✅ · REPORT ✅ (file này) · PUBLISH: chờ DIRECTOR.
+**Trạng thái pipeline:** DISCOVER ✅ · COLLECT ✅ · ANALYZE ✅ · **REPLICATE: NOT PERFORMED** · DOCUMENT ✅ · REPORT ✅ (file này) · PUBLISH ✅ bởi DIRECTOR (commit 3feb736 — https://github.com/vietml-mgx/AI-EDITING-RND/tree/main/knowledge/typography/2026-12-11_antlon-creator-typography). Không publish: frame Instagram, cover Envato, script trích Envato.
 
 ## 1. Research objective
 Giải mã hệ typography của creator @ant.lon (Antonio, Official Adobe Partner, founder Fine Cut) trên 3 trục: text layout, typography design, text animation; tìm 5 creator tương đồng; chọn project After Effects trên Envato Elements có kỹ thuật gần nhất để owner tải về, phục vụ phân tích AEP và tái tạo không phụ thuộc template.

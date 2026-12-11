@@ -1,0 +1,12 @@
+TRAM 5 · PHASE 1 · LẦN 3 · ANIMATION (15/11) — sửa theo góp ý lần 2 của Việt
+- HOOK 0–1,87 s: 6 comment "xin prompt" bung ra từ sau đầu rồi QUAY QUANH ĐẦU theo 2 vòng (vòng hào quang trên đầu + vòng quanh cổ/vai, ngược chiều);
+  đi ra sau thì bị tóc/vai che thật (matte RVM), vòng ra trước thì to hơn (phối cảnh), motion blur tự nhiên. PROMPT khổng lồ vẫn đập vào sau đầu ở 1,00 s.
+- GIÂY 2–4: 6 thẻ video lớp học (TikTok Trâm ep13/ep20) to hơn, BAY TỪ TRÊN XUỐNG rồi xoay 3D thành vòng quanh đỉnh đầu (phía sau bị đầu che),
+  logo AI Media Mastery động + chữ luôn nằm trên.
+- "mình mới hiểu VÌ SAO": 8 dấu "?" (xanh / trắng / đỏ, to nhỏ khác nhau) pound nảy ra TỪ SAU ĐẦU, đập lại 1 nhịp ở chữ "sao".
+- GIÂY 43: 2 panel output chiếm NỬA TRÊN; Trâm thu nhỏ + trượt xuống NỬA DƯỚI cùng cụm chữ, đáy mờ dần (không vết cắt).
+- CTA: viền người LOÉ SÁNG MINT đúng chữ "ưu đãi" (54,68 s) rồi dịu lại giữ tới hết.
+- KHÔNG CHUYỂN ĐỘNG CHẾT: chữ nhỏ trôi lên chậm; mọi cụm marker / thẻ UI phóng chậm + trôi nổi nhẹ; marker quét: chữ hiện bám đúng mép khối.
+Giữ nguyên phần Việt chưa góp ý (thẻ + toast, 2 thẻ video, bảng tầng, thẻ level thật, comment, link…).
+FILE: TRAM5_P1-lan3_aroll.mp4 (giọng + nhạc) · _nhe.mp4 · TRAM5_P1-lan3_demo-sheet.jpg
+AE: comp P1v3_AROLL · script _AE\script\jsx\p1v3_anim.jsx (+ kit5.jsx, kit5_anim.jsx: orbitApply)

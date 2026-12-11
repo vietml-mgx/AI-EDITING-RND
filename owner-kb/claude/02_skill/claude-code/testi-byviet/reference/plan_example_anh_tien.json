@@ -1,0 +1,37 @@
+{
+ "_note": "Kế hoạch đã Việt duyệt 7/10 (2026-11-09) cho ADS TESTIMONIAL - ANH TIẾN v2. keep = [câu caption #, cụm từ nguyên văn | '*' = cả câu trừ từ đệm]. broll.from/to = [câu #, từ, lần xuất hiện].",
+ "project": "G:/Duc Viet/setup/CapCut Drafts/TESTIMONIAL - Copy",
+ "raw": "Timeline 01",
+ "template": "Timeline 04",
+ "name": "ADS TESTIMONIAL - ANH TIẾN",
+ "person": { "name": "Anh Tiến", "role": "CEO doanh nghiệp sản xuất bao bì" },
+ "face": { "x": 0.33, "y": 0.30 },
+ "speed": 1.1,
+ "sections": [
+  { "id": "hook", "kind": "hook", "keep": [[56, "AI"], [57, "nó không có lấy"], [58, "*"], [59, "mà"], [60, "nó đang tạo Ra"], [61, "*"]] },
+  { "id": "intro", "kind": "intro", "keep": [[5, "mình tên là trí tính"], [5, "hiện tại đang làm"], [6, "*"]] },
+  { "id": "lq", "kind": "q", "card": "Anh đang đăng ký\nLevel mấy tại MagentX?", "keep": [[7, "mình đang đăng ký level mấy tại matrix"]] },
+  { "id": "la", "kind": "a", "keep": [[8, "*"]] },
+  { "id": "q1", "kind": "q", "card": "Là chủ doanh nghiệp,\nlý do nào khiến anh chọn\nAI Media Mastery?", "keep": [[10, "*"], [11, "*"], [12, "By Hiếu"]] },
+  { "id": "a1", "kind": "a", "midFirst": true, "keep": [[12, "mình nhận Ra cái"], [13, "*"], [14, "*"], [15, "trong ngành ngách của mình"], [16, "*"], [17, "*"], [19, "độ tuổi của những người"], [20, "*"], [21, "*"], [22, "thế hệ của mình thì mình nghĩ là"], [23, "*"]] },
+  { "id": "q2", "kind": "q", "card": "Lời khuyên của người\ntiên phong học AI\ntrong ngành bao bì?", "keep": [[43, "anh lại là người làm bao"], [44, "*"], [45, "*"], [46, "nào để Cho những cái doanh nghiệp"], [47, "*"], [48, "*"]] },
+  { "id": "a2", "kind": "a", "midCaps": [56, 57, 58, 59, 60, 61], "keep": [[51, "với vai trò là chủ doanh nghiệp thì nên"], [52, "Cho nhân viên của mình tiếp xúc với AI"], [53, "*"], [54, "để có thể Cho các bạn làm quen với lại cái"], [55, "*"], [56, "*"], [57, "nó không có lấy"], [58, "*"], [59, "mà"], [60, "*"], [61, "*"], [62, "*"], [63, "riêng về việc video thì có những người"], [64, "như là kịch bản video editor này nọ đồ"], [65, "*"], [66, "*"], [67, "*"], [68, "*"], [69, "thì mình thấy nó tạo Ra một cái cơ hội mới"], [70, "*"]] },
+  { "id": "q3", "kind": "q", "yellow": true, "card": "Sau khóa học, anh sẽ\náp dụng AI vào\ndoanh nghiệp thế nào?", "keep": [[76, "anh nghĩ là sau khóa học này"], [77, "*"], [78, "*"]] },
+  { "id": "a3", "kind": "a", "midFirst": true, "keep": [[80, "*"], [81, "*"], [82, "*"], [83, "đối với những doanh nghiệp"], [84, "*"], [85, "xưa giờ"], [86, "*"], [87, "hình ảnh nhiều"], [92, "thì với AI"], [93, "thực tế là nó tiết kiệm hơn rất là nhiều"], [94, "nó sẽ giúp mình tạo Ra những cái video"], [95, "*"]] },
+  { "id": "q4", "kind": "q", "card": "Lời khuyên cho doanh nghiệp\nđang phân vân\náp dụng AI?", "keep": [[97, "anh có lời khuyên nào"], [98, "*"], [99, "*"], [100, "*"]] },
+  { "id": "a4", "kind": "a", "end": true, "keep": [[101, "AI bây giờ nó đã phát triển"], [101, "rất là nhiều rồi"], [102, "những cái nỗi lo và"], [103, "những cái lỗi trước đó của"], [104, "AI như là bị Sai brand này nọ đồ"], [105, "*"], [106, "*"], [107, "*"], [108, "*"], [109, "*"]] }
+ ],
+ "broll": [
+  { "from": [14, "video"], "to": [16, "lớn"], "file": "VID_20261101_141121", "at": 112, "why": "AI clip trên màn hình lớn — video về AI… rất là lớn" },
+  { "from": [21, "với"], "to": [23, "mình"], "file": "VID_20261101_131937", "at": 11.5, "why": "ANH TIẾN bên laptop — thế hệ của mình… thế mạnh" },
+  { "from": [52, "nhân"], "to": [53, "thể"], "file": "VID_20261101_121617", "at": 2.0, "why": "học viên xem ảnh AI trên laptop — cho nhân viên tiếp xúc AI sớm" },
+  { "from": [54, "để"], "to": [55, "giờ"], "file": "VID_20261101_121022", "at": 8.0, "why": "cả lớp đang làm — nhịp và flow làm việc" },
+  { "from": [64, "kịch"], "to": [65, "hơn"], "file": "VID_20261101_131700", "at": 4.5, "why": "gõ laptop thủ công — kịch bản, video editor… thủ công" },
+  { "from": [66, "thì"], "to": [68, "Ra"], "file": "VID_20261101_143753", "at": 46, "why": "slide brief KitKat — AI director, QC hình ảnh AI" },
+  { "from": [69, "thì"], "to": [70, "mình"], "file": "VID_20261101_134200", "at": 21.0, "why": "ANH TIẾN xem phim AI — cơ hội mới, nâng tầm doanh nghiệp" },
+  { "from": [82, "mang"], "to": [84, "chính"], "file": "VID_20261101_133727", "at": 28, "why": "phim AI trên màn hình — chuyên nghiệp hơn" },
+  { "from": [92, "thì"], "to": [95, "hơn"], "file": "VID_20261101_150035", "at": 11, "why": "phim AI KitKat/King Kong — tiết kiệm… video chuyên nghiệp" },
+  { "from": [102, "những"], "to": [104, "đồ"], "file": "VID_20261101_145848", "at": 45.0, "why": "slide tham chiếu brand — lỗi sai brand" },
+  { "from": [105, "mình"], "to": [106, "Ra"], "file": "VID_20261101_143942", "at": 50.3, "why": "giảng viên đang giảng — kỹ năng kiểm soát chất lượng đầu ra" }
+ ]
+}

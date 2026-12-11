@@ -1,0 +1,24 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "premultiply": true,
+  "mau": {
+    "accent": "#E8412C",
+    "ink": "#0B0B0D",
+    "paper": "#F2F1EC",
+    "brand": "#111111",
+    "text": "#FFFFFF",
+    "muted": "#9A9A9A"
+  },
+  "safe": {
+    "top": 220,
+    "bottom": 1500,
+    "side": 100,
+    "tiktokRight": 140
+  },
+  "vung": {
+    "tren": { "y0": 240, "y1": 520 },
+    "duoi": { "y0": 1150, "y1": 1460 }
+  }
+}

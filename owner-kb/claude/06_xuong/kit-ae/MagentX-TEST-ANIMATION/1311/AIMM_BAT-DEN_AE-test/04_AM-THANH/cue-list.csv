@@ -1,0 +1,78 @@
+﻿frame (24 fps),giây,file,gain dB,thế giới âm thanh,để làm gì
+10,0.417,cartoon-tiny-plop-01.wav,-15.0,so,tab mới bật ra
+18,0.750,ui-pointer-tick-02.wav,-8,so,click vào ô prompt
+20,0.833,cartoon-tiny-plop-02.wav,-14.4,so,tab mới bật ra
+30,1.250,cartoon-tiny-plop-03.wav,-13.8,so,tab mới bật ra
+40,1.667,cartoon-tiny-plop-04.wav,-13.2,so,tab mới bật ra
+40,1.667,ui-keys-typing-01.wav,-11,so,gõ prompt phình to
+50,2.083,cartoon-tiny-plop-05.wav,-12.6,so,tab mới bật ra
+60,2.500,cartoon-tiny-plop-06.wav,-12.0,so,tab mới bật ra
+70,2.917,cartoon-tiny-plop-01.wav,-11.4,so,tab mới bật ra
+70,2.917,ui-pointer-tick-01.wav,-4,so,click Generate lần 39
+80,3.333,cartoon-tiny-plop-02.wav,-10.8,so,tab mới bật ra
+80,3.333,ui-pointer-tick-02.wav,-4,so,click Generate lần 40
+83,3.458,ui-computer-ping-01.mp3,-14.5,so,kết quả mới hiện
+90,3.750,cartoon-tiny-plop-03.wav,-10.2,so,tab mới bật ra
+90,3.750,ui-pointer-tick-03.wav,-4,so,click Generate lần 41
+93,3.875,ui-computer-ping-01.mp3,-14.0,so,kết quả mới hiện
+93,3.875,ui-interface-access-denied-01.mp3,-9,so,pill lỗi
+100,4.167,cartoon-tiny-plop-04.wav,-10.2,so,tab mới bật ra
+100,4.167,ui-pointer-tick-04.wav,-4,so,click Generate lần 42
+103,4.292,ui-computer-ping-01.mp3,-13.5,so,kết quả mới hiện
+110,4.583,cartoon-tiny-plop-05.wav,-10.2,so,tab mới bật ra
+110,4.583,ui-pointer-tick-01.wav,-4,so,click Generate lần 43
+113,4.708,ui-computer-ping-01.mp3,-13.0,so,kết quả mới hiện
+113,4.708,ui-interface-access-denied-01.mp3,-9,so,pill lỗi
+120,5.000,cartoon-tiny-plop-06.wav,-10.2,so,tab mới bật ra
+120,5.000,ui-pointer-tick-02.wav,-4,so,click Generate lần 44
+123,5.125,ui-computer-ping-01.mp3,-12.5,so,kết quả mới hiện
+130,5.417,cartoon-tiny-plop-01.wav,-10.2,so,tab mới bật ra
+130,5.417,ui-pointer-tick-03.wav,-4,so,click Generate lần 45
+133,5.542,ui-computer-ping-01.mp3,-12.0,so,kết quả mới hiện
+133,5.542,ui-interface-access-denied-01.mp3,-9,so,pill lỗi
+140,5.833,cartoon-tiny-plop-02.wav,-10.2,so,tab mới bật ra
+140,5.833,ui-pointer-tick-04.wav,-4,so,click Generate lần 46
+143,5.958,ui-computer-ping-01.mp3,-11.5,so,kết quả mới hiện
+150,6.250,cartoon-tiny-plop-03.wav,-10.2,so,tab mới bật ra
+150,6.250,ui-pointer-tick-01.wav,-4,so,click Generate lần 47
+150,6.250,glitch-data-shuffle-dropout-01.wav,-5,so,glitch đỉnh hỗn loạn
+153,6.375,ui-computer-ping-01.mp3,-11.0,so,kết quả mới hiện
+153,6.375,ui-interface-access-denied-01.mp3,-9,so,pill lỗi
+154,6.417,glitch-brief-broken-burst-01.wav,-6,so,glitch
+170,7.083,foley-light-switch-01.mp3,2,foley,công tắc đèn
+170,7.083,(tổng hợp) hum đèn tungsten 100 Hz + room tone,-27,foley,"đèn bật, im lặng trước khi nhạc vào"
+200,8.333,ambience-coffee-house-daytime-01.mp3,-13,thế giới Ayni,ambience quán: mở lúc breakout (200–280) và khi bước Final xong (452–500)
+214,8.917,whoosh-lens-rush-01.mp3,-7,foley,máy đẩy vào preview (dồn tới lúc tràn khung)
+240,10.000,impact-mid-film-thump-10.wav,-6,foley,thước phim tràn khung
+252,10.500,foley-cubes-tumbler-chink-01.mp3,-12,foley,đá trong ly (micro-action)
+282,11.750,whoosh-quick-spool-back-01.mp3,-8,foley,"đứng hình, lùi máy"
+297,12.375,whoosh-tape-rewind-01.mp3,-11,foley,kéo playhead tua về v0
+305,12.708,foley-photo-tick-01.mp3,-13,foley,đổi phiên bản khi tua
+308,12.833,foley-photo-tick-01.mp3,-13,foley,đổi phiên bản khi tua
+310,12.917,foley-photo-tick-01.mp3,-13,foley,đổi phiên bản khi tua
+313,13.042,foley-photo-tick-01.mp3,-13,foley,đổi phiên bản khi tua
+322,13.417,whoosh-firm-glide-brief-03.wav,-11,foley,panel bước 1 đáp
+338,14.083,foley-sheet-push-01.mp3,-7,foley,01 brief: kéo bố cục (giấy trượt)
+362,15.083,whoosh-firm-glide-brief-05.wav,-11,foley,panel bước 2 đáp
+365,15.208,ui-lens-aperture-tick-01.wav,-11,foley,02 visual: khóa character
+375,15.625,foley-film-lens-wind-01.mp3,-7,foley,02 visual: kéo đèn (vòng chỉnh lens)
+402,16.750,whoosh-firm-glide-brief-07.wav,-11,foley,panel bước 3 đáp
+408,17.000,foley-quick-scrawl-01.mp3,-8,foley,03 motion: vẽ tay đường máy
+424,17.667,foley-aperture-snap-01.mp3,-8,foley,03 motion: màn trập
+442,18.417,whoosh-firm-glide-brief-09.wav,-11,foley,panel bước 4 đáp
+450,18.750,whoosh-firm-glide-slowing-03.wav,-9,foley,04 final: rê puck màu (fader)
+478,19.917,bell-tiny-right-ding-01.mp3,-11,foley,04 final: export 100%
+482,20.083,whoosh-whoosh-pass-26.wav,-6,foley,card v4 bay vào thư viện (whip)
+496,20.667,impact-pure-light-sub-01.wav,-4,foley,card đáp vào lưới
+521,21.708,whoosh-light-glide-slowing-03.wav,-8,foley,lưới tách ra như tấm màn
+563,23.458,foley-sheet-push-01.mp3,-11,foley,card UNDERSTONE trượt vào
+600,25.000,glitch-trimmed-cut-01.mp3,-13,foley,bóng 50 tab nháy lại
+620,25.833,ui-lens-spin-tick-01.wav,-7,foley,nút L1 sáng lime
+630,26.250,ui-lens-spin-tick-01.wav,-7,foley,nút L2 sáng lime
+640,26.667,ui-lens-spin-tick-01.wav,-7,foley,nút L3 sáng lime
+650,27.083,ui-lens-spin-tick-01.wav,-7,foley,nút L4 sáng lime
+668,27.833,whoosh-whoosh-pass-26.wav,-7,foley,whip xuống L1
+682,28.417,impact-pure-light-sub-01.wav,-6,foley,nút L1 nở thành card
+800,33.333,ui-lens-aperture-tick-01.wav,-8,foley,nút CTA hiện
+880,36.667,ui-desk-pointer-press-01.mp3,0,foley,CÚ CLICK DUY NHẤT
+880,36.667,impact-mid-film-thump-10.wav,-3,foley,hit cuối cùng nhạc

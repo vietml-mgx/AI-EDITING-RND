@@ -1,0 +1,6 @@
+﻿TRAM 4 · PHASE 3 · LẦN 6 — sửa đoạn AI Media Mastery (45,8–50,7 s)
+Việt: "bỏ cái trắng trắng phía sau logo ai media mastery, đổi logo thành bản có sắc màu hơn, thêm glow và blur viền nhẹ"
+- bỏ mảng trắng sau logo
+- logo bản màu: Typo\Typo decor 2.png (dải chevron vàng → cam → hồng → tím, chữ trắng, nhãn "BY iamhhieu")
+- glow + blur viền mức 2 · Vừa (Việt chọn trên tờ so 3 mức): quầng mờ 28 / 55 %, glow 45 / 0,7 (loé mạnh lúc vào rồi dịu), blur viền 1,0
+- phần còn lại của video giữ nguyên lần 5

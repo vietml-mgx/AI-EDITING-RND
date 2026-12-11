@@ -1,0 +1,21 @@
+TRAM 4 · lần 9 · các ô đang dùng clip placeholder → cần thay footage gì (15/11)
+Placeholder hiện tại: tram_ai_draft480_A.mp4 (A, bản mờ 480p) và tram_ai_hd1080_B.mp4 (B, bản nét 1080p), đều chỉ dài ~6 s.
+Việt gửi footage theo SỐ ô, mình thay vào AE rồi render lại. Mốc giây tính theo video lần 9 (54,4 s).
+
+ 1  A-roll A1 · 2,2–4,3 s · thẻ "Seedance 2.5 · chưa đẹp" (đang A, vỡ ô + mờ)
+    → clip gen bằng Seedance 2.5 mà kết quả XẤU (mặt méo, vỡ, sai tay…). Khung vuông 1:1.
+ 2  A-roll A2 · 11,0–12,8 s · thẻ "đẹp" (đang B) → clip AI ĐẸP. Khung ngang ~3:2.
+ 3  A-roll A2 · 11,3–12,8 s · thẻ "xấu" (đang A, vỡ ô) → clip AI XẤU, cùng nhân vật / cảnh với ô 2 thì rõ nhất. Ngang ~3:2.
+ 4  MG2 · 15,4–17,5 s · polaroid "ảnh input" (đang B, AE làm mờ dần) → ẢNH INPUT nhân vật (nét, AE tự làm mờ) hoặc ảnh mờ thật. ~1:1.
+ 5  MG2 · 16,1–17,5 s · polaroid "video" (đang A, vỡ ô) → VIDEO KÉM gen từ ảnh input mờ ở ô 4. ~1:1.
+ 6–8  MG2 · 18,3–19,9 s · 3 thẻ "mỗi cảnh 1 mặt" (đang B, A, A đổi màu)
+    → 3 cảnh cùng nhân vật gen KHÔNG có character sheet, mỗi cảnh ra 1 khuôn mặt khác. Dọc ~2:3.
+ 9  MG2 · 19,5–22,4 s · ô "input nét" + ảnh nhỏ (đang B) → video Seedance 2.5 gen từ ảnh input NÉT + chính ảnh đó. ~5:7.
+10  MG2 · 19,5–22,4 s · ô "input mờ" + ảnh nhỏ (đang A, vỡ ô) → video Seedance 2.5 CÙNG PROMPT gen từ ảnh input MỜ + ảnh đó.
+    Cặp 9–10: cùng model, cùng prompt, chỉ khác ảnh input. ~5:7.
+11  MG4 · 29,5–33,1 s · clip mẫu Seedance 2.5 (đang B, slow-mo 200 %) → clip Seedance 2.5 NHIỀU CẢNH mà mặt vẫn giữ ổn định, ≥ 3,6 s. Dọc 9:16.
+12  MG4 · 33,1–36,3 s · clip mẫu Gemini Omni Flash 1.2 (đang A, slow-mo 160 %) → clip Omni Flash 1.2 nói THOẠI TIẾNG VIỆT, rõ khẩu hình, ≥ 3,2 s. Dọc 9:16.
+13  MG4 · 36,3–40,5 s · clip mẫu Kling 4.0 (đang A, slow-mo 200 %) → clip Kling 4.0 CHUYỂN ĐỘNG MẠNH (chạy, xoay người, camera bay), ≥ 4,2 s. Dọc 9:16.
+
+Không phải placeholder (đã là hình thật): character sheet Trâm (MG2 cảnh 2), ảnh anh Hiếu + logo AIMM động (MG5), footage A-roll, bầu trời Pexels.
+Nhãn "clip mẫu (thay sau)" dưới 3 clip MG4 sẽ gỡ khi có clip thật.

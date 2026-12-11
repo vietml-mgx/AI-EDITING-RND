@@ -1,0 +1,393 @@
+# rules.yaml — SOUND LAB lượt 2 (2026-12-11). Mỗi luật = 1 giá trị nguyên tử. evidence_level theo CARD_SCHEMA.
+- id: sound.delivery.integrated_lufs
+  value: -14
+  unit: "LUFS"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "BO-NAO §C8; gu-sfx-viet.md; I_nhac-sfx.md"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.integrated_tolerance
+  value: 0.5
+  unit: "LU"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner + lab đo ebur128 vs loudnorm lệch 0,1-0,14 LU (L3)"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.true_peak_max
+  value: -1
+  unit: "dBTP"
+  rule_type: universal
+  evidence_level: L2
+  source: "Spotify (official), Apple Podcasts (official), loudmeter (đo AAC/Opus)"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.true_peak_safe_with_limiter
+  value: -1.5
+  unit: "dBTP"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test biến thể D (TP đo -1,48)"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.delivery.youtube_official_lufs
+  value: "none_published"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L1
+  source: "support.google.com/youtube/answer/14106294 (2026-12-11)"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.youtube_observed_reference
+  value: -14
+  unit: "LUFS (turn-down only, third-party)"
+  rule_type: universal
+  evidence_level: L2
+  source: "iZotope; loudmeter.net; sounddesignrv.com"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.instagram_official_lufs
+  value: "none_published"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L2
+  source: "Meta ads guide; marxx.ai; sounddesignrv.com"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.tiktok_official_lufs
+  value: "unverified"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L0
+  source: "trang TikTok không đọc được; sounddesignrv: đo mâu thuẫn"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.apple_style_film
+  value: "-16 LUFS / -1.5 dBTP"
+  unit: "LUFS/dBTP"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "github.com/wilsonwu-ai/apple-demo-video"
+  card: sound.loudness-delivery-targets
+- id: sound.delivery.open_question_master_conflict
+  value: "VML 10_11 = -10.5 LUFS/+0.7 dBFS vs TRAM 4 = -13.9 LUFS/-1.4 dBTP"
+  unit: "-"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "D:/claude 05_kho-ref/107 DNA.md; gu-sfx-viet.md"
+  card: sound.loudness-delivery-targets
+- id: sound.limiter.oversample_factor
+  value: 4
+  unit: "x"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test (B fail -0.7 dBTP; C pass -0.98)"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.limiter.ceiling
+  value: -1.5
+  unit: "dBFS"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test D"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.limiter.attack_ms
+  value: 5
+  unit: "ms"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test (giá trị đã thử)"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.limiter.release_ms
+  value: 50
+  unit: "ms"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test (giá trị đã thử)"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.limiter.ffmpeg_alimiter_level
+  value: "0 (must disable auto-level)"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L3
+  source: "limiter-test E: level=1 -> I -13.1, TP +0.3"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.limiter.loudnorm_as_processor
+  value: "forbidden_for_music_final"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L3
+  source: "cycle01: loudnorm 1-pass LRA 5.3 -> 2.5"
+  card: sound.true-peak-limiter-oversampled
+- id: sound.duck.voice_minus_music_db
+  value: "8-12"
+  unit: "dB"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "BO-NAO §C6"
+  card: sound.music-under-voice-ducking
+- id: sound.duck.attack_ms
+  value: "80-150"
+  unit: "ms"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "I_nhac-sfx.md"
+  card: sound.music-under-voice-ducking
+- id: sound.duck.release_ms
+  value: "300-450"
+  unit: "ms"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "I_nhac-sfx.md"
+  card: sound.music-under-voice-ducking
+- id: sound.duck.sidechain_threshold_formula
+  value: "thr = voiceRMS - D*r/(r-1); measured depth exceeds formula by 1-3 dB"
+  unit: "dBFS"
+  rule_type: universal
+  evidence_level: L3
+  source: "duck-test C1-C6"
+  card: sound.music-under-voice-ducking
+- id: sound.duck.depth_tracks_voice_level
+  value: "voice -6 dB -> depth 12.3 -> 7.0 dB (thr -26, r 8)"
+  unit: "dB"
+  rule_type: universal
+  evidence_level: L3
+  source: "duck-test C1 vs C2"
+  card: sound.music-under-voice-ducking
+- id: sound.duck.level_voice_first
+  value: "required before sidechain ducking"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L3
+  source: "duck-test C2"
+  card: sound.music-under-voice-ducking
+- id: sound.sfx.visible_cause_required
+  value: true
+  unit: "bool"
+  rule_type: universal
+  evidence_level: L2
+  source: "owner BO-NAO §B3 + igly + bouncecolor + zella"
+  card: sound.sfx-visible-cause-only
+- id: sound.sfx.no_sfx_per_caption_change
+  value: true
+  unit: "bool"
+  rule_type: universal
+  evidence_level: L2
+  source: "owner gu-sfx-viet + igly"
+  card: sound.sfx-visible-cause-only
+- id: sound.sfx.max_prominent_per_window
+  value: 1
+  unit: "per 0.5 s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "BO-NAO §B3; I_nhac-sfx.md"
+  card: sound.sfx-density-limit
+- id: sound.sfx.max_overlap
+  value: 2
+  unit: "SFX"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "I_nhac-sfx.md"
+  card: sound.sfx-density-limit
+- id: sound.sfx.global_ceiling
+  value: "floor(duration_s/5)"
+  unit: "cut sounds"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "zellahq.com (third-party)"
+  card: sound.sfx-density-limit
+- id: sound.sfx.no_adjacent_cut_sfx
+  value: true
+  unit: "bool"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "zellahq.com"
+  card: sound.sfx-density-limit
+- id: sound.sfx.level_hit_db
+  value: -3.7
+  unit: "dB vs voice+music"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "gu-sfx-viet.md"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.level_whoosh_db
+  value: -16
+  unit: "dB vs voice+music"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "gu-sfx-viet.md"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.level_ui_db
+  value: -17
+  unit: "dB vs voice+music"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "gu-sfx-viet.md"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.level_mid_tier_db
+  value: "unknown (temp -10)"
+  unit: "dB"
+  rule_type: owner-preference
+  evidence_level: L0
+  source: "open question"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.sub_tail_max_s
+  value: 1.3
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "gu-sfx-viet.md"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.hits_per_video_max
+  value: 3
+  unit: "hits"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "sfx-stacks Recipe 5 (owner)"
+  card: sound.sfx-level-tiers
+- id: sound.sfx.align
+  value: "peak_not_file_start"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L2
+  source: "owner + igly + bouncecolor + zella"
+  card: sound.sfx-peak-alignment
+- id: sound.sfx.peak_offset_click_s
+  value: 0.01
+  unit: "s (median)"
+  rule_type: universal
+  evidence_level: L1
+  source: "igly (196 SFX)"
+  card: sound.sfx-peak-alignment
+- id: sound.sfx.peak_offset_whoosh_s
+  value: 0.16
+  unit: "s (median; range 0.03-0.85)"
+  rule_type: universal
+  evidence_level: L1
+  source: "igly"
+  card: sound.sfx-peak-alignment
+- id: sound.sfx.peak_offset_hit_s
+  value: 0.07
+  unit: "s (median)"
+  rule_type: universal
+  evidence_level: L1
+  source: "igly"
+  card: sound.sfx-peak-alignment
+- id: sound.sfx.riser_align
+  value: "end_on_event"
+  unit: "-"
+  rule_type: genre-convention
+  evidence_level: L2
+  source: "owner + zella + igly"
+  card: sound.sfx-stack-riser-hit
+- id: sound.sfx.sync_tolerance_frames
+  value: 1
+  unit: "frame @30"
+  rule_type: universal
+  evidence_level: L1
+  source: "zellahq (50 ms early reads sloppy)"
+  card: sound.sfx-visible-cause-only
+- id: sound.sfx.pop_peak_frame
+  value: "first-visible"
+  unit: "-"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "MOTION handoff + igly"
+  card: sound.sfx-stack-text-pop
+- id: sound.music.frames_per_beat
+  value: "60*fps/BPM"
+  unit: "frame"
+  rule_type: universal
+  evidence_level: L2
+  source: "math; owner I_nhac-sfx; wilsonwu-ai"
+  card: sound.music-first-bpm-grid
+- id: sound.music.clean_bpm_30fps
+  value: "90,100,120,150,180"
+  unit: "BPM"
+  rule_type: universal
+  evidence_level: L2
+  source: "math"
+  card: sound.music-first-bpm-grid
+- id: sound.music.clean_bpm_25fps
+  value: "100,125,150"
+  unit: "BPM"
+  rule_type: universal
+  evidence_level: L2
+  source: "math"
+  card: sound.music-first-bpm-grid
+- id: sound.music.clean_bpm_24fps
+  value: "80,90,96,120,144,160"
+  unit: "BPM"
+  rule_type: universal
+  evidence_level: L2
+  source: "math"
+  card: sound.music-first-bpm-grid
+- id: sound.music.grid_from_origin
+  value: "round(n*fpb) from first downbeat; never accumulate rounded values"
+  unit: "-"
+  rule_type: universal
+  evidence_level: L2
+  source: "math"
+  card: sound.music-first-bpm-grid
+- id: sound.jl.smoothing_offset_frames
+  value: "1-10"
+  unit: "frame"
+  rule_type: universal
+  evidence_level: L2
+  source: "firecut docs + valmera"
+  card: sound.jl-cut-audio-lead
+- id: sound.jl.dialogue_split_s
+  value: "0.5-2"
+  unit: "s"
+  rule_type: universal
+  evidence_level: L1
+  source: "valmera"
+  card: sound.jl-cut-audio-lead
+- id: sound.jl.observed_short_form_s
+  value: 0.3
+  unit: "s"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "CUT LAB DW4RO3nDZOB"
+  card: sound.jl-cut-audio-lead
+- id: sound.bridge.prelap_s
+  value: "0.5-2"
+  unit: "s"
+  rule_type: universal
+  evidence_level: L1
+  source: "valmera (applied to ambience by lab)"
+  card: sound.sound-bridge
+- id: sound.silence.gap_fast_edit_frames
+  value: "2-4"
+  unit: "frame @30"
+  rule_type: owner-preference
+  evidence_level: L0
+  source: "lab cycle01 Recipe 5"
+  card: sound.silence-before-hit
+- id: sound.silence.gap_music_led
+  value: "1 beat - 1 bar"
+  unit: "beat"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "faderpro (snippet)"
+  card: sound.silence-before-hit
+- id: sound.burst.per_cut_sfx
+  value: false
+  unit: "bool"
+  rule_type: creator-specific
+  evidence_level: L0
+  source: "inferred from owner density + zella pattern"
+  card: sound.burst-then-breathe-audio
+- id: sound.burst.hold_sfx_count
+  value: 0
+  unit: "cue"
+  rule_type: creator-specific
+  evidence_level: L0
+  source: "lab"
+  card: sound.burst-then-breathe-audio
+- id: sound.burst.voice_gap_fit
+  value: true
+  unit: "bool"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "CUT LAB DW4RO3nDZOB"
+  card: sound.burst-then-breathe-audio
+- id: sound.music.lift_on_commit_cut_db
+  value: 5.1
+  unit: "dB (third-party loudness envelope)"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "cutsheet.studio Linear Diffs"
+  card: sound.music-lift-on-cut

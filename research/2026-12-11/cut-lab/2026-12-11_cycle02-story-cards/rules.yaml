@@ -1,0 +1,345 @@
+# CUT LAB — rules.yaml (lượt 2, 2026-12-11). Luật nguyên tử cho AI editing agent.
+# rule_type: universal | owner-preference | genre-convention | creator-specific. evidence_level: L0–L4.
+- id: cut.rough.lead_s
+  value: 0.06
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.tail_mid_sentence_s
+  value: 0.17
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.tail_end_sentence_s
+  value: 0.24
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.silence_cut_min_s
+  value: 0.35
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.residual_gap_s
+  value: [0.04, 0.25]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.beat_len_s
+  value: [1.5, 4]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §3"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.visual_change_every_s
+  value: [2, 4]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §3"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.speaker_alone_max_s
+  value: 6
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §3"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.speaker_alone_max_info_s
+  value: [3, 4]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "style-nha-cong-sinh.md §1"
+  card: cut.rough-cut-house-rules
+- id: cut.rough.framing_change_position
+  value: "end_of_sentence"
+  unit: "enum"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "BO-NAO.md §A4"
+  card: cut.rough-cut-house-rules
+- id: cut.natural.pause_cut_min_s
+  value: 0.7
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "testimonial_template.md"
+  card: cut.rough-cut-house-rules
+- id: cut.natural.pause_keep_s
+  value: 0.3
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "testimonial_template.md"
+  card: cut.rough-cut-house-rules
+- id: cut.natural.min_fragment_s
+  value: 1.2
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "testimonial_template.md"
+  card: cut.rough-cut-house-rules
+- id: cut.burst.shot_len_frames_25fps
+  value: [3, 8]
+  unit: "frame@25"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "instagram.com/reel/DRueeCuDI01 + DW4RO3nDZOB"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.variant_a_frames_25fps
+  value: [8, 3, 3, 4, 5]
+  unit: "frame@25"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "instagram.com/reel/DRueeCuDI01 f0-f22"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.variant_b_frames_25fps
+  value: [3, 3, 12, 3, 3, 11]
+  unit: "frame@25"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "instagram.com/reel/DW4RO3nDZOB f93-f127"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.hold_ratio_min
+  value: 3
+  unit: "ratio"
+  rule_type: creator-specific
+  evidence_level: L0
+  source: "DRueeCuDI01 26/8 (1 quan sát)"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.start_after_last_word_max_s
+  value: 0.2
+  unit: "s"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "DW4RO3nDZOB 3.52→3.72 (Whisper ±0.2)"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.max_per_video
+  value: {open: 1, middle: 1}
+  unit: "count"
+  rule_type: creator-specific
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.hook-burst-then-hold
+- id: cut.burst.max_changes_per_frame
+  value: 1
+  unit: "count"
+  rule_type: universal
+  evidence_level: L2
+  source: "DRueeCuDI01 4/5 cuts"
+  card: cut.static-anchor-text-fast-cuts
+- id: cut.pacing.feel_shot_len_s
+  value: [0.12, 0.40]
+  unit: "s"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "ant.lon 2 reels"
+  card: cut.fast-to-feel-hold-to-understand
+- id: cut.pacing.understand_shot_len_s
+  value: [3.2, 9.5]
+  unit: "s"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "ant.lon 2 reels"
+  card: cut.fast-to-feel-hold-to-understand
+- id: cut.pacing.max_min_ratio_min
+  value: 20
+  unit: "ratio"
+  rule_type: creator-specific
+  evidence_level: L0
+  source: "3 reels measured 50-79"
+  card: cut.burst-then-breathe
+- id: cut.pacing.hold_overlay_change_s
+  value: [2, 4]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §3 + DW4RO3nDZOB"
+  card: cut.hold-vs-cut
+- id: cut.hold.read_time_per_text_block_s
+  value: 1.9
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "BO-NAO.md A3"
+  card: cut.hold-vs-cut
+- id: cut.hold.breath_moment_s
+  value: [1.5, 3]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "style-nha-cong-sinh.md"
+  card: cut.hold-vs-cut
+- id: cut.hold.post_payoff_s
+  value: [1, 2]
+  unit: "s"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.hold-vs-cut
+- id: cut.anchor_text.y_pct
+  value: [50, 56]
+  unit: "% height"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "ant.lon 2 reels"
+  card: cut.static-anchor-text-fast-cuts
+- id: cut.anchor_text.change_offset_from_cut_min_frames
+  value: 1
+  unit: "frame"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "DRueeCuDI01"
+  card: cut.static-anchor-text-fast-cuts
+- id: cut.safe_zone.reels_ads_pct
+  value: {top: 14, bottom: 35, sides: 6}
+  unit: "% frame"
+  rule_type: universal
+  evidence_level: L1
+  source: "Meta Ads Guide via koldflux.com"
+  card: cut.eye-trace-9x16
+- id: cut.eye_trace.max_gaze_jump_frac
+  value: 0.333
+  unit: "frame height"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.eye-trace-9x16
+- id: cut.eye_trace.smash_recovery_min_frames_25fps
+  value: 12
+  unit: "frame@25"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.eye-trace-9x16
+- id: cut.size.scale_lead_pct
+  value: 100
+  unit: "%"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §4 (tạm)"
+  card: cut.shot-size-by-sentence-role
+- id: cut.size.scale_push_pct
+  value: 109
+  unit: "%"
+  rule_type: owner-preference
+  evidence_level: L0
+  source: "CUT LAB nội suy"
+  card: cut.shot-size-by-sentence-role
+- id: cut.size.scale_punch_pct
+  value: 118
+  unit: "%"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §4 (tạm)"
+  card: cut.shot-size-by-sentence-role
+- id: cut.size.face_y_when_tight_pct
+  value: 40
+  unit: "% height"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "pacing-rules.md §4"
+  card: cut.shot-size-by-sentence-role
+- id: cut.size.max_steps_per_sentence
+  value: 3
+  unit: "count"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "DW4RO3nDZOB 0-3.72 s"
+  card: cut.shot-size-escalation
+- id: cut.size.no_double_escalation_without_pullback
+  value: true
+  unit: "bool"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.shot-size-escalation
+- id: cut.murch.weights_pct
+  value: {emotion: 51, story: 23, rhythm: 10, eye_trace: 7, plane_2d: 5, space_3d: 4}
+  unit: "%"
+  rule_type: universal
+  evidence_level: L2
+  source: "Murch, In the Blink of an Eye (trích đoạn)"
+  card: cut.rule-of-six-vertical
+- id: cut.decision.min_changed_dimensions
+  value: 1
+  unit: "count of {know,feel,expect}"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: story.pre-cut-question-set
+- id: cut.decision.triple_change_cuts_per_reel
+  value: [1, 3]
+  unit: "count"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: story.pre-cut-question-set
+- id: story.hook.questions_at_3s
+  value: 1
+  unit: "count"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: story.first-3s-information-control
+- id: story.hook.topic_known_by_s
+  value: 3
+  unit: "s"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB; Edits blog 4-s drop-off (L1)"
+  card: story.first-3s-information-control
+- id: story.hook.rehook_window_pct
+  value: [30, 70]
+  unit: "% duration"
+  rule_type: universal
+  evidence_level: L1
+  source: "Instagram Creators (re-hook)"
+  card: story.first-3s-information-control
+- id: cut.jl.j_lead_before_face_s
+  value: [0.2, 0.4]
+  unit: "s"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "DW4RO3nDZOB 4.80 vs 5.12"
+  card: cut.j-cut-l-cut
+- id: cut.jl.broll_in_after_answer_start_s
+  value: [1, 3]
+  unit: "s"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "testimonial_template.md"
+  card: cut.j-cut-l-cut
+- id: cut.match.primary_anchor_count
+  value: 1
+  unit: "count"
+  rule_type: universal
+  evidence_level: L1
+  source: "CapCut match-cut guide"
+  card: cut.match-cut
+- id: cut.match.anchor_position_tolerance_pct
+  value: 5
+  unit: "% frame"
+  rule_type: universal
+  evidence_level: L0
+  source: "CUT LAB"
+  card: cut.match-cut
+- id: cut.match.action_cut_after_motion_onset_frames
+  value: [1, 3]
+  unit: "frame"
+  rule_type: universal
+  evidence_level: L0
+  source: "direction from Smith & Henderson 2008 (L2)"
+  card: cut.match-cut

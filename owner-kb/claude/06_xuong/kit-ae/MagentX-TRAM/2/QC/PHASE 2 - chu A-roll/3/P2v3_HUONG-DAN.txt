@@ -1,0 +1,61 @@
+TRAM 2 · PHASE 2 — CHỮ TRÊN A-ROLL · LẦN 3 (14/11/2026) · làm lại theo feedback thứ 2 của Việt
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+FEEDBACK CỦA VIỆT → ĐÃ LÀM GÌ
+1. "Chữ trắng = SF Pro Display Bold, giảm letter spacing cho sát nhau nhưng không khó đọc"
+   → Chữ trắng SF Pro Display, tracking −28 (chữ trong 1 từ cách nhau 1 khe nhỏ, không dính).
+   LƯU Ý FONT: file SF-Pro-Display-Bold.otf đang cài trong máy bị gắn độ đậm 600 (trùng Semibold) nên After Effects KHÔNG nạp được bản Bold
+   (gọi "SFProDisplay-Bold" thì AE thay bằng Times New Roman — bản thử đầu của mình bị ra chữ có chân, đã phát hiện và sửa).
+   Cách mình làm: Semibold + viền cùng màu dày 1,5 % cỡ chữ. Mình đã đo nét chữ thật của 2 file: độ đậm này ≈ đúng Bold (lệch ~3 %).
+   Muốn Bold thật: cần 1 file SF Pro Display Bold chuẩn (độ đậm 700), ví dụ lấy từ bộ cài SF Pro chính chủ của Apple. Mình không tự cài font.
+2. "Chữ xanh vẫn Playfair Display, blur viền bằng gaussian blur nhẹ, feather 50 % và thêm glow"
+   → Playfair Display Italic mint #00F7A9 · Gaussian Blur ≈ 2 % cỡ chữ đặt Effect Opacity 50 % (lõi chữ vẫn nét, mép mềm lan ra 50 %) · Glow bán kính 0,3 × cỡ chữ, loé lúc từng từ đáp.
+   (Mình hiểu "feather 50 %" là mép mềm ở mức 50 %. Nếu Việt muốn mềm hơn / ít hơn thì nói con số, mình chỉnh 1 dòng.)
+3. "Không shadow cho tất cả chữ" → bỏ toàn bộ bóng đổ (kể cả bóng đậm ở cảnh cận của lần 2).
+4. "Cả clip dùng kỹ thuật chồng chữ như ant.lon" → 14/14 cụm đều chồng: 18 chỗ khoét (track matte đảo của bản sao có viền tròn, khe hở ≈ 5–8 px, mép khoét mềm).
+   Luật mình dùng: DÒNG DƯỚI ĐÈ LÊN DÒNG TRÊN (dòng dưới giữ nguyên, dòng trên bị khoét 1 khe theo hình dòng dưới) — chiều này giữ được dấu tiếng Việt của dòng dưới.
+5. "Chữ chỉ ở trên đầu phần hook, toàn bộ video xếp chữ dưới cằm"
+   → Hook (0–3,6 s): trên đầu. Còn lại: dưới cằm — cảnh rộng chân từ khoá ở y ≈ 71 % khung, cảnh cận ở y ≈ 68 %. Logo AI MEDIA MASTERY cũng chuyển xuống dưới cằm.
+6. "Animation chữ đa dạng hơn, tìm unique text animation" → mình xem các pin Pinterest "unique text animation" (Text Showcase Animation, The Titles, Kinetic Text,
+   Dynamic Typography Animation) + bài dạy của ant.lon, chọn 11 kiểu hợp chữ clean và mỗi kiểu khớp NGHĨA của từ:
+   càng mờ ......... nhoè → nét chậm (đúng nghĩa "mờ")          càng tốt ........ trượt lên từ sau mặt nạ, nét căng
+   trâm ............ chữ giãn rộng rồi khép lại                   fail ............ đập xuống rồi lệch nghiêng như biển hỏng
+   seedance 2.5 .... vạch mint quét ngang, chữ hiện sau vạch      chất lượng thấp . hiện dạng vỡ ô (chất lượng thấp) rồi nét dần
+   đúng cách ....... từng từ trượt lên sau mặt nạ                 mất tiền ........ lúc ra từng ký tự rơi xuống (mất)
+   bản nháp ........ viền nét mảnh hiện trước rồi mới đổ đặc      5 lần ........... số đếm 1 → 5
+   chưa đủ, ít lần . từng ký tự cuộn lên                          đúng chỗ ........ trượt vào, vượt nhẹ rồi khớp đúng chỗ
+   tiết kiệm ....... giãn rồi khép                                 nhắn tin ........ gõ từng ký tự có con trỏ nhấp nháy
+   Chữ trắng nhỏ: hiện theo từng từ (mờ + nhoè → nét). Tờ "P2v3_11-kieu-animation.jpg" = mỗi hàng 1 kiểu, 6 khung.
+
+FILE TRONG THƯ MỤC NÀY
+1. P2v3_xem-thu_cat-tho+chu+nhac.mp4         BẢN GHÉP để xem thử (1080×1920): cat_tho + lớp chữ lần 3 + mix nhạc Phase 1.
+   P2v3_xem-thu_ban-nhe-dien-thoai.mp4       Bản nhẹ 720×1280.
+2. P2v3_LOP-CHU_ProRes4444_2160x3840.mov     LỚP CHỮ để tự ghép với footage gốc: ProRes 4444 alpha (premultiplied), dài cả clip. Đặt ở 0:00, track trên A-roll, Scale 100 %.
+   P2v3_LOP-CHU_ProRes4444_1080x1920.mov     Bản dựng gốc 1080×1920 (bản 2160×3840 là bản phóng 2× từ bản này).
+3. P2v3_demo-sheet.jpg                       15 khung: toàn bộ cụm chữ + logo.
+   P2v3_11-kieu-animation.jpg                Dải chuyển động: mỗi hàng 1 kiểu animation.
+Thư mục 1 và 2 = các lần trước (giữ để đối chiếu).
+
+14 CỤM (giây · chữ trắng trên / TỪ KHOÁ / chữ trắng dưới)
+ 0,1–3,6   video AI mà / CÀNG MỜ + càng tốt / nghe sai sai ha.       (hook, trên đầu)
+ 4,2–6,0   mình là / TRÂM / đến từ magentx                            (cận)
+ 6,5–8,4   lần gen đầu tiên / FAIL
+11,4–13,1  model xịn như / SEEDANCE 2.5
+13,7–15,4  cứ thử bản / CHẤT LƯỢNG THẤP / trước                       (cận)
+15,9–17,2  thử cũng phải / ĐÚNG CÁCH
+17,3–18,7  MẤT TIỀN / 2 lần á nha.
+27,5–29,1  anh hiếu chỉ mình / BẢN NHÁP                               (cận)
+29,1–30,6  rẻ hơn khoảng / 5 LẦN                                      (cận)
+37,7–39,0  nhiêu đó thôi thì / CHƯA ĐỦ                                (cận)
+43,0–44,2  logo AI MEDIA MASTERY (dưới cằm)
+49,0–49,9  sửa / ĐÚNG CHỖ  ·  49,9–51,2  thử / ÍT LẦN  ·  51,2–52,4  vậy mới là / TIẾT KIỆM / thiệt nha.   (cận)
+52,5–55,8  và hãy / NHẮN TIN / cho tụi mình (giữ tới frame cuối)
+Mọi từ hiện đúng frame nó được nói (mốc máy khớp, ±1–2 frame).
+
+NÓI THẲNG NHỮNG CHỖ CÒN YẾU
+- Không còn bóng nên ở cảnh cận (áo kem) chữ trắng chìm hơn trước khi grade. Mình thử mô phỏng grade tối teal (−20 % sáng): đọc được nhưng vẫn nhạt.
+  Sau khi Việt grade mà vẫn chìm thì có 3 cách: tăng cỡ chữ trắng · đổi chữ trắng ở cảnh cận sang mint · thêm lại bóng rất mỏng (cần Việt cho phép vì Việt đã dặn không shadow).
+- Chồng chữ toàn clip nên vài chỗ khe khoét ăn vào chữ trắng nhỏ: "thử cũng phải" (chữ đ của "đúng" khoét vào "cũng"), "lần gen đầu tiên" (chữ f khoét vào "tiên"),
+  "mình là" (dấu mũ của "trâm"). Vẫn đọc được nhưng rối hơn; cụm nào Việt thấy rối thì mình giảm độ chồng riêng cụm đó.
+- Lớp 4K là bản phóng 2× từ bản dựng 1080. Mình không nghe được tiếng: độ khớp chữ–lời dựa vào mốc máy.
+- Chưa cho agent chấm chéo (Việt trực tiếp QC).

@@ -1,0 +1,54 @@
+﻿=== BẢN v03 (tối 13/11) — ĐANG CHỜ VIỆT DUYỆT TEST ===
+Việt xem v02 rồi yêu cầu: bám ref 2 (Secureframe) tới 85 %, không dùng hình Ayni / anh Hiếu, sửa keyframe.
+Việt đã chốt: hồi 1 tối + hổ phách như ref 2 · nhân vật chính = "khung hình kính 3D" (render Blender) · duyệt styleframe + test 8 s trước.
+03_XUAT\v03_test\   AIMM_BATDEN_v03_TEST-8s_…mp4 (frame 120–312, tiếng tạm lấy từ mix v02) · BATDEN_v03_styleframe_12-canh.jpg · 2 tờ soát dày · file hình gốc ProRes.
+02_PROJECT-AE\      BATDEN_v03.aep (comp V3_MASTER; cảnh V3_GEN, V3_ON; styleframe SF_01…SF_12). footage\kinh\R1|R2|R3 = 3 chuỗi PNG khối kính có alpha.
+05_SCRIPT\v03\      kit3.jsx (bộ keyframe mới + sân khấu 2 tông) · c1_gen · c2_batden · sf_all · c9_master · blender\kinh.py. Thứ tự chạy: c1 → c2 → sf_all → c9.
+Chưa làm ở v03: chuyển động cho 7 cảnh còn lại, shot kính riêng cho 4 bước, SFX theo hình mới, bản đủ 40 s.
+Lưu ý ổ G: chép file lên G phải so hash với bản gốc (đã có 1 khung PNG hỏng khi chép, đã chép lại).
+
+=== BẢN v02 (chiều 13/11) ===
+AIMM · "BẬT ĐÈN" · SaaS animation 40 s · 9:16 · bản test dựng 100 % bằng After Effects 2027 (script) · 13/11/2026
+Brief: ..\BRIEF_AIMM_SaaS-Animation_BAT-DEN_v1.md · Nhạc gốc: ..\1113 (1).WAV
+
+THƯ MỤC
+01_REF          Bảng 5 ref đã gửi Việt chọn. Việt chọn DNA 2 + 3 (Secureframe + "Everything starts with a cursor").
+02_PROJECT-AE   BATDEN_v01.aep — mở bằng After Effects 2027. Comp chính: BATDEN_MASTER.
+03_XUAT         Video xem (MP4 20 Mbps + bản nhẹ xem điện thoại), master ProRes 422 (profile chuẩn, CHƯA phải HQ), 3 still, tờ soát 24 bar.
+                _render\ = file hình gốc từ aerender (v02 footage thật, v01 bản vector cũ), chưa có tiếng.
+04_AM-THANH     Nhạc đã cắt 40 s (144 BPM), SFX riêng, bản mix -14 LUFS, cue-list.csv, SFX-da-dung\ (chép từ G:\Duc Viet\SFX).
+05_SCRIPT       Toàn bộ script dựng (.jsx) + copy.json (chữ). Chạy lại theo thứ tự: a1 → b1 → b2 → b3a → b3b → b5 → m_master.
+
+CẤU TRÚC PROJECT AE
+BATDEN_MASTER (40 s, 24 fps, 960 frame)
+  ├ A1_MAY        0–160    hồi 1: light-mode, máy đứng chết, linear / cắt cứng, không lime
+  ├ S2_BATDEN     160–320  tắt đèn → bật đèn (hổ phách → teal) → breakout → tua lại
+  ├ S3_QUYTRINH   320–600  4 bước (mỗi bước 1 bar) → thư viện → card Hiếu
+  └ S5_LOTRINH    600–960  lộ trình 4 level → card Level 1 → 1 cú click → lockup + URL
+Mỗi cảnh tối có null "CTRL" với 4 slider: focusZ (mặt phẳng nét), khau (khẩu độ = độ mờ DOF), rung (rung cầm tay), am (pha hổ phách).
+Sửa nhịp tab hồi 1: slider "tabs" trên CTRL của A1_MAY. Sửa chữ: 05_SCRIPT\copy.json rồi chạy lại script.
+Mỗi panel bước (P_STEP1–4) có layer "TAY": con trỏ "bạn" bám theo điểm này trong không gian 3D.
+
+LƯỚI NHỊP (khác brief, lý do bên dưới)
+Nhạc Việt đưa là 142 BPM, brief ghi 120 BPM. Mình kéo nhạc +1,4 % lên 144 BPM để 1 phách = đúng 10 frame, 1 bar = 40 frame, 24 bar = đúng 40 s.
+Bar 1–2 hook tab · bar 3–4 "47 lần generate" · bar 5 (160) tắt đèn, 170 bật đèn · bar 6 (200) nhạc vào · bar 7 (240) thước phim tràn khung
+bar 8 (280) tua lại · bar 9–12 (320–480) 4 bước · bar 13 thư viện · bar 14–15 Hiếu · bar 16–17 lộ trình · bar 18–20 Level 1 · bar 21 nút CTA hiện · bar 23 (880 = 36,67 s) CLICK.
+Nhạc cắt ở ranh giới bar: build → 1 bar lặng → drop 1 → breakdown → drop 2 → cú boom cuối của bài.
+
+NHỮNG CHỖ CẦN VIỆT BIẾT / CHỐT
+1. Font: After Effects KHÔNG nạp được file "SFU Futura Regular" (file Regular, Book, Light khai cùng thông số nên Adobe chỉ nhận Book).
+   Bản này dùng SFU Futura Book (mảnh hơn Regular khoảng 10 %). Muốn đúng Regular: cho phép mình cài 1 bản Regular đổi tên nội bộ, rồi đổi biến FUT trong kit.jsx.
+2. Chữ viết thường theo style nhà, giữ nguyên câu của copy deck. "AI", "L1–L4", "599K" để hoa cho đọc đúng nghĩa. Từ nhấn dùng Playfair Display Italic.
+3. Footage (bản v02): Việt chê hình vẽ vector nên đã đổi sang FOOTAGE THẬT có sẵn của MagentX, nằm trong 02_PROJECT-AE\footage\:
+   - ayni_v4.mp4: shot Ayni ngồi ở quán (video quảng cáo "Hẹn hò…", giây 41,25–46,15), cắt dọc 9:16 từ nguồn 1024×576 nên hơi mềm khi tràn khung.
+     Đã bỏ dải phụ đề phía dưới và đệm 320 px bokeh phía trên để mặt nằm giữa khung, chữ không đè mặt.
+   - v3 / v2 / v1 làm lùi từ chính shot đó trong AE (bỏ grade → đứng hình → làm phẳng sáng). v0 "AI look" = mặt Ayni chính diện làm mịn da + phẳng sáng (4 bản cho 4 ô hồi 1).
+   - hieu_card.jpg: ảnh thật anh Hiếu (tấm polaroid Việt đưa cho xưởng). tile_01…12.mp4: clip cắt từ video Ayni + TVC MagentX.
+   - LƯU Ý QUYỀN DÙNG: các video nguồn là quảng cáo MagentX làm cho khách (có MoMo, VinFast). Mình đã né shot có logo / chữ, nhưng trước khi chạy ads cần xác nhận quyền dùng từng clip.
+   - Thay footage khác: thả file vào comp AYNI_v4 / AYNI_v0 / TILE_x / HIEU_ANH, hoặc thay file trong thư mục footage rồi chạy lại script.
+   - Bản vector cũ còn trong script (tự dùng lại nếu xoá thư mục footage) và trong 03_XUAT\_render\BATDEN_video_v01_ban-vector.mov.
+4. Nội dung panel 01 BRIEF ("chờ một tin nhắn không đến"…) là mình tự đặt cho khớp hình vẽ; brief ghi Việt sẽ gửi sau.
+5. Màu: lime #D5F512 và hồng #F84088 lấy mẫu từ bộ Typo AIMM (Lv1–LV4). Brief ghi 2 mã này còn chờ chốt.
+6. Lockup cuối dùng Typo-07 (AI MEDIA MASTERY trắng) + chữ "by hiếu · magentx". Bản "Typo decor 2" có tag hồng nên không dùng (brief: từ hồi 3 không còn đỏ/hồng).
+7. Nhạc: chưa rõ license (brief yêu cầu license quảng cáo trả phí). SFX từ kho EditAtlas: trang không ghi giấy phép → trước khi chạy ads nên kiểm lại.
+8. Chưa làm: hook H2 / H3, cutdown 18 s, end card B, bản 4:5, bản textless, VO.

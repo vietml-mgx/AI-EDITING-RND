@@ -1,0 +1,12 @@
+{
+  "name": "editor-thoidaimoi",
+  "description": "Bộ skill dựng motion graphics trong After Effects bằng keyframe, kèm kho ref (nội bộ MagentX)",
+  "owner": { "name": "MagentX" },
+  "plugins": [
+    {
+      "name": "editor-thoidaimoi",
+      "source": "./plugins/editor-thoidaimoi",
+      "description": "Dựng MG trong After Effects: luật keyframe, workflow chốt look → chốt timecode → dựng → QC chéo, kho ref"
+    }
+  ]
+}

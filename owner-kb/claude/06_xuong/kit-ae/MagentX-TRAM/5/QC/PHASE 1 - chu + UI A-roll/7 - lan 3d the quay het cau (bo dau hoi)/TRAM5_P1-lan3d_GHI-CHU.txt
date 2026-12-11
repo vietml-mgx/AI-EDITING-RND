@@ -1,0 +1,6 @@
+TRAM 5 · PHASE 1 · LẦN 3d (15/11)
+- Bỏ các dấu ? ở 'mình mới hiểu vì sao'.
+- 6 thẻ lớp học quay quanh đầu tiếp tới hết câu 'mình mới hiểu vì sao' (5,13 s) rồi mờ đi.
+- Motion blur cả video nhẹ hơn (màn trập 160° → 120°).
+- Phần khác giữ lần 3c (chuyển cảnh X, glow mint quét).
+FILE: TRAM5_P1-lan3d_aroll.mp4 · _nhe.mp4 · TRAM5_P1-lan3d_the-quay-2-5s.jpg

@@ -1,0 +1,15 @@
+test,input,steps,expected,actual,time_s,pass_fail,notes
+shot-T1,synthetic mpeg4 640x360 25fps 12.32s 9 known cuts,scdet t=10 min_gap=2,9/9 cuts ±1f,7/9 (missed f173 red->gradients score 7.6; f258 grey->grey 3.5); 0 false,0.44,FAIL (recall 0.78),limitation of scdet; documented
+shot-T2,same,scdet t=5,>=8/9,8/9 0 false MAE 0f,0.44 (offline from scores),PASS,
+shot-T3,same,scdet t=2..3,9/9,9/9 + 1 false (f281 life),0.44,PASS (P 0.90),
+shot-T4,BBB 20s 1080p30 H.264 (CC-BY 3.0),proxy ProRes via Remotion + scdet t=10,cuts visually correct,6 cuts / 7 shots all distinct on contact sheet; recall unknown,3.93,PASS (precision visual),no ground truth
+whisper-T1,harvard.MP3 23.48s EN mp3 (MPL-2.0 repo),whisper_words.py large-v3-turbo CPU 12 thr,text = Harvard list1 s1-6,43 words; 1 word differs (pastor/pastore),5.9 load + 23.5 transcribe,PASS,RTF 1.00 i5-12400F
+whisper-T0,same,whisper CLI --model name --model_dir shared,run,checksum mismatch -> re-download attempt; killed; model unchanged,—,FAIL (unsafe),tool withdrawn
+roughcut-T1,harvard.words.json,tight,cuts at 5 gaps >=0.35; lead 0.06 tail 0.24,6 segs removed 28.5%; seg1 in 0.78 (=0.84-0.06) out 3.90 (=3.66+0.24),<0.1,PASS,
+roughcut-T2,harvard.words.json,natural,gap 0.66 kept; others cut keep 0.3,5 segs removed 26.9%,<0.1,PASS,
+vifont-T1,15 OFL fonts (TYPE LAB Vault) + arial + segoeui,vi-font-check.js,same as TYPE _coverage.json,15/15 identical; arial/segoeui PASS,0.10,PASS,
+vifont-T2,cambria.ttc,vi-font-check.js,clear error,ERROR TTC not supported,—,PASS,
+vifont-T3,Jost (missing 92),Render-ViSpecimen.ps1,missing glyphs visible,glyphs drawn via GDI+ fallback (looks complete),—,FAIL (method),specimen cannot prove coverage
+safebox-T1..7,synthetic layouts,--self-test,7 expected verdicts,7/7,<0.1,PASS,
+corpus-T1..21,fixture tmp dir,test_build_corpus.py,21 expected codes,21/21,~0.3,PASS,
+corpus-run1,6 labs cycle02 03:48,build_corpus.py,—,57 cards 53 valid 162 rules 158 examples 37 errors,0.53,—,

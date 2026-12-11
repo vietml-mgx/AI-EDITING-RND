@@ -1,0 +1,296 @@
+{
+ "_note": "NOT RUN (2026-12-11). Prepared while After Effects was unavailable. Before running: create the AE lock file (AGENTS.md 5c rule 1), confirm ae_status, and confirm the open project is saved. Run with: node <RND-ROOT>\\_shared\\tools\\mcp-call.mjs <this file> <out.json>",
+ "command": "C:\\Users\\V2-M4\\AppData\\Local\\OpenClawGatewayMSIX\\agent-node\\node-v24.22.3-win-x64\\node.exe",
+ "args": [
+  "C:\\Users\\V2-M4\\.surehand\\ae\\server\\surehand-ae.mjs"
+ ],
+ "timeoutMs": 240000,
+ "textChars": 60000,
+ "calls": [
+  {
+   "tool": "ae_status",
+   "arguments": {}
+  },
+  {
+   "tool": "ae_run_script",
+   "arguments": {
+    "code": "/*\n  TL01_random-flicker-reveal.jsx\n  TYPE LAB - Cycle 01 (2026-12-11) - Recipe 1: Random Flicker Reveal\n  STATUS: NOT RUN. Written while After Effects was unavailable. Nothing in this file has been executed.\n  Target: After Effects 2027 (27.0), ExtendScript (ES3). File is ASCII only; Vietnamese text uses \\uXXXX escapes.\n\n  WHAT IT BUILDS\n    Two comps, 1080x1920, 30 fps, 3 s, background solid #022A32:\n      TL01_flicker_REF_1080x1920_30fps  : \"randomize\" (serif italic) + \"text flicker\" (sans)  -> compare with R&D 001 frames\n      TL01_flicker_VI_1080x1920_30fps   : Vietnamese words (diacritics check with the house fonts)\n    Each text layer gets ONE text animator:\n      Animator Opacity = 0 %\n      Range Selector Start: 0 % -> 100 % (linear keyframes)\n      Advanced > Randomize Order = On\n      Advanced > Random Seed keyframed 0 -> N (about one step per frame)\n    Optional Glow effect (values are L0 guesses, see TEST-PLAN).\n\n  HOW TO RUN (when After Effects is available again; follow AGENTS.md 5c: lock file first)\n    A) Surehand MCP ae_run_script: code = <this whole file> + \"\\nreturn TL01_RESULT;\"   (args optional, see TL01_DEFAULTS)\n    B) File > Scripts > Run Script File... : the result object is printed with $.writeln (ExtendScript Toolkit / VS Code console).\n\n  RULES RESPECTED\n    - Font is set explicitly and looked up in app.fonts first. If a house font is missing, the script uses a NAMED fallback\n      and reports houseFontOK=false. It never relies on the silent Times New Roman substitution.\n    - Every value returned is read back from the project BEFORE app.project.save() (saving invalidates object references).\n    - Property references are re-fetched by path after each addProperty (old references can become \"Object is invalid\").\n    - Function names are prefixed TL01_ (functions with the same name in two evaluated files overwrite each other).\n*/\n\nvar TL01_DEFAULTS = {\n    savePath: \"D:/r&d OpenClaw/EDITING LAB/01_TYPE-LAB/2026-12-11_cycle01-type-system/02_projects/2026-12-11_tl01_random-flicker-reveal.aep\",\n    save: true,\n    newProject: true,          // only if the open project is clean; otherwise the script aborts without touching anything\n    width: 1080, height: 1920, fps: 30, durationSec: 3,\n    bgColor: [2 / 255, 42 / 255, 50 / 255],   // #022A32 (owner brand colour, source: BO-NAO.md)\n    textColor: [1, 1, 1],\n    startFrame: 6,             // frames 0-5 stay empty so the first render frame proves \"nothing visible yet\"\n    serifStyle: \"Italic\",      // reference uses a serif italic. House default is UPRIGHT until the owner decides (open question)\n    glow: true,\n    glowThresholdPct: 60, glowRadius: 25, glowIntensity: 1,   // L0 guesses from R&D 001, to be tuned by eye\n    sets: [\n        { id: \"REF\",\n          line1: { text: \"randomize\",    role: \"serif\", fontSize: 170, tracking: -30, maxWidthPct: 70, centerYPct: 24, delay: 0,  revealFrames: 14, seedEnd: 15 },\n          line2: { text: \"text flicker\", role: \"sans\",  fontSize: 110, tracking: -20, maxWidthPct: 52, centerYPct: 31, delay: 10, revealFrames: 24, seedEnd: 25 } },\n        { id: \"VI\",\n          line1: { text: \"ng\\u1eabu nhi\\u00ean\",          role: \"serif\", fontSize: 170, tracking: -30, maxWidthPct: 70, centerYPct: 24, delay: 0,  revealFrames: 14, seedEnd: 15 },\n          line2: { text: \"ch\\u1eef nh\\u1ea5p nh\\u00e1y\", role: \"sans\",  fontSize: 110, tracking: -20, maxWidthPct: 52, centerYPct: 31, delay: 10, revealFrames: 24, seedEnd: 25 } }\n    ]\n};\n\n/* ---------- generic helpers ---------- */\n\nfunction TL01_merge(base, over) {\n    var out = {}, k;\n    for (k in base) { if (base.hasOwnProperty(k)) { out[k] = base[k]; } }\n    if (over) { for (k in over) { if (over.hasOwnProperty(k)) { out[k] = over[k]; } } }\n    return out;\n}\n\nfunction TL01_lower(s) { return String(s).toLowerCase(); }\n\n/* Find a font. cands = [{family:\"...\", style:\"...\"} | {ps:\"PostScriptName\"} | {familyContains:\"...\", style:\"...\"}]\n   Returns {ps, family, style, candidateIndex} or null. Substitute fonts are rejected. */\nfunction TL01_findFont(cands, log) {\n    var i, c, arr, f, g, k, groups, fam, sty;\n    for (i = 0; i < cands.length; i++) {\n        c = cands[i]; f = null;\n        try {\n            if (c.ps) {\n                arr = app.fonts.getFontsByPostScriptName(c.ps);\n                if (arr && arr.length > 0) { f = arr[0]; }\n            } else if (c.family) {\n                arr = app.fonts.getFontsByFamilyNameAndStyleName(c.family, c.style);\n                if (arr && arr.length > 0) { f = arr[0]; }\n            } else if (c.familyContains) {\n                groups = app.fonts.allFonts;\n                for (g = 0; g < groups.length && !f; g++) {\n                    for (k = 0; k < groups[g].length; k++) {\n                        fam = TL01_lower(groups[g][k].familyName);\n                        sty = TL01_lower(groups[g][k].styleName);\n                        if (fam.indexOf(TL01_lower(c.familyContains)) >= 0 && sty === TL01_lower(c.style)) { f = groups[g][k]; break; }\n                    }\n                }\n            }\n        } catch (e) { log.push(\"font lookup error for candidate \" + i + \": \" + e.toString()); }\n        if (f) {\n            var sub = false;\n            try { sub = f.isSubstitute; } catch (e2) { sub = false; }\n            if (!sub) { return { ps: f.postScriptName, family: f.familyName, style: f.styleName, candidateIndex: i }; }\n            log.push(\"candidate \" + i + \" resolved to a substitute font, rejected\");\n        }\n    }\n    return null;\n}\n\n/* House font candidates. Index 0..houseCount-1 are house fonts; the rest are NAMED fallbacks (reported, never silent). */\nfunction TL01_fontPlan(serifStyle) {\n    return {\n        sans: { houseCount: 3, cands: [\n            { familyContains: \"sfu futura\", style: \"Regular\" },\n            { familyContains: \"futura\", style: \"Regular\" },\n            { familyContains: \"futura\", style: \"Book\" },      // owner note: in AE the Regular file did not load, Book was used\n            { family: \"Inter\", style: \"Regular\" },            // fallback (installed in the agent account, registry check 2026-12-11)\n            { family: \"Arial\", style: \"Regular\" } ] },\n        serif: { houseCount: 1, cands: [\n            { family: \"Playfair Display\", style: serifStyle },\n            { family: \"Georgia\", style: serifStyle },         // fallback\n            { family: \"Times New Roman\", style: serifStyle } ] }   // explicit, reported fallback\n    };\n}\n\nfunction TL01_keys(p, fps) {\n    var a = [], k;\n    for (k = 1; k <= p.numKeys; k++) { a.push({ frame: Math.round(p.keyTime(k) * fps), value: p.keyValue(k) }); }\n    return a;\n}\n\n/* List every property of a group with name + matchName + value: self-documenting read-back. */\nfunction TL01_dump(group) {\n    var a = [], i, p, v;\n    for (i = 1; i <= group.numProperties; i++) {\n        p = group.property(i); v = null;\n        try { if (p.propertyType === PropertyType.PROPERTY) { v = p.value; } } catch (e) { v = \"unreadable\"; }\n        a.push({ name: p.name, matchName: p.matchName, value: v });\n    }\n    return a;\n}\n\n/* Get a child property by matchName, then by English display name. Throws with the list of what exists. */\nfunction TL01_child(group, matchName, displayName) {\n    var p = null;\n    try { p = group.property(matchName); } catch (e) { p = null; }\n    if (!p && displayName) { try { p = group.property(displayName); } catch (e2) { p = null; } }\n    if (!p) { throw new Error(\"Property not found: \" + matchName + \" / \" + displayName + \". Available: \" + TL01_dump(group).toSource()); }\n    return p;\n}\n\n/* Path getters: always re-fetch, never keep references across addProperty calls. */\nfunction TL01_animators(layer) { return layer.property(\"ADBE Text Properties\").property(\"ADBE Text Animators\"); }\nfunction TL01_anim(layer) { return TL01_animators(layer).property(1); }\nfunction TL01_sel(layer) { return TL01_anim(layer).property(\"ADBE Text Selectors\").property(1); }\nfunction TL01_adv(layer) { return TL01_sel(layer).property(\"ADBE Text Range Advanced\"); }\n\n/* ---------- build one text line ---------- */\n\nfunction TL01_buildLine(comp, cfg, fontInfo, A, warnings) {\n    var W = A.width, H = A.height, fps = A.fps;\n    var layer = comp.layers.addText(cfg.text);\n    layer.name = \"TXT_\" + cfg.role + \"_\" + cfg.text.replace(/[^a-zA-Z0-9]+/g, \"-\");\n\n    var sp = layer.property(\"ADBE Text Properties\").property(\"ADBE Text Document\");\n    var doc = sp.value;\n    doc.font = fontInfo.ps;\n    doc.fontSize = cfg.fontSize;\n    doc.applyFill = true; doc.fillColor = A.textColor;\n    doc.applyStroke = false;\n    doc.tracking = cfg.tracking;               // AE tracking unit = 1/1000 em. -20 = -0.02 em, -30 = -0.03 em (owner values)\n    doc.justification = ParagraphJustification.CENTER_JUSTIFY;\n    sp.setValue(doc);\n\n    // fit width: shrink font size until the ink width is <= maxWidthPct of the comp width\n    var maxW = W * cfg.maxWidthPct / 100, rect, guard = 0;\n    rect = layer.sourceRectAtTime(0, false);\n    while (rect.width > maxW && guard < 6) {\n        doc = sp.value;\n        doc.fontSize = Math.floor(doc.fontSize * maxW / rect.width);\n        sp.setValue(doc);\n        rect = layer.sourceRectAtTime(0, false);\n        guard++;\n    }\n\n    // centre the ink box on (W/2, centerYPct)\n    var tr = layer.property(\"ADBE Transform Group\");\n    tr.property(\"ADBE Anchor Point\").setValue([rect.left + rect.width / 2, rect.top + rect.height / 2, 0]);\n    tr.property(\"ADBE Position\").setValue([W / 2, H * cfg.centerYPct / 100, 0]);\n\n    // ---- text animator: Opacity 0 % ----\n    TL01_animators(layer).addProperty(\"ADBE Text Animator\");\n    TL01_anim(layer).name = \"TL flicker - opacity 0\";\n    TL01_anim(layer).property(\"ADBE Text Animator Properties\").addProperty(\"ADBE Text Opacity\");\n    TL01_anim(layer).property(\"ADBE Text Animator Properties\").property(\"ADBE Text Opacity\").setValue(0);\n\n    // ---- range selector: Start 0 -> 100 ----\n    TL01_anim(layer).property(\"ADBE Text Selectors\").addProperty(\"ADBE Text Selector\");\n    var f0 = A.startFrame + cfg.delay, f1 = f0 + cfg.revealFrames;\n    var start = TL01_child(TL01_sel(layer), \"ADBE Text Percent Start\", \"Start\");\n    start.setValueAtTime(f0 / fps, 0);\n    start.setValueAtTime(f1 / fps, 100);\n\n    // ---- advanced: Randomize Order On + Random Seed keyframes ----\n    // \"ADBE Text Randomize Order\" is NOT listed on the docsforadobe match-name page (checked 2026-12-11); it is written\n    // from memory (L0). TL01_child falls back to the display name and, if both fail, throws with the real list.\n    TL01_child(TL01_adv(layer), \"ADBE Text Randomize Order\", \"Randomize Order\").setValue(1);\n    var seed = TL01_child(TL01_adv(layer), \"ADBE Text Random Seed\", \"Random Seed\");\n    seed.setValueAtTime(f0 / fps, 0);\n    seed.setValueAtTime(f1 / fps, cfg.seedEnd);\n\n    // ---- optional glow (wrapped: a glow failure must not kill the build) ----\n    var glowRead = null;\n    if (A.glow) {\n        try {\n            layer.property(\"ADBE Effect Parade\").addProperty(\"ADBE Glo2\");\n            var glow = layer.property(\"ADBE Effect Parade\").property(\"ADBE Glo2\");\n            var thr = TL01_child(glow, \"ADBE Glo2-0002\", \"Glow Threshold\");\n            var thrMax = 100;\n            try { if (thr.hasMax) { thrMax = thr.maxValue; } } catch (e3) { thrMax = 100; }\n            thr.setValue(A.glowThresholdPct / 100 * thrMax);       // unit-agnostic: percentage of the property's own max\n            TL01_child(glow, \"ADBE Glo2-0003\", \"Glow Radius\").setValue(A.glowRadius);\n            TL01_child(glow, \"ADBE Glo2-0004\", \"Glow Intensity\").setValue(A.glowIntensity);\n            glow = layer.property(\"ADBE Effect Parade\").property(\"ADBE Glo2\");\n            glowRead = { thresholdValue: TL01_child(glow, \"ADBE Glo2-0002\", \"Glow Threshold\").value, thresholdMaxUsed: thrMax,\n                         radius: TL01_child(glow, \"ADBE Glo2-0003\", \"Glow Radius\").value,\n                         intensity: TL01_child(glow, \"ADBE Glo2-0004\", \"Glow Intensity\").value };\n        } catch (eg) { warnings.push(\"glow not applied on '\" + cfg.text + \"': \" + eg.toString()); }\n    }\n\n    // ---- read back everything (plain values only) ----\n    var docR = layer.property(\"ADBE Text Properties\").property(\"ADBE Text Document\").value;\n    var rectR = layer.sourceRectAtTime((f1 + 2) / fps, false);\n    var glyphsOK = null;\n    try {\n        var fo = app.fonts.getFontsByPostScriptName(docR.font);\n        if (fo && fo.length > 0) { glyphsOK = fo[0].hasGlyphsFor(cfg.text); }\n    } catch (eh) { glyphsOK = null; }\n    if (docR.font !== fontInfo.ps) { warnings.push(\"FONT MISMATCH on '\" + cfg.text + \"': asked \" + fontInfo.ps + \", layer reports \" + docR.font); }\n\n    return {\n        layer: layer.name, text: docR.text, role: cfg.role,\n        fontRequested: fontInfo.ps, fontOnLayer: docR.font, fontFamily: fontInfo.family, fontStyle: fontInfo.style,\n        fontHasAllGlyphs: glyphsOK,\n        fontSize: docR.fontSize, tracking: docR.tracking,\n        inkWidthPx: Math.round(rectR.width), inkWidthPctOfW: Math.round(rectR.width / W * 1000) / 10,\n        inkHeightPx: Math.round(rectR.height), inkHeightPctOfH: Math.round(rectR.height / H * 1000) / 10,\n        position: layer.property(\"ADBE Transform Group\").property(\"ADBE Position\").value,\n        animatorOpacity: TL01_anim(layer).property(\"ADBE Text Animator Properties\").property(\"ADBE Text Opacity\").value,\n        startKeys: TL01_keys(TL01_child(TL01_sel(layer), \"ADBE Text Percent Start\", \"Start\"), fps),\n        endValue: TL01_child(TL01_sel(layer), \"ADBE Text Percent End\", \"End\").value,\n        seedKeys: TL01_keys(TL01_child(TL01_adv(layer), \"ADBE Text Random Seed\", \"Random Seed\"), fps),\n        advancedDump: TL01_dump(TL01_adv(layer)),\n        glow: glowRead\n    };\n}\n\n/* ---------- main ---------- */\n\nfunction TL01_main(userArgs) {\n    var A = TL01_merge(TL01_DEFAULTS, userArgs);\n    var result = { script: \"TL01_random-flicker-reveal.jsx\", status: \"started\", aeVersion: app.version, warnings: [], fontLog: [], comps: [] };\n\n    // 1. project safety: never discard someone else's unsaved work\n    if (A.newProject) {\n        var hasItems = app.project.numItems > 0, dirty = false;\n        try { dirty = app.project.dirty; } catch (e0) { dirty = hasItems; }\n        if (hasItems && (dirty || !app.project.file)) {\n            result.status = \"ABORTED: the open project has unsaved changes or was never saved. Nothing was created.\";\n            return result;\n        }\n        if (hasItems) { app.newProject(); }\n    }\n\n    // 2. fonts\n    var plan = TL01_fontPlan(A.serifStyle);\n    var sans = TL01_findFont(plan.sans.cands, result.fontLog);\n    var serif = TL01_findFont(plan.serif.cands, result.fontLog);\n    if (!sans || !serif) {\n        result.status = \"ABORTED: no usable font found (sans=\" + (sans ? sans.ps : \"none\") + \", serif=\" + (serif ? serif.ps : \"none\") + \"). Nothing was created.\";\n        return result;\n    }\n    result.fonts = {\n        sans: sans, sansIsHouseFont: sans.candidateIndex < plan.sans.houseCount,\n        serif: serif, serifIsHouseFont: serif.candidateIndex < plan.serif.houseCount\n    };\n    result.houseFontOK = result.fonts.sansIsHouseFont && result.fonts.serifIsHouseFont;\n    if (!result.houseFontOK) { result.warnings.push(\"House fonts not installed in this Windows account: result uses fallback fonts and CANNOT be signed off as house style.\"); }\n\n    // 3. comps\n    var s, set, comp, bg, info;\n    for (s = 0; s < A.sets.length; s++) {\n        set = A.sets[s];\n        comp = app.project.items.addComp(\"TL01_flicker_\" + set.id + \"_\" + A.width + \"x\" + A.height + \"_\" + A.fps + \"fps\", A.width, A.height, 1, A.durationSec, A.fps);\n        bg = comp.layers.addSolid(A.bgColor, \"BG_022A32\", A.width, A.height, 1, A.durationSec);\n        info = { comp: comp.name, size: [comp.width, comp.height], fps: comp.frameRate, durationSec: comp.duration, lines: [] };\n        info.lines.push(TL01_buildLine(comp, set.line1, set.line1.role === \"serif\" ? serif : sans, A, result.warnings));\n        info.lines.push(TL01_buildLine(comp, set.line2, set.line2.role === \"serif\" ? serif : sans, A, result.warnings));\n        info.numLayers = comp.numLayers;\n        result.comps.push(info);\n    }\n\n    // 4. save LAST. After this line no After Effects object is touched again.\n    result.status = \"built\";\n    var saved = { requested: A.save, path: A.savePath, done: false, error: null };\n    if (A.save) {\n        try {\n            var fobj = new File(A.savePath);\n            if (!fobj.parent.exists) { saved.error = \"target folder does not exist: \" + fobj.parent.fsName; }\n            else { app.project.save(fobj); saved.done = true; saved.exists = fobj.exists; saved.fsName = fobj.fsName; }\n        } catch (es) { saved.error = es.toString(); }\n    }\n    result.saved = saved;\n    return result;\n}\n\nvar TL01_RESULT = TL01_main((typeof args !== \"undefined\") ? args : null);\ntry { $.writeln(TL01_RESULT.toSource()); } catch (eW) {}\n\nreturn TL01_RESULT;\n",
+    "args": {},
+    "undoGroup": "TYPE LAB TL01 random flicker reveal"
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_ref_line1",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_REF_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667,
+     0.7
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_ref_line1_f05-21_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_ref_line2",
+   "_frames": [
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_REF_1080x1920_30fps",
+    "times": [
+     0.5,
+     0.566667,
+     0.633333,
+     0.7,
+     0.766667,
+     0.833333,
+     0.9,
+     0.966667,
+     1.033333,
+     1.1,
+     1.166667,
+     1.233333,
+     1.3,
+     1.366667,
+     1.433333
+    ],
+    "columns": 5,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_ref_line2_f15-43_step2.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_ref_matchref",
+   "_frames": [
+    5,
+    8,
+    11,
+    14,
+    18,
+    21,
+    25,
+    28,
+    31,
+    35,
+    38,
+    41
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_REF_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.266667,
+     0.366667,
+     0.466667,
+     0.6,
+     0.7,
+     0.833333,
+     0.933333,
+     1.033333,
+     1.166667,
+     1.266667,
+     1.366667
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_ref_match-ref-grid_12cells.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_vi_line1",
+   "_frames": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_VI_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.2,
+     0.233333,
+     0.266667,
+     0.3,
+     0.333333,
+     0.366667,
+     0.4,
+     0.433333,
+     0.466667,
+     0.5,
+     0.533333,
+     0.566667,
+     0.6,
+     0.633333,
+     0.666667,
+     0.7
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_vi_line1_f05-21_every-frame.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_vi_line2",
+   "_frames": [
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_VI_1080x1920_30fps",
+    "times": [
+     0.5,
+     0.566667,
+     0.633333,
+     0.7,
+     0.766667,
+     0.833333,
+     0.9,
+     0.966667,
+     1.033333,
+     1.1,
+     1.166667,
+     1.233333,
+     1.3,
+     1.366667,
+     1.433333
+    ],
+    "columns": 5,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_vi_line2_f15-43_step2.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_render_contact_sheet",
+   "saveAs": "tl01_vi_matchref",
+   "_frames": [
+    5,
+    8,
+    11,
+    14,
+    18,
+    21,
+    25,
+    28,
+    31,
+    35,
+    38,
+    41
+   ],
+   "arguments": {
+    "comp": "TL01_flicker_VI_1080x1920_30fps",
+    "times": [
+     0.166667,
+     0.266667,
+     0.366667,
+     0.466667,
+     0.6,
+     0.7,
+     0.833333,
+     0.933333,
+     1.033333,
+     1.166667,
+     1.266667,
+     1.366667
+    ],
+    "columns": 6,
+    "width": 1600,
+    "outputPath": "D:\\r&d OpenClaw\\EDITING LAB\\01_TYPE-LAB\\2026-12-11_cycle01-type-system\\06_renders\\2026-12-11_tl01_flicker_vi_match-ref-grid_12cells.png",
+    "overwrite": true
+   }
+  },
+  {
+   "tool": "ae_run_script",
+   "arguments": {
+    "code": "var f = app.project.file ? app.project.file.fsName : null;\nvar n = app.project.numItems;\napp.project.save();\nreturn {savedTo: f, numItems: n};\n",
+    "undoGroup": ""
+   }
+  }
+ ]
+}

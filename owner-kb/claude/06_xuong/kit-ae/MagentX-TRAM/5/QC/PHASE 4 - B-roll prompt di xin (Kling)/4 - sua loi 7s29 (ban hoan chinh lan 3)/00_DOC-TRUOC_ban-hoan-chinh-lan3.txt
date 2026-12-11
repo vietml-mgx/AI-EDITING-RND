@@ -1,0 +1,26 @@
+TRAM 5 · BẢN HOÀN CHỈNH LẦN 3 (16/11) — sửa lỗi 7:29
+=====================================================
+
+Lỗi Việt báo: ở 7:29 (7 giây 29 frame = frame 239, đúng điểm drop nhạc, mở thẻ tròn T1)
+lộ 1 frame bản cắt thô (vòng tròn Trâm + quầng mờ trên nền đen).
+
+Nguyên nhân: vòng iris mở T1 có khoá đầu (scale 1 %) đặt ĐÚNG frame 239 → frame đó T1 gần như
+vô hình, lớp A-roll bên dưới (bản cắt thô có vòng tròn trên nền đen) lộ ra 1 frame.
+
+Đã sửa trong AE (TRAM5.aep, comp P2_TR_MIX):
+- dời iris + viền mint sớm 1 frame → frame 239 vòng iris đã mở (trời mây + viền mint)
+- thêm lớp đen dưới T1 trong lúc iris nở → không bao giờ lộ bản cắt thô quanh vòng
+
+Kiểm:
+- so từng frame với bản lần 2: chỉ khác frame 239–242 (7:29 → 8:02), còn lại giống hệt
+- quét cả clip tìm frame lộ cắt thô: không còn
+- 56,3 s · 1080×1920 · 30 fps · giọng + nhạc (không SFX) · màu gốc không grade · −13,4 LUFS / −1,3 dBTP
+
+File:
+- TRAM5_HOAN-CHINH_lan3_ProRes422HQ_1080x1920.mov  (dựng tiếp / kéo CapCut)
+- TRAM5_HOAN-CHINH_lan3_HQ_1080x1920.mp4           (CRF 14, xem / đăng)
+- TRAM5_HOAN-CHINH_lan3_xem-dien-thoai_1080p.mp4   (xem nhanh)
+- TRAM5_HOAN-CHINH_lan3_nhe-720p.mp4               (Drive)
+- TRAM5_loi-7s29_truoc-sau.jpg                     (frame 237–243: hàng trên trước, hàng dưới sau)
+
+Lưu ý bản quyền: nhạc tạo bằng Suno gói free → không có quyền dùng thương mại; chạy quảng cáo cần thay nhạc có license.

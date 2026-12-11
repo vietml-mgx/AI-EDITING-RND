@@ -1,0 +1,188 @@
+{
+  "_note": "Plan mẫu dựng lại từ prompt 'vườn tiệc trưa'. Chỗ ngồi suy ra từ câu chữ của prompt (shot 7, 9, 11, 13 và đoạn con chó). Hướng nắng và vị trí máy gốc là GIẢ ĐỊNH minh họa — khi làm thật phải đo từ contact sheet.",
+  "anchor": {
+    "name": "white-clothed oval table, long axis 12–6",
+    "center": [
+      0,
+      0
+    ]
+  },
+  "aspect": 1.7778,
+  "sun": {
+    "from_clock": 9.5,
+    "elevation_deg": 35
+  },
+  "subjects": [
+    {
+      "id": "MAN",
+      "label": "curly-haired mustached main man, fine-striped white shirt",
+      "clock": 12,
+      "r": 1.25
+    },
+    {
+      "id": "IVORY",
+      "label": "older dark-haired woman in ivory",
+      "clock": 10,
+      "r": 1.0
+    },
+    {
+      "id": "YOUNG",
+      "label": "shaggy-haired young man, pale shirt",
+      "clock": 8,
+      "r": 1.0
+    },
+    {
+      "id": "BLUE",
+      "label": "woman in blue",
+      "clock": 2,
+      "r": 1.0
+    },
+    {
+      "id": "SILVER",
+      "label": "silver-haired older man with glasses",
+      "clock": 4,
+      "r": 1.0
+    },
+    {
+      "id": "DOG",
+      "label": "brindle dog with white blaze",
+      "clock": 11,
+      "r": 1.5,
+      "facing_clock": 10,
+      "kind": "animal"
+    }
+  ],
+  "axis": [
+    "MAN",
+    "BLUE"
+  ],
+  "reference_camera": {
+    "clock": 6,
+    "r": 2.6
+  },
+  "shots": [
+    {
+      "id": "01",
+      "label": "frontal introduction, pulling back",
+      "clock": 6,
+      "r": 2.4,
+      "height": 1.15,
+      "look_at": "MAN",
+      "dfov": 40
+    },
+    {
+      "id": "02",
+      "label": "true overhead, whole table",
+      "mode": "overhead",
+      "pos": [
+        0,
+        0
+      ],
+      "height": 6,
+      "frame_top": 12,
+      "dfov": 63
+    },
+    {
+      "id": "03",
+      "label": "across the tabletop, through glassware",
+      "clock": 5.5,
+      "r": 1.7,
+      "height": 0.85,
+      "look_at": "MAN",
+      "dfov": 35
+    },
+    {
+      "id": "04",
+      "label": "bottle-mounted extreme low angle",
+      "mode": "special",
+      "note": "camera fixed on the bottle's shoulder, held by MAN"
+    },
+    {
+      "id": "05",
+      "label": "inside the receiving glass",
+      "mode": "special",
+      "note": "camera inside the flute on the table in front of MAN"
+    },
+    {
+      "id": "06",
+      "label": "inclined overhead through leaves",
+      "clock": 4.5,
+      "r": 3.6,
+      "height": 3.5,
+      "look_at": "center",
+      "dfov": 63,
+      "neutral": true
+    },
+    {
+      "id": "07",
+      "label": "reverse two-shot, passing food",
+      "clock": 3,
+      "r": 2.2,
+      "height": 1.15,
+      "look_at": [
+        -0.87,
+        0.0
+      ],
+      "dfov": 47
+    },
+    {
+      "id": "08",
+      "label": "woman in blue, reaction",
+      "clock": 8,
+      "r": 0.95,
+      "height": 0.8,
+      "look_at": "BLUE",
+      "dfov": 47
+    },
+    {
+      "id": "09",
+      "label": "three layers, focus passing across the table",
+      "pos": [
+        0.2,
+        -1.6
+      ],
+      "height": 1.15,
+      "look_at": "BLUE",
+      "dfov": 55
+    },
+    {
+      "id": "10",
+      "label": "dog close-up at grass level",
+      "pos": [
+        -1.4,
+        1.76
+      ],
+      "height": 0.25,
+      "look_at": "DOG",
+      "dfov": 84
+    },
+    {
+      "id": "11",
+      "label": "over the blue-clad woman's shoulder",
+      "clock": 2.4,
+      "r": 2.0,
+      "height": 1.15,
+      "look_at": "MAN",
+      "aim_offset_deg": -10,
+      "dfov": 47
+    },
+    {
+      "id": "12",
+      "label": "clean close-up of the main man",
+      "clock": 6,
+      "r": 1.9,
+      "height": 1.15,
+      "look_at": "MAN",
+      "dfov": 29
+    },
+    {
+      "id": "13",
+      "label": "group view, beginning the final push-in",
+      "clock": 6,
+      "r": 3.0,
+      "height": 1.15,
+      "look_at": "MAN",
+      "dfov": 50
+    }
+  ]
+}

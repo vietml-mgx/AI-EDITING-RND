@@ -1,0 +1,391 @@
+# MOCK DRY-RUN — KHÔNG PHẢI KẾT QUẢ AFTER EFFECTS
+# Ngày 2026-12-11. Script keyframe-taste-test_v1.jsx được chạy trên một MÔ HÌNH GIẢ (mock) của object model AE viết bằng JavaScript trong sandbox OpenClaw.
+# Mock chỉ kiểm: cú pháp, thứ tự gọi API, số chiều mảng (Position 3 phần tử, ease của Scale 3 phần tử, ease của Position 1 phần tử), và nội suy bezier theo công thức influence/speed.
+# Giá trị 'từng frame' dưới đây là DỰ ĐOÁN TOÁN HỌC. Khi chạy thật trong AE phải so readback thật với bảng này (sai lệch cho phép ±0,5 px / ±0,2 %).
+# Mock KHÔNG chứng minh: match name đúng trong AE 2027, saveFrameToPng chạy, motion blur hiển thị, hay AE nội suy đúng như công thức.
+
+OK | 6 comp test + 3 sheet | readback ghi file: true | project: 02_projects/2026-12-11_motion-lab_keyframe-taste-test_v1.aep
+keyframe-taste-test_v1 | AE MOCK-not-After-Effects | Fri Dec 11 2026 03:03:29 GMT+0700 (Indochina Time)
+T1_stagger_A | card 1 | Position | so key = 2
+    key 1  frame 6  gia tri [540, 800, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 2625, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 16  gia tri [540, 660, 0]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 1 | Scale | so key = 2
+    key 1  frame 7  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 125, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 16  gia tri [100, 100, 100]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 1 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 8  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 800 | 94 | 0
+      6: 800 | 94 | 0
+      7: 730.785 | 94 | 68.501
+      8: 694.702 | 97.198 | 100
+      9: 677.196 | 98.728 | 100
+      10: 668.434 | 99.417 | 100
+      11: 663.951 | 99.74 | 100
+      12: 661.685 | 99.893 | 100
+      13: 660.605 | 99.963 | 100
+      14: 660.155 | 99.991 | 100
+      15: 660.017 | 99.999 | 100
+      16: 660 | 100 | 100
+      17: 660 | 100 | 100
+T1_stagger_A | card 2 | Position | so key = 2
+    key 1  frame 9  gia tri [540, 1100, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 2625, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 19  gia tri [540, 960, 0]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 2 | Scale | so key = 2
+    key 1  frame 10  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 125, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 19  gia tri [100, 100, 100]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 2 | Opacity | so key = 2
+    key 1  frame 9  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 11  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      8: 1100 | 94 | 0
+      9: 1100 | 94 | 0
+      10: 1030.785 | 94 | 68.501
+      11: 994.702 | 97.198 | 100
+      12: 977.196 | 98.728 | 100
+      13: 968.434 | 99.417 | 100
+      14: 963.951 | 99.74 | 100
+      15: 961.685 | 99.893 | 100
+      16: 960.605 | 99.963 | 100
+      17: 960.155 | 99.991 | 100
+      18: 960.017 | 99.999 | 100
+      19: 960 | 100 | 100
+      20: 960 | 100 | 100
+T1_stagger_A | card 3 | Position | so key = 2
+    key 1  frame 12  gia tri [540, 1400, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 2625, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 22  gia tri [540, 1260, 0]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 3 | Scale | so key = 2
+    key 1  frame 13  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 125, influence 16)  kieu BEZIER/BEZIER
+    key 2  frame 22  gia tri [100, 100, 100]  VAO(toc do 0, influence 70)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_A | card 3 | Opacity | so key = 2
+    key 1  frame 12  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 14  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      11: 1400 | 94 | 0
+      12: 1400 | 94 | 0
+      13: 1330.785 | 94 | 68.501
+      14: 1294.702 | 97.198 | 100
+      15: 1277.196 | 98.728 | 100
+      16: 1268.434 | 99.417 | 100
+      17: 1263.951 | 99.74 | 100
+      18: 1261.685 | 99.893 | 100
+      19: 1260.605 | 99.963 | 100
+      20: 1260.155 | 99.991 | 100
+      21: 1260.017 | 99.999 | 100
+      22: 1260 | 100 | 100
+      23: 1260 | 100 | 100
+T1_stagger_B | card 1 | Position | so key = 2
+    key 1  frame 6  gia tri [540, 800, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 16  gia tri [540, 660, 0]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 1 | Scale | so key = 2
+    key 1  frame 7  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 16  gia tri [100, 100, 100]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 1 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 8  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 800 | 94 | 0
+      6: 800 | 94 | 0
+      7: 782.624 | 94 | 68.501
+      8: 745.419 | 94.913 | 100
+      9: 716.565 | 96.655 | 100
+      10: 696.778 | 97.894 | 100
+      11: 683.047 | 98.712 | 100
+      12: 673.502 | 99.258 | 100
+      13: 667.027 | 99.619 | 100
+      14: 662.914 | 99.844 | 100
+      15: 660.684 | 99.964 | 100
+      16: 660 | 100 | 100
+      17: 660 | 100 | 100
+T1_stagger_B | card 2 | Position | so key = 2
+    key 1  frame 9  gia tri [540, 1100, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 19  gia tri [540, 960, 0]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 2 | Scale | so key = 2
+    key 1  frame 10  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 19  gia tri [100, 100, 100]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 2 | Opacity | so key = 2
+    key 1  frame 9  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 11  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      8: 1100 | 94 | 0
+      9: 1100 | 94 | 0
+      10: 1082.624 | 94 | 68.501
+      11: 1045.419 | 94.913 | 100
+      12: 1016.565 | 96.655 | 100
+      13: 996.778 | 97.894 | 100
+      14: 983.047 | 98.712 | 100
+      15: 973.502 | 99.258 | 100
+      16: 967.027 | 99.619 | 100
+      17: 962.914 | 99.844 | 100
+      18: 960.684 | 99.964 | 100
+      19: 960 | 100 | 100
+      20: 960 | 100 | 100
+T1_stagger_B | card 3 | Position | so key = 2
+    key 1  frame 12  gia tri [540, 1400, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 22  gia tri [540, 1260, 0]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 3 | Scale | so key = 2
+    key 1  frame 13  gia tri [94, 94, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 18)  kieu BEZIER/BEZIER
+    key 2  frame 22  gia tri [100, 100, 100]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T1_stagger_B | card 3 | Opacity | so key = 2
+    key 1  frame 12  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 14  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      11: 1400 | 94 | 0
+      12: 1400 | 94 | 0
+      13: 1382.624 | 94 | 68.501
+      14: 1345.419 | 94.913 | 100
+      15: 1316.565 | 96.655 | 100
+      16: 1296.778 | 97.894 | 100
+      17: 1283.047 | 98.712 | 100
+      18: 1273.502 | 99.258 | 100
+      19: 1267.027 | 99.619 | 100
+      20: 1262.914 | 99.844 | 100
+      21: 1260.684 | 99.964 | 100
+      22: 1260 | 100 | 100
+      23: 1260 | 100 | 100
+T2_pop_A | pop 108 | Position | so key = 0
+T2_pop_A | pop 108 | Scale | so key = 3
+    key 1  frame 6  gia tri [70, 70, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 15)  kieu BEZIER/BEZIER
+    key 2  frame 9  gia tri [108, 108, 100]  VAO(toc do 0, influence 60)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 3  frame 11  gia tri [100, 100, 100]  VAO(toc do 0, influence 90)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T2_pop_A | pop 108 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 8  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 900 | 70 | 0
+      6: 900 | 70 | 0
+      7: 900 | 89.126 | 68.501
+      8: 900 | 103.695 | 100
+      9: 900 | 108 | 100
+      10: 900 | 101.292 | 100
+      11: 900 | 100 | 100
+      12: 900 | 100 | 100
+T2_pop_A | pop 115 | Position | so key = 0
+T2_pop_A | pop 115 | Scale | so key = 3
+    key 1  frame 6  gia tri [70, 70, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 15)  kieu BEZIER/BEZIER
+    key 2  frame 9  gia tri [115, 115, 100]  VAO(toc do 0, influence 60)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 3  frame 11  gia tri [100, 100, 100]  VAO(toc do 0, influence 90)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T2_pop_A | pop 115 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 8  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 900 | 70 | 0
+      6: 900 | 70 | 0
+      7: 900 | 92.65 | 68.501
+      8: 900 | 109.902 | 100
+      9: 900 | 115 | 100
+      10: 900 | 102.423 | 100
+      11: 900 | 100 | 100
+      12: 900 | 100 | 100
+T2_pop_B | pop 108 | Position | so key = 0
+T2_pop_B | pop 108 | Scale | so key = 3
+    key 1  frame 6  gia tri [70, 70, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 15)  kieu BEZIER/BEZIER
+    key 2  frame 17  gia tri [108, 108, 100]  VAO(toc do 0, influence 90)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 3  frame 21  gia tri [100, 100, 100]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T2_pop_B | pop 108 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 10  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 900 | 70 | 0
+      6: 900 | 70 | 0
+      7: 900 | 75.698 | 24.256
+      8: 900 | 85.788 | 68.501
+      9: 900 | 92.85 | 93.283
+      10: 900 | 97.692 | 100
+      11: 900 | 101.135 | 100
+      12: 900 | 103.617 | 100
+      13: 900 | 105.395 | 100
+      14: 900 | 106.628 | 100
+      15: 900 | 107.426 | 100
+      16: 900 | 107.864 | 100
+      17: 900 | 108 | 100
+      18: 900 | 104.893 | 100
+      19: 900 | 101.447 | 100
+      20: 900 | 100.279 | 100
+      21: 900 | 100 | 100
+      22: 900 | 100 | 100
+T2_pop_B | pop 115 | Position | so key = 0
+T2_pop_B | pop 115 | Scale | so key = 3
+    key 1  frame 6  gia tri [70, 70, 100]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 15)  kieu BEZIER/BEZIER
+    key 2  frame 17  gia tri [115, 115, 100]  VAO(toc do 0, influence 90)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 3  frame 21  gia tri [100, 100, 100]  VAO(toc do 0, influence 85)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T2_pop_B | pop 115 | Opacity | so key = 2
+    key 1  frame 6  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 30)  kieu BEZIER/BEZIER
+    key 2  frame 10  gia tri 100  VAO(toc do 0, influence 60)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      5: 900 | 70 | 0
+      6: 900 | 70 | 0
+      7: 900 | 76.747 | 24.256
+      8: 900 | 88.696 | 68.501
+      9: 900 | 97.059 | 93.283
+      10: 900 | 102.794 | 100
+      11: 900 | 106.87 | 100
+      12: 900 | 109.81 | 100
+      13: 900 | 111.915 | 100
+      14: 900 | 113.375 | 100
+      15: 900 | 114.32 | 100
+      16: 900 | 114.839 | 100
+      17: 900 | 115 | 100
+      18: 900 | 109.173 | 100
+      19: 900 | 102.714 | 100
+      20: 900 | 100.522 | 100
+      21: 900 | 100 | 100
+      22: 900 | 100 | 100
+T3_hold-drift-exit_A | card giu-troi-ra | Position | so key = 3
+    key 1  frame 0  gia tri [540, 980, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 20, influence 33.33)  kieu BEZIER/BEZIER
+    key 2  frame 60  gia tri [540, 940, 0]  VAO(toc do 20, influence 33.33)  RA(toc do 20, influence 70)  kieu BEZIER/BEZIER
+    key 3  frame 64  gia tri [540, 508, 0]  VAO(toc do 6480, influence 10)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T3_hold-drift-exit_A | card giu-troi-ra | Scale | so key = 0
+T3_hold-drift-exit_A | card giu-troi-ra | Opacity | so key = 2
+    key 1  frame 62  gia tri 100  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    key 2  frame 64  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      57: 942 | 100 | 100
+      58: 941.333 | 100 | 100
+      59: 940.667 | 100 | 100
+      60: 940 | 100 | 100
+      61: 923.049 | 100 | 100
+      62: 864.213 | 100 | 100
+      63: 738.98 | 100 | 50
+      64: 508 | 100 | 0
+T3_hold-drift-exit_B | card giu-troi-ra | Position | so key = 3
+    key 1  frame 0  gia tri [540, 980, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 20, influence 33.33)  kieu BEZIER/BEZIER
+    key 2  frame 60  gia tri [540, 940, 0]  VAO(toc do 20, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    key 3  frame 64  gia tri [540, 508, 0]  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+T3_hold-drift-exit_B | card giu-troi-ra | Scale | so key = 0
+T3_hold-drift-exit_B | card giu-troi-ra | Opacity | so key = 2
+    key 1  frame 62  gia tri 100  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    key 2  frame 64  gia tri 0  VAO(toc do 0, influence 33.33)  RA(toc do 0, influence 33.33)  kieu BEZIER/BEZIER
+    tung frame (frame: y px | scale % | opacity %):
+      57: 942 | 100 | 100
+      58: 941.333 | 100 | 100
+      59: 940.667 | 100 | 100
+      60: 940 | 100 | 100
+      61: 872.495 | 100 | 100
+      62: 724 | 100 | 100
+      63: 575.505 | 100 | 50
+      64: 508 | 100 | 0
+--- ban do contact sheet (hang, cot -> comp, frame) ---
+SHEET_T1_stagger | hang 1 cot 1 | T1_stagger_A | frame 4
+SHEET_T1_stagger | hang 2 cot 1 | T1_stagger_B | frame 4
+SHEET_T1_stagger | hang 1 cot 2 | T1_stagger_A | frame 5
+SHEET_T1_stagger | hang 2 cot 2 | T1_stagger_B | frame 5
+SHEET_T1_stagger | hang 1 cot 3 | T1_stagger_A | frame 6
+SHEET_T1_stagger | hang 2 cot 3 | T1_stagger_B | frame 6
+SHEET_T1_stagger | hang 1 cot 4 | T1_stagger_A | frame 7
+SHEET_T1_stagger | hang 2 cot 4 | T1_stagger_B | frame 7
+SHEET_T1_stagger | hang 1 cot 5 | T1_stagger_A | frame 8
+SHEET_T1_stagger | hang 2 cot 5 | T1_stagger_B | frame 8
+SHEET_T1_stagger | hang 1 cot 6 | T1_stagger_A | frame 9
+SHEET_T1_stagger | hang 2 cot 6 | T1_stagger_B | frame 9
+SHEET_T1_stagger | hang 1 cot 7 | T1_stagger_A | frame 10
+SHEET_T1_stagger | hang 2 cot 7 | T1_stagger_B | frame 10
+SHEET_T1_stagger | hang 3 cot 1 | T1_stagger_A | frame 11
+SHEET_T1_stagger | hang 4 cot 1 | T1_stagger_B | frame 11
+SHEET_T1_stagger | hang 3 cot 2 | T1_stagger_A | frame 12
+SHEET_T1_stagger | hang 4 cot 2 | T1_stagger_B | frame 12
+SHEET_T1_stagger | hang 3 cot 3 | T1_stagger_A | frame 13
+SHEET_T1_stagger | hang 4 cot 3 | T1_stagger_B | frame 13
+SHEET_T1_stagger | hang 3 cot 4 | T1_stagger_A | frame 14
+SHEET_T1_stagger | hang 4 cot 4 | T1_stagger_B | frame 14
+SHEET_T1_stagger | hang 3 cot 5 | T1_stagger_A | frame 15
+SHEET_T1_stagger | hang 4 cot 5 | T1_stagger_B | frame 15
+SHEET_T1_stagger | hang 3 cot 6 | T1_stagger_A | frame 16
+SHEET_T1_stagger | hang 4 cot 6 | T1_stagger_B | frame 16
+SHEET_T1_stagger | hang 3 cot 7 | T1_stagger_A | frame 17
+SHEET_T1_stagger | hang 4 cot 7 | T1_stagger_B | frame 17
+SHEET_T1_stagger | hang 5 cot 1 | T1_stagger_A | frame 18
+SHEET_T1_stagger | hang 6 cot 1 | T1_stagger_B | frame 18
+SHEET_T1_stagger | hang 5 cot 2 | T1_stagger_A | frame 19
+SHEET_T1_stagger | hang 6 cot 2 | T1_stagger_B | frame 19
+SHEET_T1_stagger | hang 5 cot 3 | T1_stagger_A | frame 20
+SHEET_T1_stagger | hang 6 cot 3 | T1_stagger_B | frame 20
+SHEET_T1_stagger | hang 5 cot 4 | T1_stagger_A | frame 21
+SHEET_T1_stagger | hang 6 cot 4 | T1_stagger_B | frame 21
+SHEET_T1_stagger | hang 5 cot 5 | T1_stagger_A | frame 22
+SHEET_T1_stagger | hang 6 cot 5 | T1_stagger_B | frame 22
+SHEET_T1_stagger | hang 5 cot 6 | T1_stagger_A | frame 23
+SHEET_T1_stagger | hang 6 cot 6 | T1_stagger_B | frame 23
+SHEET_T1_stagger | hang 5 cot 7 | T1_stagger_A | frame 24
+SHEET_T1_stagger | hang 6 cot 7 | T1_stagger_B | frame 24
+SHEET_T2_pop | hang 1 cot 1 | T2_pop_A | frame 4
+SHEET_T2_pop | hang 2 cot 1 | T2_pop_B | frame 4
+SHEET_T2_pop | hang 1 cot 2 | T2_pop_A | frame 5
+SHEET_T2_pop | hang 2 cot 2 | T2_pop_B | frame 5
+SHEET_T2_pop | hang 1 cot 3 | T2_pop_A | frame 6
+SHEET_T2_pop | hang 2 cot 3 | T2_pop_B | frame 6
+SHEET_T2_pop | hang 1 cot 4 | T2_pop_A | frame 7
+SHEET_T2_pop | hang 2 cot 4 | T2_pop_B | frame 7
+SHEET_T2_pop | hang 1 cot 5 | T2_pop_A | frame 8
+SHEET_T2_pop | hang 2 cot 5 | T2_pop_B | frame 8
+SHEET_T2_pop | hang 3 cot 1 | T2_pop_A | frame 9
+SHEET_T2_pop | hang 4 cot 1 | T2_pop_B | frame 9
+SHEET_T2_pop | hang 3 cot 2 | T2_pop_A | frame 10
+SHEET_T2_pop | hang 4 cot 2 | T2_pop_B | frame 10
+SHEET_T2_pop | hang 3 cot 3 | T2_pop_A | frame 11
+SHEET_T2_pop | hang 4 cot 3 | T2_pop_B | frame 11
+SHEET_T2_pop | hang 3 cot 4 | T2_pop_A | frame 12
+SHEET_T2_pop | hang 4 cot 4 | T2_pop_B | frame 12
+SHEET_T2_pop | hang 3 cot 5 | T2_pop_A | frame 13
+SHEET_T2_pop | hang 4 cot 5 | T2_pop_B | frame 13
+SHEET_T2_pop | hang 5 cot 1 | T2_pop_A | frame 14
+SHEET_T2_pop | hang 6 cot 1 | T2_pop_B | frame 14
+SHEET_T2_pop | hang 5 cot 2 | T2_pop_A | frame 15
+SHEET_T2_pop | hang 6 cot 2 | T2_pop_B | frame 15
+SHEET_T2_pop | hang 5 cot 3 | T2_pop_A | frame 16
+SHEET_T2_pop | hang 6 cot 3 | T2_pop_B | frame 16
+SHEET_T2_pop | hang 5 cot 4 | T2_pop_A | frame 17
+SHEET_T2_pop | hang 6 cot 4 | T2_pop_B | frame 17
+SHEET_T2_pop | hang 5 cot 5 | T2_pop_A | frame 18
+SHEET_T2_pop | hang 6 cot 5 | T2_pop_B | frame 18
+SHEET_T2_pop | hang 7 cot 1 | T2_pop_A | frame 19
+SHEET_T2_pop | hang 8 cot 1 | T2_pop_B | frame 19
+SHEET_T2_pop | hang 7 cot 2 | T2_pop_A | frame 20
+SHEET_T2_pop | hang 8 cot 2 | T2_pop_B | frame 20
+SHEET_T2_pop | hang 7 cot 3 | T2_pop_A | frame 21
+SHEET_T2_pop | hang 8 cot 3 | T2_pop_B | frame 21
+SHEET_T2_pop | hang 7 cot 4 | T2_pop_A | frame 22
+SHEET_T2_pop | hang 8 cot 4 | T2_pop_B | frame 22
+SHEET_T2_pop | hang 7 cot 5 | T2_pop_A | frame 23
+SHEET_T2_pop | hang 8 cot 5 | T2_pop_B | frame 23
+SHEET_T3_hold-drift-exit | hang 1 cot 1 | T3_hold-drift-exit_A | frame 0
+SHEET_T3_hold-drift-exit | hang 2 cot 1 | T3_hold-drift-exit_B | frame 0
+SHEET_T3_hold-drift-exit | hang 1 cot 2 | T3_hold-drift-exit_A | frame 10
+SHEET_T3_hold-drift-exit | hang 2 cot 2 | T3_hold-drift-exit_B | frame 10
+SHEET_T3_hold-drift-exit | hang 1 cot 3 | T3_hold-drift-exit_A | frame 20
+SHEET_T3_hold-drift-exit | hang 2 cot 3 | T3_hold-drift-exit_B | frame 20
+SHEET_T3_hold-drift-exit | hang 1 cot 4 | T3_hold-drift-exit_A | frame 30
+SHEET_T3_hold-drift-exit | hang 2 cot 4 | T3_hold-drift-exit_B | frame 30
+SHEET_T3_hold-drift-exit | hang 1 cot 5 | T3_hold-drift-exit_A | frame 40
+SHEET_T3_hold-drift-exit | hang 2 cot 5 | T3_hold-drift-exit_B | frame 40
+SHEET_T3_hold-drift-exit | hang 1 cot 6 | T3_hold-drift-exit_A | frame 50
+SHEET_T3_hold-drift-exit | hang 2 cot 6 | T3_hold-drift-exit_B | frame 50
+SHEET_T3_hold-drift-exit | hang 3 cot 1 | T3_hold-drift-exit_A | frame 56
+SHEET_T3_hold-drift-exit | hang 4 cot 1 | T3_hold-drift-exit_B | frame 56
+SHEET_T3_hold-drift-exit | hang 3 cot 2 | T3_hold-drift-exit_A | frame 57
+SHEET_T3_hold-drift-exit | hang 4 cot 2 | T3_hold-drift-exit_B | frame 57
+SHEET_T3_hold-drift-exit | hang 3 cot 3 | T3_hold-drift-exit_A | frame 58
+SHEET_T3_hold-drift-exit | hang 4 cot 3 | T3_hold-drift-exit_B | frame 58
+SHEET_T3_hold-drift-exit | hang 3 cot 4 | T3_hold-drift-exit_A | frame 59
+SHEET_T3_hold-drift-exit | hang 4 cot 4 | T3_hold-drift-exit_B | frame 59
+SHEET_T3_hold-drift-exit | hang 3 cot 5 | T3_hold-drift-exit_A | frame 60
+SHEET_T3_hold-drift-exit | hang 4 cot 5 | T3_hold-drift-exit_B | frame 60
+SHEET_T3_hold-drift-exit | hang 3 cot 6 | T3_hold-drift-exit_A | frame 61
+SHEET_T3_hold-drift-exit | hang 4 cot 6 | T3_hold-drift-exit_B | frame 61
+SHEET_T3_hold-drift-exit | hang 5 cot 1 | T3_hold-drift-exit_A | frame 62
+SHEET_T3_hold-drift-exit | hang 6 cot 1 | T3_hold-drift-exit_B | frame 62
+SHEET_T3_hold-drift-exit | hang 5 cot 2 | T3_hold-drift-exit_A | frame 63
+SHEET_T3_hold-drift-exit | hang 6 cot 2 | T3_hold-drift-exit_B | frame 63
+SHEET_T3_hold-drift-exit | hang 5 cot 3 | T3_hold-drift-exit_A | frame 64
+SHEET_T3_hold-drift-exit | hang 6 cot 3 | T3_hold-drift-exit_B | frame 64
+SHEET_T3_hold-drift-exit | hang 5 cot 4 | T3_hold-drift-exit_A | frame 65
+SHEET_T3_hold-drift-exit | hang 6 cot 4 | T3_hold-drift-exit_B | frame 65
+SHEET_T3_hold-drift-exit | hang 5 cot 5 | T3_hold-drift-exit_A | frame 66
+SHEET_T3_hold-drift-exit | hang 6 cot 5 | T3_hold-drift-exit_B | frame 66
+SHEET_T3_hold-drift-exit | hang 5 cot 6 | T3_hold-drift-exit_A | frame 67
+SHEET_T3_hold-drift-exit | hang 6 cot 6 | T3_hold-drift-exit_B | frame 67
+thu muc xuat D:/r&d OpenClaw/EDITING LAB/02_MOTION-LAB/2026-12-11_cycle01-keyframe-taste/06_renders ton tai: true
+da goi saveFrameToPng: SHEET_T1_stagger (AE co the ghi file tre vai chuc giay)
+da goi saveFrameToPng: SHEET_T2_pop (AE co the ghi file tre vai chuc giay)
+da goi saveFrameToPng: SHEET_T3_hold-drift-exit (AE co the ghi file tre vai chuc giay)

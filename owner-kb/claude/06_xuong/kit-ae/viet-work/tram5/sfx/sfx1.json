@@ -1,0 +1,396 @@
+{
+ "dur": 56.3,
+ "sr": 48000,
+ "lib": "G:/Duc Viet/SFX",
+ "events": [
+  {
+   "t": 1.0,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -13.6,
+   "align": "peak",
+   "tag": "hook · PROMPT đập",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.9
+  },
+  {
+   "t": 1.0,
+   "f": "02 Impact & Boom/impact-pure-sub-fall-01.wav",
+   "pk": -16.6,
+   "align": "peak",
+   "tag": "hook · PROMPT sub",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 1.0
+  },
+  {
+   "t": 7.947,
+   "f": "03 Riser & Suspense/riser-airy-build-01.wav",
+   "pk": -17.6,
+   "align": "peak",
+   "tag": "riser vào drop (khí)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 7.947,
+   "f": "03 Riser & Suspense/riser-futuristic-build-01.wav",
+   "pk": -19.6,
+   "align": "peak",
+   "tag": "riser vào drop (sáng)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 7.887,
+   "f": "01 Whoosh & Transition/whoosh-reversed-breath-rush-01.mp3",
+   "pk": -23.6,
+   "align": "peak",
+   "tag": "hút ngược vào drop",
+   "tang": "A",
+   "fo": 0.03
+  },
+  {
+   "t": 7.967,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -12.6,
+   "align": "peak",
+   "tag": "DROP · sub",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.3
+  },
+  {
+   "t": 7.967,
+   "f": "02 Impact & Boom/impact-heavy-futuristic-thump-01.wav",
+   "pk": -13.6,
+   "align": "peak",
+   "tag": "DROP · thump (vòng tròn nở)",
+   "tang": "A",
+   "fo": 0.4,
+   "cut0": 0.9,
+   "len": 1.4
+  },
+  {
+   "t": 9.067,
+   "f": "02 Impact & Boom/impact-light-film-thump-03.wav",
+   "pk": -16.2,
+   "align": "peak",
+   "tag": "\"Trâm\" pound",
+   "tang": "B",
+   "fo": 0.3,
+   "len": 0.6
+  },
+  {
+   "t": 22.433,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-02.wav",
+   "pk": -16.6,
+   "align": "peak",
+   "tag": "\"khỏi được?\"",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.7
+  },
+  {
+   "t": 27.067,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -17.6,
+   "align": "peak",
+   "tag": "\"cấu trúc\"",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.7
+  },
+  {
+   "t": 44.247,
+   "f": "03 Riser & Suspense/riser-massive-build-02.wav",
+   "pk": -17.6,
+   "align": "peak",
+   "tag": "riser \"khác hẳn nhau…\" → 808",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 44.247,
+   "f": "03 Riser & Suspense/riser-sibilant-build-02.wav",
+   "pk": -22.6,
+   "align": "peak",
+   "tag": "riser 808 (sáng)",
+   "tang": "A",
+   "fo": 0.05
+  },
+  {
+   "t": 44.267,
+   "f": "02 Impact & Boom/impact-heavy-futuristic-thump-01.wav",
+   "pk": -12.6,
+   "align": "peak",
+   "tag": "808 · thẻ anh Hiếu mở",
+   "tang": "A",
+   "fo": 0.5,
+   "cut0": 0.9,
+   "len": 1.6
+  },
+  {
+   "t": 44.267,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -14.6,
+   "align": "peak",
+   "tag": "808 · sub",
+   "tang": "A",
+   "fo": 0.5,
+   "len": 1.2
+  },
+  {
+   "t": 46.067,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-02.wav",
+   "pk": -16.6,
+   "align": "peak",
+   "tag": "\"14 tầng\" slam",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.7
+  },
+  {
+   "t": 46.167,
+   "f": "09 Magic & Sparkle/magic-brief-twinkle-01.mp3",
+   "pk": -25.2,
+   "align": "start",
+   "tag": "\"14 tầng\" lấp lánh",
+   "tang": "B",
+   "len": 1.2,
+   "fo": 0.5
+  },
+  {
+   "t": 54.667,
+   "f": "02 Impact & Boom/impact-mid-futuristic-thump-01.wav",
+   "pk": -13.6,
+   "align": "peak",
+   "tag": "CTA \"ưu đãi\"",
+   "tang": "A",
+   "fo": 0.3,
+   "len": 0.8
+  },
+  {
+   "t": 54.667,
+   "f": "02 Impact & Boom/impact-futuristic-sub-fall-02.wav",
+   "pk": -17.6,
+   "align": "peak",
+   "tag": "CTA sub",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 1.0
+  },
+  {
+   "t": 54.717,
+   "f": "09 Magic & Sparkle/magic-sparkle-magic-shimmer-01.mp3",
+   "pk": -26.2,
+   "align": "start",
+   "tag": "CTA viền mint quét",
+   "tang": "B",
+   "len": 1.6,
+   "fo": 0.6
+  },
+  {
+   "t": 56.0,
+   "f": "02 Impact & Boom/impact-light-film-thump-01.wav",
+   "pk": -26.6,
+   "align": "peak",
+   "tag": "kết · đuôi trầm",
+   "tang": "A",
+   "fo": 0.4,
+   "len": 0.3
+  },
+  {
+   "t": 1.867,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-02.wav",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "X hook → A",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 10.4,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "zoom xuyên T1 → TikTok",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 13.767,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-04.wav",
+   "pk": -22.3,
+   "align": "peak",
+   "tag": "TikTok → Higgsfield",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 15.233,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-06.wav",
+   "pk": -22.3,
+   "align": "peak",
+   "tag": "Create → History",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 17.533,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-03.wav",
+   "pk": -22.3,
+   "align": "peak",
+   "tag": "pixel → A",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 18.4,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-01.wav",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "thẻ mở → đơn thuốc",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 23.133,
+   "f": "01 Whoosh & Transition/whoosh-lens-rush-01.mp3",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "zoom xuyên nút → T2",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 25.033,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-05.wav",
+   "pk": -22.3,
+   "align": "peak",
+   "tag": "pixel → A",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 27.467,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-08.wav",
+   "pk": -20.3,
+   "align": "peak",
+   "tag": "lướt → ống ngắm",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 34.9,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-02.wav",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "thẻ bay lên → A",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 38.8,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-07.wav",
+   "pk": -22.3,
+   "align": "peak",
+   "tag": "pixel → 2 output",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 43.0,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-09.wav",
+   "pk": -25.3,
+   "align": "peak",
+   "tag": "lướt → A5",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 47.067,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-10.wav",
+   "pk": -20.3,
+   "align": "peak",
+   "tag": "lướt → CTA",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 51.233,
+   "f": "01 Whoosh & Transition/whoosh-futuristic-pass-03.wav",
+   "pk": -21.3,
+   "align": "peak",
+   "tag": "X → CTA cuối",
+   "tang": "C",
+   "fo": 0.15
+  },
+  {
+   "t": 17.533,
+   "f": "05 Glitch & Static/glitch-crisp-dropout-09.wav",
+   "pk": -26.3,
+   "align": "peak",
+   "tag": "pixel · gợn số",
+   "tang": "C"
+  },
+  {
+   "t": 25.033,
+   "f": "05 Glitch & Static/glitch-crisp-dropout-09.wav",
+   "pk": -26.3,
+   "align": "peak",
+   "tag": "pixel · gợn số",
+   "tang": "C"
+  },
+  {
+   "t": 38.8,
+   "f": "05 Glitch & Static/glitch-crisp-dropout-09.wav",
+   "pk": -26.3,
+   "align": "peak",
+   "tag": "pixel · gợn số",
+   "tang": "C"
+  },
+  {
+   "t": 12.0,
+   "f": "04 UI & Click/ui-pointer-tick-01.wav",
+   "pk": -25.2,
+   "align": "peak",
+   "tag": "chạm bình luận",
+   "tang": "B"
+  },
+  {
+   "t": 14.067,
+   "f": "04 UI & Click/ui-pointer-tick-02.wav",
+   "pk": -25.2,
+   "align": "peak",
+   "tag": "dán prompt",
+   "tang": "B"
+  },
+  {
+   "t": 14.867,
+   "f": "04 UI & Click/ui-interface-key-tick-01.wav",
+   "pk": -25.2,
+   "align": "peak",
+   "tag": "bấm Generate",
+   "tang": "B"
+  },
+  {
+   "t": 23.0,
+   "f": "04 UI & Click/ui-pointer-tick-03.wav",
+   "pk": -25.2,
+   "align": "peak",
+   "tag": "bấm \"Tự kê đơn\"",
+   "tang": "B"
+  },
+  {
+   "t": 13.333,
+   "f": "04 UI & Click/ui-plop-notification-01.mp3",
+   "pk": -28.2,
+   "align": "start",
+   "tag": "toast \"Đã sao chép\"",
+   "tang": "B",
+   "len": 0.6,
+   "fo": 0.3
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+TRAM 5 · PHASE 1 · LẦN 3c (15/11) — chuyển cảnh giữa 2 đoạn A-roll liền nhau (Việt: "từ đoạn hook về đoạn sau hơi khựng")
+- 2 chỗ cắt khung trong A-roll: 1,87 s (cận → trung, hết hook) và 51,23 s (CTA).
+- Mask transition bằng chữ X logo MagentX (đúng 3 mảnh brand): X bay ngang từ trái vào, phóng to theo hàm mũ quanh thân cánh lớn tới khi phủ kín khung.
+  Trước điểm cắt: TRONG X là khung mới; sau điểm cắt: NGOÀI X là khung cũ đứng hình → không còn khựng. Viền mint mảnh có glow + motion blur, dài ~0,5 s (15 frame).
+- Phần còn lại giữ nguyên lần 3b (glow mint quét ở "ưu đãi").
+FILE: TRAM5_P1-lan3c_aroll.mp4 · _nhe.mp4 · TRAM5_P1-lan3c_chuyen-canh-X_tung-frame.jpg (2 cú chuyển, từng frame)

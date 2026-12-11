@@ -1,0 +1,20 @@
+[00:00.00 - 00:08.04] Học khoái AI Media Mastery rồi mới biết, model xịn chưa chắc ra video đẹp đâu nha. Vì model chỉ là một phần nhỏ thôi, phần lớn, nằm ở chỗ ít ai để ý.
+    Học@0.00 khoái@0.26 AI@0.40 Media@0.64 Mastery@0.88 rồi@1.40 mới@1.52 biết,@1.68 model@2.24 xịn@2.44 chưa@2.72 chắc@2.88 ra@3.12 video@3.26 đẹp@3.44 đâu@3.62 nha.@3.74 Vì@4.20 model@4.48 chỉ@4.72 là@4.98 một@5.10 phần@5.20 nhỏ@5.34 thôi,@5.58 phần@6.04 lớn,@6.22 nằm@6.60 ở@6.98 chỗ@7.10 ít@7.34 ai@7.58 để@7.72 ý.@7.84
+[00:08.26 - 00:15.08] Và hello, mình là Trâm đến từ MagentX. Video AI đẹp hay xấu phụ thuộc vào nhiều thứ, ảnh input, prompt, rồi mới tới model.
+    Và@8.26 hello,@8.36 mình@8.94 là@9.04 Trâm@9.22 đến@9.54 từ@9.70 MagentX.@9.94 Video@10.60 AI@10.82 đẹp@11.02 hay@11.24 xấu@11.34 phụ@11.58 thuộc@11.76 vào@11.90 nhiều@12.04 thứ,@12.18 ảnh@12.86 input,@13.00 prompt,@13.86 rồi@14.48 mới@14.56 tới@14.68 model.@14.82
+[00:15.36 - 00:22.10] Ảnh input mệt thì video chất lượng kém, thiếu character sheet thì mỗi cảnh một khu mặt. Hai video này cùng một model chỉ khác ảnh input thôi.
+    Ảnh@15.36 input@15.50 mệt@15.68 thì@15.98 video@16.12 chất@16.34 lượng@16.60 kém,@16.70 thiếu@17.12 character@17.32 sheet@17.60 thì@17.90 mỗi@18.24 cảnh@18.56 một@18.80 khu@18.92 mặt.@19.10 Hai@19.48 video@19.62 này@19.84 cùng@20.04 một@20.32 model@20.56 chỉ@20.90 khác@21.18 ảnh@21.38 input@21.56 thôi.@21.82
+[00:22.40 - 00:29.46] Vậy input chuẩn rồi, cứ chọn model xịn nhất là xong hả ta? Không, vì không có model nào là xịn nhất hết. Mỗi model có một thế mạnh riêng.
+    Vậy@22.40 input@22.56 chuẩn@22.76 rồi,@22.98 cứ@23.54 chọn@23.66 model@23.90 xịn@24.12 nhất@24.36 là@24.50 xong@24.66 hả@24.86 ta?@25.00 Không,@25.50 vì@26.04 không@26.26 có@26.54 model@26.74 nào@26.94 là@27.14 xịn@27.28 nhất@27.48 hết.@27.64 Mỗi@27.94 model@28.14 có@28.36 một@28.62 thế@28.74 mạnh@28.88 riêng.@29.04
+[00:29.46 - 00:32.94] CDN 2.5 thì giữ được gương mặt tốt qua nhiều cảnh, trên được tới 30 giây.
+    CDN@29.46 2@29.76 .5@29.86 thì@30.22 giữ@30.48 được@30.64 gương@30.76 mặt@30.92 tốt@31.06 qua@31.26 nhiều@31.40 cảnh,@31.54 trên@32.02 được@32.12 tới@32.26 30@32.42 giây.@32.66
+[00:33.10 - 00:36.44] OmniFlash 1.2 thì thoại tiếng Việt cực tốt, nghe rất là thật.
+    OmniFlash@33.10 1@33.50 .2@33.68 thì@34.12 thoại@34.42 tiếng@34.68 Việt@34.90 cực@35.04 tốt,@35.34 nghe@35.82 rất@35.98 là@36.16 thật.@36.26
+[00:36.58 - 00:40.40] Còn cái link thì chuyển động mạnh, giá thì mềm hơn, hợp để testing nhiều bản.
+    Còn@36.58 cái@36.80 link@37.02 thì@37.18 chuyển@37.52 động@37.74 mạnh,@37.86 giá@38.30 thì@38.54 mềm@38.64 hơn,@38.86 hợp@39.28 để@39.54 testing@39.64 nhiều@39.92 bản.@40.18
+[00:40.56 - 00:45.56] Nếu bạn muốn tiết kiệm credit vào thời gian, bạn phải biết lỗi nằm ở đâu, input, ROM hay là model.
+    Nếu@40.56 bạn@40.86 muốn@41.10 tiết@41.30 kiệm@41.50 credit@41.64 vào@41.86 thời@42.04 gian,@42.24 bạn@42.66 phải@42.84 biết@42.96 lỗi@43.16 nằm@43.40 ở@43.60 đâu,@43.70 input,@44.06 ROM@44.74 hay@44.98 là@45.22 model.@45.32
+[00:45.84 - 00:50.48] Ở AI Media Mastery bài hiếu sẽ giúp bạn đánh giá được output, biết size ở đâu và sửa đúng chỗ.
+    Ở@45.84 AI@46.06 Media@46.26 Mastery@46.56 bài@47.06 hiếu@47.22 sẽ@47.42 giúp@47.56 bạn@47.74 đánh@47.90 giá@48.08 được@48.24 output,@48.36 biết@49.04 size@49.18 ở@49.40 đâu@49.52 và@49.72 sửa@49.88 đúng@50.06 chỗ.@50.18
+[00:50.66 - 00:53.94] Comment Mastery hoặc nhắc vào link bên dưới để biết thêm thông tin nha!
+    Comment@50.66 Mastery@51.02 hoặc@51.58 nhắc@51.78 vào@51.96 link@52.08 bên@52.20 dưới@52.30 để@52.62 biết@52.80 thêm@52.92 thông@53.04 tin@53.24 nha!@53.42

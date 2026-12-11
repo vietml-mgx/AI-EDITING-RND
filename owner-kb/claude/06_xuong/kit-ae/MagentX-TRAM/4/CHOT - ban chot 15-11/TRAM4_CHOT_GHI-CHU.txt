@@ -1,0 +1,28 @@
+TRAM 4 · BẢN CHỐT (15/11) · video "model xịn chưa chắc đẹp" · 1080×1920 · 30 fps · 54,4 s
+Mọi file đặt ở 0:00 là khớp từng frame với nhau.
+
+1  TRAM4_CHOT_1_LOP-CHU-duoi_prores4444-alpha.mov   ProRes 4444, alpha premultiplied — chữ A-roll phía dưới (glow mức 2 + bóng), không tiếng
+2  TRAM4_CHOT_2_LOP-UI-tren-dau_prores4444-alpha.mov ProRes 4444, alpha premultiplied — UI kính trên đầu (đã có clip gen mới ở thẻ A1/A2;
+                                                      nền mờ trong thẻ dựng sẵn từ footage → để đúng 0:00; thẻ lỗi đỏ đã đục theo đầu Trâm)
+3  TRAM4_CHOT_3_FULL-hoan-chinh_prores422hq.mov      ProRes 422 HQ — video hoàn chỉnh (lần 11) + tiếng MIX giọng + nhạc + SFX (−13,9 LUFS, true peak −1,4 dBTP)
+4  TRAM4_CHOT_4_NHAC.wav                             nhạc đã ghép theo video (drop đúng 4,30 s, bỏ ô nghỉ), 48 kHz, đúng 54,4 s
+5  TRAM4_CHOT_5_SFX-sound-design.wav                 SFX do mình thiết kế, 48 kHz 24-bit, đặt ở mức đã cân với giọng + nhạc (thả vào là dùng được)
+   TRAM4_CHOT_5_SFX_cue-moc.csv                      bảng 124 tiếng: tầng, mục, mốc giây, file gốc trong G:\Duc Viet\SFX
+kèm: TRAM4_CHOT_kem_GIONG.wav (giọng riêng) · TRAM4_CHOT_kem_MIX-giong-nhac-sfx.wav (bản mix) · TRAM4_CHOT_xem-nhanh_co-SFX.mp4 (xem điện thoại)
+
+SOUND DESIGN — học từ 2 video Việt gửi (Herman Huang "3 Sound Design Secrets…", Joseph "Master Viral Sound Design for Short-Form…"):
+- 1 bảng âm thống nhất: họ "futuristic" trong thư viện SFX của Việt (whoosh futuristic pass, futuristic thump, futuristic sub-fall,
+  riser futuristic/airy/massive build, glitch data, UI interface tone) + chất liệu (check, bút, gõ phím, chuột, đồng hồ, lấp lánh).
+- Lượt RISER → HIT (tension):
+  · Hook: riser dâng suốt câu, ĐỈNH đúng lúc nói xong "…ra video đẹp đâu nha" (3,95 s) → hút ngược → HIT 3 lớp (sub + thump + data zap) đúng drop nhạc / cắt cảnh 4,30 s.
+  · "…chọn model xịn nhất là xong hả ta?" → riser → HIT ở "Không" (25,37 s).
+  · Pill "input, prompt hay là model" → riser → HIT lộ logo AI Media Mastery (45,83 s) + lấp lánh logo.
+  · Swell khi nhạc vào lại sau ô nghỉ (21,8 s) · punch → impact ở CTA "Comment Mastery" (50,67 s) · đuôi trầm kết.
+- Lượt CHUYỂN ĐỘNG: whoosh ở 15 điểm cắt / chuyển cảnh, đỉnh tiếng = frame chuyển động nhanh nhất; pixel → glitch data; vuốt ngang → swipe.
+- Lượt TEXTURE: tiếng interface cho chữ / pill bật (cao dần theo nhịp đếm), ✓ / ✗, data tick cho số credit chạy, đồng hồ cho kim quay,
+  bút cho mũi tên vẽ, gõ phím "Mastery", click chuột nút link, lấp lánh logo.
+- Mức (đo so với mix giọng + nhạc): hit lớn ≈ −3,7 dB · UI/texture ≈ −17 dB · whoosh ≈ −16 dB (theo gu "thưa mà nặng" đã đo của Việt).
+
+LƯU Ý BẢN QUYỀN (trước khi chạy quảng cáo):
+- SFX lấy từ G:\Duc Viet\SFX (bộ EditAtlas) — file _DOC-TRUOC.txt ghi chưa có giấy phép rõ ràng.
+- Nhạc tạo trên Suno gói free → không có quyền dùng thương mại. Cần thay / mua bản quyền nếu chạy ads.

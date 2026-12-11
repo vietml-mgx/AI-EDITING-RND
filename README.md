@@ -1,67 +1,46 @@
 # AI-EDITING-RND
 
-> Thư viện R&D mở về **AI-assisted video editing**: typography, motion graphics, visual storytelling, sound design, trend research và workflow automation — được vận hành bởi một đội agent AI chuyên môn và được duyệt bởi THE DIRECTOR.
+> **Mục đích duy nhất:** dữ liệu để **AI học edit** — Việt dùng repo này để train editing agent của mình.
+> Repo **private**. Nội dung do đội 7 agent R&D (OpenClaw) tạo, THE DIRECTOR duyệt, Việt duyệt trước khi push.
 
-Open R&D library for AI-assisted video editing, built and reviewed by a team of specialist AI agents running on [OpenClaw](https://docs.openclaw.ai).
+## Tư duy học (đọc trước tiên)
 
-## Cấu trúc đội (Lab structure)
+**Luôn học từ MINDSET và PROJECT, không học qua hình ảnh.** Với mỗi ref: xem khung hình 1 lượt → học project thật (After Effects / Premiere / template, preset) → dựng lại từ project trống 1 lượt → ghi nhớ thành thẻ kèm mindset → áp dụng vào dự án thật của Việt.
+Chi tiết: [docs/LEARNING_MINDSET.md](docs/LEARNING_MINDSET.md).
 
-```
-                    01 · THE DIRECTOR (Giám đốc R&D)
-           Điều phối · Đánh giá · Tổng hợp · GitHub
-                              │
-  ┌──────────────┬────────────┼─────────────┬──────────────┬────────────────────┐
-02 TYPE LAB   03 MOTION LAB  04 CUT LAB   05 SOUND LAB   06 RADAR   07 PIPELINE ENGINEER
-```
+## Agent dùng repo này thế nào
 
-| # | Lab | Vai trò | Phạm vi |
-|---|-----|---------|---------|
-| 01 | THE DIRECTOR | Executive R&D Director | Điều phối, đánh giá, tổng hợp, xuất bản |
-| 02 | 📚 TYPE LAB | Text Effect Specialist | Typography, text animation, text presets, kinetic type, captions |
-| 03 | 🌀 MOTION LAB | Motion Graphics Specialist | SaaS motion, UI animation, 2D/3D motion graphics |
-| 04 | ✂️ CUT LAB | Editing & Visual Storytelling Specialist | Cutting, pacing, structure, continuity, visual storytelling |
-| 05 | 🎧 SOUND LAB | Sound Design & Music Specialist | Music editing, SFX, dialogue, mixing, loudness |
-| 06 | 📡 RADAR | Trend Researcher | YouTube, TikTok, Instagram, X, Facebook, websites, Envato |
-| 07 | ⚙️ PIPELINE ENGINEER | Workflow & Automation Specialist | AI editing workflow, automation, MCP, scripting, benchmarks |
+| Thư mục | Dùng để |
+|---|---|
+| [`agent-skills/`](agent-skills/) | Skill agent nạp thẳng (SKILL.md + scripts). Hiện có bản nháp: rough-cut-from-transcript, caption-style-house |
+| [`knowledge/cards/`](knowledge/INDEX.md) | **81 thẻ kỹ thuật** (cut, story, typography, motion, sound, trend, workflow) — mỗi thẻ 1 kỹ thuật, frontmatter chuẩn, khi nào dùng / không dùng, thông số có đơn vị, các bước, cách tự kiểm |
+| [`rules/`](rules/) | **360 luật nguyên tử** (YAML) + luật gốc về cách học — dùng cho planner / validator |
+| [`datasets/`](datasets/) | `cards.all.jsonl` (mỗi thẻ 1 dòng, cho RAG/train), `examples.all.jsonl` (**206 ví dụ** tình huống → quyết định → lý do), `cards-index.json` |
+| [`taste/`](taste/README.md) | Gu riêng của Việt (thẻ loại owner-preference) — tách khỏi nguyên tắc chung |
+| [`evals/`](evals/README.md) | Bài kiểm agent (đang xây) |
+| [`tools/`](tools/) | Công cụ đã chạy thử: build_corpus (kiểm + biên dịch corpus), shot_lengths (đo nhịp cắt), whisper_words, rough_cut, vi-font-check, safe-box |
+| [`owner-kb/`](owner-kb/) | Kho kiến thức gốc của Việt (D:\claude + D:\EDITOR-THOIDAIMOI), đã lọc phần riêng tư và tài sản có license |
+| [`repos/`](repos/README.md) | 32 repo bên thứ ba dạng **git submodule** (chỉ con trỏ, giữ license gốc) |
+| [`research/`](research/) | Bài nghiên cứu gốc của từng lab (để truy nguồn) |
+| [`reports/`](reports/) | Báo cáo tổng hợp + QC từng vòng |
+| [`docs/`](docs/) | LAB_STANDARD, CARD_SCHEMA, LEARNING_MINDSET, OWNER_KNOWLEDGE_MAP |
+| [`labs/`](labs/) | Định nghĩa 7 agent (AGENTS.md, SOUL.md) |
+| `vault/` | 🔒 Memory / error log / feedback log của Việt — **mã hoá age**, chỉ Việt giải mã được |
 
-Tất cả báo cáo đi về THE DIRECTOR. Chỉ THE DIRECTOR được xuất bản lên repo này.
+Lấy cả repo kèm submodule: `git clone --recurse-submodules --shallow-submodules <url>` (nặng, ≈ 1,5 GB) hoặc chỉ lấy repo cần: `git submodule update --init --depth 1 repos/<tên>`.
 
-## Quy trình chung (7 bước)
+## Mức bằng chứng
 
-1. **DISCOVER** — tìm tài liệu, tutorial, project, kỹ thuật mới.
-2. **COLLECT** — lưu nguồn, video, transcript, project và thông tin liên quan.
-3. **ANALYZE** — phân tích nguyên lý, cách thực hiện, cấu trúc project và ứng dụng.
-4. **REPLICATE** — thử nghiệm tái tạo kỹ thuật nếu có đủ công cụ và tài nguyên.
-5. **DOCUMENT** — đóng gói thành hướng dẫn, workflow, công thức và ví dụ.
-6. **REPORT** — gửi kết quả cho Director đánh giá.
-7. **PUBLISH** — Director duyệt và cập nhật thư viện R&D trên GitHub.
+L0 giả thuyết · L1 một nguồn · L2 ≥ 2 nguồn độc lập khớp · L3 đã dựng lại / đo thật · L4 đã dùng trong dự án thật của Việt và được chấp nhận. Agent **không** được coi L0–L1 là chân lý.
 
-Chi tiết: [docs/LAB_STANDARD.md](docs/LAB_STANDARD.md) · Evidence levels L0–L4 · Submission format bắt buộc.
+## Đội lab
 
-## Repo layout
+THE DIRECTOR · TYPE LAB · MOTION LAB · CUT LAB (visual storytelling) · SOUND LAB · RADAR · PIPELINE ENGINEER — quy trình 7 bước DISCOVER → COLLECT → ANALYZE → REPLICATE → DOCUMENT → REPORT → PUBLISH ([docs/LAB_STANDARD.md](docs/LAB_STANDARD.md)).
 
-| Path | Nội dung |
-|------|----------|
-| `docs/` | Chuẩn lab, quy trình, hướng dẫn đóng góp |
-| `labs/<lab>/` | Định nghĩa agent (AGENTS.md, SOUL.md) — dùng lại được cho OpenClaw của bạn |
-| `knowledge/` | Kiến thức **đã duyệt**, phân theo category; xem [knowledge/INDEX.md](knowledge/INDEX.md) |
-| `reports/` | Báo cáo tổng hợp sau mỗi research cycle |
-| `scripts/` | Công cụ (vault lock/unlock, …) |
-| `vault/` | 🔒 **Mã hoá** — memory cá nhân, error log, feedback log của owner. Không đọc được nếu không có private key. |
-| `CHANGELOG.md` | Lịch sử cập nhật |
+## Không có trong repo
 
-## Dùng lại đội agent này
+Template / preset / font / SFX có license (Envato, Mixkit…), ảnh cắt từ reel của creator khác, video/audio, memory và hội thoại riêng của Việt (chỉ ở dạng mã hoá trong vault), danh sách file trên máy.
 
-1. Cài [OpenClaw](https://docs.openclaw.ai).
-2. Tạo agent cho từng lab (`openclaw agents add <id> --workspace <path>`).
-3. Copy `labs/<id>/AGENTS.md` và `labs/<id>/SOUL.md` vào workspace của agent đó.
-4. Cho agent chính quyền giao việc: `agents.entries.main.subagents.allowAgents = ["*"]`.
+## License
 
-## 🔒 Vault (private section)
-
-Thư mục `vault/` chứa file `*.age` được mã hoá bằng [age](https://github.com/FiloSottile/age) (X25519 + ChaCha20-Poly1305). Repo public, nhưng nội dung vault chỉ giải mã được bằng private key của owner. Xem [vault/README.md](vault/README.md).
-
-## Licensing
-
-- Tài liệu & kiến thức: [CC BY 4.0](LICENSE-DOCS) · Code/scripts: [MIT](LICENSE).
-- Repo **không** chứa Envato source assets, licensed project files, fonts, audio hay footage. Chỉ có phân tích, link tham chiếu và công thức tự tái tạo.
+Tài liệu: CC BY 4.0 (LICENSE-DOCS) · code tự viết: MIT (LICENSE) · repo bên thứ ba: theo license riêng của từng repo · vault: riêng tư.

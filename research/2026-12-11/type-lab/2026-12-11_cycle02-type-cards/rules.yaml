@@ -1,0 +1,401 @@
+# TYPE LAB — cycle02 atomic rules (2026-12-11). Schema: _shared/CARD_SCHEMA.md
+# Frame values: always derived from seconds; @25 and @30 given in unit field.
+- id: typography.house.font_count
+  value: "2"
+  unit: "fonts"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "D:/claude/03_memory font-chi-futura-regular.md (CHỐT 2026-11-12)"
+  card: typography.house-type-system
+- id: typography.house.font_info
+  value: "SFU Futura Regular"
+  unit: "font"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner memory 2026-11-12"
+  card: typography.house-type-system
+- id: typography.house.font_emotion
+  value: "Playfair Display"
+  unit: "font"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner memory 2026-11-13"
+  card: typography.house-type-system
+- id: typography.house.case
+  value: "lowercase (proper nouns keep caps)"
+  unit: "—"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "viet-typo-capcut style-guide §3 (2026-11-09)"
+  card: typography.house-type-system
+- id: typography.house.size_ratio_small_to_big
+  value: "0.25"
+  unit: "ratio"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "_HE-CHU-ANTLON §1"
+  card: typography.house-type-system
+- id: typography.house.small_text_pct_h
+  value: "2.5-3"
+  unit: "% H"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "_HE-CHU-ANTLON §1"
+  card: typography.house-type-system
+- id: typography.house.big_text_pct_h
+  value: "10-13"
+  unit: "% H"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "_HE-CHU-ANTLON §1"
+  card: typography.house-type-system
+- id: typography.house.accent_colors_per_cluster_max
+  value: "1"
+  unit: "colors"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "viet-typo §7; HE-CHU §1"
+  card: typography.house-type-system
+- id: typography.house.vi_line_overlap_pct
+  value: "5-10"
+  unit: "% of cap height"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "_HE-CHU-ANTLON §4"
+  card: typography.house-type-system
+- id: typography.house.numbers_font
+  value: "SFU Futura (never Playfair)"
+  unit: "—"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner memory; BO-NAO §B3"
+  card: typography.house-type-system
+- id: typography.house.text_over_face
+  value: "forbidden"
+  unit: "—"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "viet-typo §5b (CHỐT 2026-11-08)"
+  card: typography.house-type-system
+- id: typography.caption1.words_per_card
+  value: "1"
+  unit: "words"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 (5 reels @ant.lon)"
+  card: typography.caption-single-word
+- id: typography.caption1.hold_s
+  value: "0.10-0.30"
+  unit: "s (=3-8 f@25, 3-9 f@30)"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 + CUT LAB 25 fps"
+  card: typography.caption-single-word
+- id: typography.caption1.center_y_pct_h
+  value: "55-62"
+  unit: "% H"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "owner HE-CHU §2 + R&D 001"
+  card: typography.caption-single-word
+- id: typography.caption1.small_tier_pct_h
+  value: "2"
+  unit: "% H"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner + R&D 001 re-check (K-2)"
+  card: typography.caption-single-word
+- id: typography.caption1.big_tier_pct_h
+  value: "6-8"
+  unit: "% H"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 re-check + vargHQ 5.7-7.8 %"
+  card: typography.caption-single-word
+- id: typography.caption1.entry_state_s
+  value: "0.07-0.20"
+  unit: "s (2-5 f@25)"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "R&D 001 re-check (K-1)"
+  card: typography.caption-single-word
+- id: typography.caption.sync_lead_frames
+  value: "1-2"
+  unit: "frames before onset"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ citing ITU-R BT.1359"
+  card: typography.caption-single-word
+- id: typography.caption.single_word_max_video_s
+  value: "20"
+  unit: "s (outside hook/punchline)"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ craft §2"
+  card: typography.caption-chunking-mode
+- id: typography.caption.no_split_numbers_names
+  value: "true"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ craft §2"
+  card: typography.caption-chunking-mode
+- id: typography.caption.reading_cps_max
+  value: "20"
+  unit: "chars/s"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ citing Netflix/BBC"
+  card: typography.caption-chunking-mode
+- id: typography.caption.page_break_silence_ms
+  value: "250 (owner) / 400 (Remotion default)"
+  unit: "ms"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner kinetic-captions KC; vargHQ"
+  card: typography.caption-chunking-mode
+- id: typography.caption.cluster_min_hold_s
+  value: "1.9"
+  unit: "s (cluster 4-5 words, system A)"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "viet-typo §7 (CHỐT 2026-11-09)"
+  card: typography.caption-chunking-mode
+- id: typography.caption.group_size_px_9x16
+  value: "80-96"
+  unit: "px on 1920 H"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ craft §4"
+  card: typography.caption-chunking-mode
+- id: typography.colorpop.duration_s
+  value: "0.12-0.20"
+  unit: "s (3-5 f@25, 4-6 f@30)"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 R09, R01"
+  card: typography.color-pop-active-word
+- id: typography.colorpop.states
+  value: "3"
+  unit: "color states"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 R09"
+  card: typography.color-pop-active-word
+- id: typography.colorpop.ae_range_selector
+  value: "Based On=Words; Shape=Square; Smoothness=0%"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L2
+  source: "Flexile + Adobe helpx"
+  card: typography.color-pop-active-word
+- id: typography.flicker.opacity
+  value: "0"
+  unit: "%"
+  rule_type: universal
+  evidence_level: L2
+  source: "R09 + Creative COW + webcre8tor + Skillshare"
+  card: typography.random-flicker-reveal
+- id: typography.flicker.randomize_order
+  value: "On"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L2
+  source: "idem"
+  card: typography.random-flicker-reveal
+- id: typography.flicker.seed_range
+  value: "0-15 (R09) / 0-30 (webcre8tor)"
+  unit: "int"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R09; F2"
+  card: typography.random-flicker-reveal
+- id: typography.flicker.duration_short_s
+  value: "0.45"
+  unit: "s (11 f@25, 14 f@30)"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 R09"
+  card: typography.random-flicker-reveal
+- id: typography.flicker.duration_long_s
+  value: "0.8"
+  unit: "s (20 f@25, 24 f@30)"
+  rule_type: creator-specific
+  evidence_level: L2
+  source: "R&D 001 R09"
+  card: typography.random-flicker-reveal
+- id: typography.flicker.max_words
+  value: "3"
+  unit: "words"
+  rule_type: universal
+  evidence_level: L0
+  source: "TYPE LAB inference"
+  card: typography.random-flicker-reveal
+- id: typography.behind.occlusion_pct
+  value: "20-40"
+  unit: "% of text height"
+  rule_type: genre-convention
+  evidence_level: L2
+  source: "owner KC; R&D 001; ref 070"
+  card: typography.text-behind-subject
+- id: typography.behind.min_chars
+  value: "5"
+  unit: "chars"
+  rule_type: owner-preference
+  evidence_level: L1
+  source: "owner KC"
+  card: typography.text-behind-subject
+- id: typography.behind.premiere_tracking_hair
+  value: "Better Quality"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L1
+  source: "Adobe helpx mask tracking 2026-11-10"
+  card: typography.text-behind-subject
+- id: typography.serif.max_words_per_cluster
+  value: "2"
+  unit: "words"
+  rule_type: genre-convention
+  evidence_level: L2
+  source: "vargHQ + R&D 001 + owner"
+  card: typography.serif-italic-accent
+- id: typography.serif.scale_vs_sans
+  value: "1.15 (ohneis) / 2.5-3 (owner, @ant.lon)"
+  unit: "x"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "ohneis template; owner"
+  card: typography.serif-italic-accent
+- id: typography.serif.roman_italic_crossfade_f30
+  value: "3"
+  unit: "frames @30"
+  rule_type: genre-convention
+  evidence_level: L1
+  source: "vargHQ serif"
+  card: typography.serif-italic-accent
+- id: typography.safezone.ads_union_box_1080x1920
+  value: "x 120-888, y 288-1248"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L2
+  source: "vargHQ + Meta(Terrads/Koldflux) + TikTok(AdCheckLab) + YouTube(Koldflux)"
+  card: typography.safe-zone-9x16
+- id: typography.safezone.meta_reels_ads
+  value: "top 14%, bottom 35%, sides 6%"
+  unit: "% (269/672/65 px)"
+  rule_type: universal
+  evidence_level: L2
+  source: "Terrads, Koldflux citing Meta Ads Guide"
+  card: typography.safe-zone-9x16
+- id: typography.safezone.tiktok_infeed_ads
+  value: "top 240, bottom 660, sides 120 px + right action column"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L1
+  source: "AdCheckLab citing TikTok Ads Manager"
+  card: typography.safe-zone-9x16
+- id: typography.safezone.youtube_vertical_ads
+  value: "top 288, bottom 672, left 48, right 192"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L2
+  source: "Koldflux measuring Google overlay PNG"
+  card: typography.safe-zone-9x16
+- id: typography.safezone.organic_bottom_y_max
+  value: "1536-1540"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L2
+  source: "owner KC §4 + vargHQ (agree)"
+  card: typography.safe-zone-9x16
+- id: typography.safezone.centered_max_width_px
+  value: "696"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ"
+  card: typography.safe-zone-9x16
+- id: typography.font.vi_missing_letters_max
+  value: "0"
+  unit: "of 178 Vietnamese letters"
+  rule_type: universal
+  evidence_level: L3
+  source: "TYPE LAB cmap test 2026-12-11"
+  card: typography.vietnamese-font-selection
+- id: typography.font.vi_fail_list
+  value: "Jost, Instrument Serif, DM Serif Display, Bebas Neue"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L3
+  source: "TYPE LAB cmap + render 2026-12-11"
+  card: typography.vietnamese-font-selection
+- id: typography.font.vi_pass_list
+  value: "League Spartan, Questrial, Josefin Sans, Be Vietnam Pro, Inter, Montserrat, Playfair Display(+Italic), Fraunces Italic, Noto Serif Display Italic, Anton"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L3
+  source: "TYPE LAB cmap + render 2026-12-11"
+  card: typography.vietnamese-font-selection
+- id: typography.space.tracker_choice
+  value: "static cam→none; 2D object→point track; plane→planar+corner pin; moving 3D cam→3D Camera Tracker"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L2
+  source: "Adobe helpx, Boris FX, DVResolve, CapCut docs"
+  card: typography.space-anchored-text
+- id: typography.space.word_hold_s
+  value: "0.15-0.30"
+  unit: "s (4-8 f@25)"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "owner refs 077, 083 (kkasnoreal)"
+  card: typography.space-anchored-text
+- id: typography.space.drift_max_px_1080p
+  value: "2"
+  unit: "px"
+  rule_type: universal
+  evidence_level: L0
+  source: "TYPE LAB QC threshold (proposal)"
+  card: typography.space-anchored-text
+- id: typography.curve.path_perpendicular
+  value: "On"
+  unit: "—"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "ref 119 Bhavya + Adobe helpx"
+  card: typography.curved-text-3d-track
+- id: typography.curve.orbit_ring
+  value: "radius ~45% W, ~180° in 1.5 s (38 f@25, 45 f@30)"
+  unit: "—"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "owner ref 071"
+  card: typography.curved-text-3d-track
+- id: typography.kinetic.transitions
+  value: "hard cut only"
+  unit: "—"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "ohneis template"
+  card: typography.kinetic-captions-mixed-font
+- id: typography.kinetic.max_same_type_in_row
+  value: "2"
+  unit: "beats"
+  rule_type: creator-specific
+  evidence_level: L1
+  source: "ohneis template"
+  card: typography.kinetic-captions-mixed-font
+- id: typography.kinetic.per_word_anim_max_f30
+  value: "6"
+  unit: "frames @30"
+  rule_type: universal
+  evidence_level: L1
+  source: "vargHQ craft §3"
+  card: typography.kinetic-captions-mixed-font
+- id: workflow.timing.convert_by_seconds
+  value: "true (never copy frame counts across fps)"
+  unit: "—"
+  rule_type: universal
+  evidence_level: L2
+  source: "CUT LAB 25 fps finding + this QC"
+  card: typography.caption-single-word

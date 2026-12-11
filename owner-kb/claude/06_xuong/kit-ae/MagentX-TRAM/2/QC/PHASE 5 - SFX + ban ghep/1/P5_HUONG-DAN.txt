@@ -1,0 +1,37 @@
+TRAM 2 · PHASE 5 — SFX + BẢN GHÉP ĐẦY ĐỦ · lần 1 (14/11/2026)
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+FILE TRONG THƯ MỤC NÀY
+1. P5_XEM-THU_day-du.mp4                BẢN GHÉP ĐẦY ĐỦ (1080×1920): footage + B-roll hook + chữ + 5 MG + ô B-roll đen + giọng + nhạc + SFX.
+   P5_XEM-THU_ban-nhe-dien-thoai.mp4    Bản nhẹ 720×1280.
+2. P5_SFX_track_dat-duoi-tieng-goc.wav  LỚP SFX để tự ghép (48 kHz / 24 bit, dài cả clip): đặt ở 0:00, để 0 dB dưới TIẾNG GỐC của cat_tho là đúng mức
+                                        (cùng quy ước với P1_nhac_da-dat-muc.wav ở Phase 1).
+   P5_SFX_track_muc-trong-mix.wav       Cùng lớp SFX ở mức dùng trong bản mix cuối (to hơn bản trên 9,2 dB, vì mix cuối nâng cả giọng lên −11 LUFS).
+3. P5_MIX_giong+nhac+sfx.wav            Mix cuối đã limiter (−11,2 LUFS, đỉnh −1,0 dBFS) — tiếng của bản xem thử.
+4. P5_cue-list.csv                      44 cue: frame, giây, file SFX, mức đỉnh, tầng, để làm gì.
+5. SFX-da-dung\                         Bản chép các file SFX đã dùng (lấy từ G:\Duc Viet\SFX) để Việt kéo tay / thay trong CapCut.
+6. P5_so-do.json                        Số đo LUFS / đỉnh.
+
+CÁCH LÀM (theo gu SFX đo từ video của Việt: THƯA mà NẶNG)
+- TO (đỉnh −8…−9 dBFS, chỉ ở cao trào): cú drop 3,63 s · dấu ≠ "khác hẳn" 23,5 s · số 5 bật ra 29,9 s · logo AI MEDIA MASTERY 43,0 s · CTA 52,4 s.
+- VỪA (−11…−14): chữ "fail", nút "gen lại", 2 đồng credit bay, thẻ tan "mất tiêu", tiếng flash ở "nét hơn", "ít đi", glitch vào B-roll, khoá dòng "lỗi", riser dài vào drop.
+- NHỎ (−15…−19): whoosh vào từng MG, click cho hộp nhãn, tick checklist, shimmer.
+- Theo cách Việt hoàn thiện clip 4 cú cắt: có riser dâng suốt hook dứt đúng drop, tiếng flash cho cú chớp, click ở hộp nhãn, glitch vào B-roll, dâng ngắn → impact trước CTA.
+- Mỗi file được dò transient và đặt đúng frame hình.
+
+TỰ SOÁT (mình KHÔNG nghe được — soát bằng số đo)
+[đạt] 44 / 44 file có trong kho, không thiếu.     [đạt] Mix cuối −11,2 LUFS, đỉnh −1,0 dBFS (bằng mix Phase 1: SFX không đẩy tổng mức lên).
+[đạt] Lớp SFX riêng: −25,5 LUFS, đỉnh −7,6 dBFS → nằm dưới giọng (−11,6 LUFS trong mix), chỉ 5 cú TO chạm gần mức giọng.
+[CHƯA SOÁT ĐƯỢC] Chất âm từng file có hợp không (kho có 2.341 file, mình chọn theo tên + mô tả trong danh mục, chưa nghe).
+   → Việt nghe bản ghép, chỗ nào chói / lệch gu thì chỉ số dòng trong cue-list, mình đổi file hoặc hạ mức.
+
+LƯU Ý BẢN QUYỀN
+- SFX: kho EditAtlas (edit.trysometh.ing/sfx) không ghi giấy phép → trước khi chạy ads nên kiểm lại hoặc thay bằng SFX có license.
+- Nhạc: bài Suno gói free (v6-mini) → không có quyền dùng thương mại; cần tạo lại bằng gói trả phí trước khi chạy ads.
+
+THỨ TỰ TRACK KHI VIỆT TỰ GHÉP TRONG CAPCUT (từ dưới lên)
+ 1. cat_tho (footage gốc, tiếng gốc)
+ 2. B0_HOOK (0:00:26 → 0:01:22)                                — Phase 4
+ 3. P2_LOP-CHU_ProRes4444 (0:00, dài cả clip)                  — Phase 2
+ 4. MG1 / MG2 / MG3 / MG4 / BROLL1 / MG5 (theo timecode trong tên file) — Phase 3 + 4
+ Tiếng: P1_nhac_da-dat-muc.wav (0:00) + P5_SFX_track_dat-duoi-tieng-goc.wav (0:00), đều 0 dB so với tiếng gốc của cat_tho.

@@ -1,0 +1,63 @@
+TRAM 2 · PHASE 2 — CHỮ TRÊN A-ROLL · LẦN 2 (14/11/2026) · làm lại theo feedback của Việt
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+FEEDBACK CỦA VIỆT → ĐÃ SỬA THẾ NÀO
+1. "Mật độ chữ quá dày, không cần sub mọi chữ"   → từ 12 cụm + 9 hộp (gần như sub hết) xuống 14 cụm ngắn, mỗi ý 1 cụm 3–6 từ; khoảng 40 % số từ lên hình.
+2. "Chữ trắng hơi nhỏ"                            → 50 px lên 74 px (≈ 0,35 cỡ chữ to; bản VML 10_11 là ≈ 0,4).
+3. "Bỏ cái box đi"                                → bỏ toàn bộ hộp. Cảnh cận (áo kem) chữ đọc được nhờ bóng đổ đậm 2 lớp quanh nét chữ, không có mảng nền.
+4. "Chữ to căn giữa, chữ trắng xếp chéo 2 góc, cụm gọn" → mọi cụm: TỪ KHOÁ to (mint, glow) căn giữa khung; chữ trắng nhỏ ở góc TRÊN-TRÁI và DƯỚI-PHẢI của từ khoá; bề ngang cụm ≤ ~730 px.
+5. "Học cách ant.lon sắp xếp, dùng kỹ thuật trong reel DfSfE67Mrtf" → xem mục KỸ THUẬT CHỒNG CHỮ bên dưới (dùng được ở hook; chỗ khác mình nói rõ vì sao không).
+6. "Xem lại ref ant.lon + VML 10_11"              → đã xem lại reel đó (soi khung lockup "outline / effect", "overlapping TEXT", "directly inside Premiere.") và tờ khung VML 10_11:
+                                                    VML = 1 cụm gọn, chữ trắng nhỏ chéo trên-trái / dưới-phải quanh từ khoá xanh glow, có giây không có chữ. Bản này bám đúng khuôn đó.
+
+FILE TRONG THƯ MỤC NÀY
+1. P2v2_xem-thu_cat-tho+chu+nhac.mp4         BẢN GHÉP để xem thử (1080×1920): cat_tho + lớp chữ lần 2 + mix nhạc Phase 1.
+   P2v2_xem-thu_ban-nhe-dien-thoai.mp4       Bản nhẹ 720×1280.
+2. P2v2_LOP-CHU_ProRes4444_2160x3840.mov     LỚP CHỮ để tự ghép với footage gốc: ProRes 4444 alpha (premultiplied), dài cả clip. Đặt ở 0:00, track trên A-roll, Scale 100 %.
+   P2v2_LOP-CHU_ProRes4444_1080x1920.mov     Bản dựng gốc 1080×1920 (bản 2160×3840 là bản phóng 2× từ bản này).
+3. P2v2_demo-sheet.jpg                       15 khung: toàn bộ 14 cụm + logo trên hình.
+   P2v2_dai-chuyen-dong.jpg                  Dải khung dày của hook và cụm tên (xem chữ hiện theo từng từ).
+Thư mục "1" = bản lần 1 (giữ để đối chiếu).
+
+14 CỤM (giây · chữ trắng trên / TỪ KHOÁ / chữ trắng dưới)
+ 0,1–3,6   video AI mà / CÀNG MỜ + càng tốt (2 dòng to chồng nhau) / nghe sai sai ha.
+ 4,3–6,0   mình là / TRÂM / đến từ magentx                         (cận)
+ 6,6–8,4   lần gen đầu tiên / FAIL
+10,8–13,1  kể cả model xịn như / SEEDANCE 2.5
+13,8–15,4  cứ thử bản / CHẤT LƯỢNG THẤP / trước                     (cận)
+15,9–17,2  thử cũng phải / ĐÚNG CÁCH
+17,3–18,7  MẤT TIỀN / 2 lần á nha.
+27,6–29,1  anh hiếu chỉ mình / BẢN NHÁP                             (cận)
+29,2–30,6  rẻ hơn khoảng / 5 LẦN                                    (cận)
+37,7–39,0  nhiêu đó thôi thì / CHƯA ĐỦ                              (cận)
+43,0–44,2  logo AI MEDIA MASTERY (MagentX\Typo\Typo-07.png), căn giữa
+49,1–49,9  sửa / ĐÚNG CHỖ                                           (cận)
+49,9–51,2  thử / ÍT LẦN                                             (cận)
+51,2–52,4  vậy mới là / TIẾT KIỆM / thiệt nha.                      (cận)
+52,5–55,8  và hãy / NHẮN TIN / cho tụi mình
+Các đoạn 8,4–10,7 · 19,7–27,1 · 30,6–36,9 · 39,0–42,1 · 44,2–48,9 để trống chữ (chỗ của MG / B-roll, Phase 3–4).
+Mọi từ hiện đúng frame nó được nói (mốc khớp máy, sai số ±1–2 frame); từ khoá loé glow lúc đáp; cả cụm nhích to 1 %/giây.
+
+KỸ THUẬT CHỒNG CHỮ CỦA ANT.LON — DÙNG Ở ĐÂU, KHÔNG DÙNG Ở ĐÂU
+- Reel đó: 2 dòng chữ chồng mép lên nhau; nhân đôi 1 dòng, thêm stroke, dùng làm track matte ĐẢO cho dòng kia → chỗ chồng nhau có 1 viền hở nên vẫn đọc được.
+- Mình dựng đúng như vậy trong AE: precomp "KO H1" = bản sao của chính lớp "càng tốt" + stroke góc tròn (viền hở ≈ 8 px quanh chữ);
+  precomp "TOP H1" = "càng mờ" nhận track matte Alpha Inverted của "KO H1"; glow + bóng đặt SAU khi khoét nên quầng sáng vẫn mềm, không bị cắt cứng.
+- Với DẤU TIẾNG VIỆT, kỹ thuật này chỉ an toàn khi dòng DƯỚI khoét vào CHÂN dòng trên (dấu của dòng dưới còn nguyên, dòng trên chỉ mất vài khấc ở chân).
+  Chiều ngược lại thì dấu của dòng dưới bị khoét mất; cho dòng nhỏ chồng lên từ khoá thì ra mảnh vụn ở dấu nặng ("kiệm").
+- Vì vậy: HOOK dùng chồng + khoét ("càng tốt" đè lên chân "càng mờ": dấu huyền khoét vào chân chữ n, dấu ố khoét vào chân chữ m / ờ, cả 2 dòng còn đủ dấu).
+  13 cụm còn lại xếp khít theo đường chéo nhưng KHÔNG chồng. Nếu Việt muốn chồng nhiều hơn thì cho mình biết chấp nhận mất khấc ở chữ nào, mình làm từng cụm.
+- Nói thẳng: đuôi chữ g của "càng mờ" chui ra sau "càng tốt" nên còn ló 2 mẩu xanh nhỏ giữa các chữ trắng (đúng bản chất kỹ thuật: dòng trên đi SAU dòng dưới).
+  Việt thấy rối thì mình hạ dòng trắng xuống ~10 px là hết, đổi lại 2 dòng chồng nhau ít hơn.
+- (Bản render đầu của lần 2 mình tự soi ra lỗi: matte khoét bị lệch ngang nên khoét sai chỗ + cắt cứng vào quầng glow. Đã sửa và render lại trước khi giao; file trong thư mục này là bản đã sửa.)
+
+TỰ SOÁT (lần này chưa cho agent chấm chéo — Việt đang trực tiếp QC)
+[đạt] Không còn hộp. [đạt] Chữ to căn giữa (tâm x = 540), chữ trắng ở 2 góc chéo. [đạt] Không chữ nào đè mặt / mắt; cụm cảnh rộng nằm trên đỉnh đầu, cụm cảnh cận ở ngực (y 1100–1420).
+[đạt] Soi ở độ phân giải thật (phóng 4×): dấu tiếng Việt còn đủ ở hook và các cụm cảnh cận; matte khoét khớp đúng vị trí dòng "càng tốt".
+[đạt] Cụm hook: 2 dòng to xếp chồng thẳng hàng, tâm cụm ≈ giữa khung. Cụm CTA "nhắn tin" giữ nguyên tới frame cuối (không tan).
+[chú ý] "seedance 2.5" nhỏ hơn các từ khoá khác (128 px so với ~210) vì dài; "chất lượng thấp" 138 px vì 3 từ trên 1 dòng.
+[chú ý] Cảnh cận: bóng đổ quanh chữ khá đậm để thắng nền áo kem. Sau khi Việt grade tối footage thì có thể giảm, báo mình.
+[chưa soát được] Mình không nghe được tiếng: độ khớp chữ–lời dựa vào mốc máy khớp.
+
+VẪN CÒN MỞ TỪ LẦN 1
+- Futura trong AE là bản Book (mảnh hơn Regular ~10 %). Bản Regular đổi tên nằm ở G:\Duc Viet\setup\CLAUDE\fonts\SFUFuturaVML-Regular.ttf, chưa cài (lệnh cài font bị chặn quyền): Việt chuột phải → Install rồi báo mình.
+- Màu nhấn đang là mint MagentX #00F7A9 (clip Việt Mỏi Lưng dùng xanh #2BD378).

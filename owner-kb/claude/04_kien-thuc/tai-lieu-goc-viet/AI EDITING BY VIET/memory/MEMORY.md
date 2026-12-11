@@ -1,0 +1,3 @@
+- [Việt — CapCut editor](user-viet-editor.md) — Vietnamese editor; ask until confident; rules in project CLAUDE.md
+- [Typography skill /viet-typo-capcut v2](project-typography-skill.md) — finalised 2026-11-08: auto captions + his presets, full control of named project, no MG
+- [Việt's skill folder](reference-viet-skill-folder.md) — exports go to G:\Duc Viet\MagentX\skill ai\ai editing (stage in CLAUDE CODE\export first)

@@ -1,0 +1,16 @@
+{
+  "name": "TYPO - test plan",
+  "canvas": [1080, 1920],
+  "fps": 30,
+  "seed": 11,
+  "clusters": [
+    { "main": { "text": "đức việt", "at": 0.40, "colorChange": true },
+      "secondary": [ { "text": "test typo", "at": 0.00 } ] },
+    { "main": { "text": "một điều", "at": 2.30 },
+      "secondary": [ { "text": "mình chỉ chắc", "at": 1.90 } ] },
+    { "main": { "text": "đi xa", "at": 4.20, "glow": true },
+      "secondary": [ { "text": "người ta nói", "at": 3.80 } ] },
+    { "main": { "text": "biết ơn", "at": 6.10, "colorChange": false },
+      "secondary": [ { "text": "mình", "at": 5.80 }, { "text": "mọi người", "at": 6.50, "colorChange": true } ] }
+  ]
+}

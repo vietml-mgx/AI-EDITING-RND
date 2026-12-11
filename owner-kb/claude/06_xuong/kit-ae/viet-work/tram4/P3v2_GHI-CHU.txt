@@ -1,0 +1,25 @@
+TRAM 4 · PHASE 3 · STYLEFRAME LẦN 2 (chờ Việt duyệt, chưa áp vào video)
+
+Sửa theo góp ý lần 1:
+- "thẻ nhân vật làm nổi bật tên Trâm + thêm element sticker cute tí với dùng logo MagentX luôn"
+- "các thẻ đa dạng hơn về light / dark / cloud ui và đa dạng hơn về layout, sáng tạo hơn"
+
+Từng khung (kiểu UI · bố cục):
+01 MG1 "model chỉ là phần nhỏ"      · nền sáng + thẻ TỐI · tiêu đề canh trái, donut (cung xanh nhỏ = model), sticker đỏ "ít ai để ý"
+02 THẺ TRÂM "mình là Trâm…"          · nền MÂY · thẻ footage viền trắng, sticker "hello!" bong bóng, sticker logo MagentX góc dưới, sparkle 3D, tên "Trâm" = sticker khối mint chữ to + tim đỏ
+                                         (sticker né đầu/mặt Trâm: đầu Trâm sát mép trên thẻ)
+03 MG2 "ảnh input mờ → video kém"    · nền sáng · 2 polaroid nghiêng + mũi tên nét đứt cong + sticker tròn đỏ "kém"
+04 MG2 "thiếu character sheet"       · nền MÂY · tiêu đề canh trái, bảng kính 3 ô trống + cuộn phim tối 3 khung mặt khác nhau, sticker "≠"
+05 MG2 "cùng 1 model, khác input"    · nền sáng + app TỐI · 2 ô kết quả (✓ nét / ✕ mờ), chip model, ảnh input nhỏ dưới mỗi ô
+06 MG3 "không có model nào xịn nhất" · nền MÂY · vương miện bị gạch + 3 cột kính bằng nhau "=", tiêu đề đặt DƯỚI
+07 MG4 Seedance 2.5                   · thẻ SÁNG · chữ trái, clip phải, thanh 30 giây
+08 MG4 Gemini Omni Flash 1.2          · thẻ TỐI · clip trái, chữ phải, sóng âm (thoại)
+09 MG4 Kling 4.0                      · thẻ MÂY (trời trong thẻ + kính) · sticker "giá mềm hơn"
+10 MG5 anh Hiếu                       · nền MÂY + thẻ hồ sơ SÁNG · ảnh tròn đè mép trên, 3 dòng checklist, logo AIMM trên + logo MagentX dưới
+
+Giữ nguyên đã chốt: Bricolage khít, xanh = đúng / đỏ = sai, bóng mức 2, UI Higgsfield thật ở MG4.
+Placeholder: clip mẫu MG2/MG4 (sẽ thay).
+
+Cần Việt chọn:
+- Duyệt cả bộ, hay khung nào đổi kiểu (vd thích 02 nhưng 06 chưa ổn)?
+- Thẻ Trâm: giữ sticker "hello!" tiếng Anh hay đổi "xin chào"?

@@ -1,0 +1,6 @@
+﻿TRAM 4 · Phase 2 lần 3 — Việt: "ok thêm motion blur nhẹ nữa đi và ko để chuyển động chết, easing gia tốc rồi thả ra"
+- Motion blur nhẹ cho mọi lớp chữ + UI (màn trập 160°, footage không blur thêm).
+- Easing mới "gia tốc rồi thả": vận tốc đầu 0, tăng tốc nhanh (~40 % đoạn đầu) rồi thả dài, đáp mềm (85 %) — áp cho khối UI rơi xuống, pill, nhãn "chưa đẹp", dấu ✓ ✕ ?, chữ trồi theo từ, chữ nhấn (bỏ kiểu bật nảy).
+- Không đứng chết: chữ đã hiện vẫn phóng chậm ~1 %/s quanh tâm; khối UI trôi nổi nhẹ (±4 px) + nhích lên + phóng chậm; ra = tăng tốc trượt lên + mờ.
+- Bố cục giữ như lần 2 (chữ ở ngực 2 dòng sát, UI 1 khối kính trên đầu).
+- Tờ "easing-the-roi-66-79": từng frame thẻ kết quả A1 rơi xuống — 2 frame đầu chậm, giữa nhanh có vệt mờ, cuối thả dài.

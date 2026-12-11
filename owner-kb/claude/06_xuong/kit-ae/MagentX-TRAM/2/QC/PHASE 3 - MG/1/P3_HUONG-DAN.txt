@@ -1,0 +1,58 @@
+TRAM 2 · PHASE 3 — MOTION GRAPHICS KIỂU SAAS · lần 1 giao Việt (14/11/2026) · dựng bằng After Effects 2027
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+
+ĐÃ LÀM THEO LỜI VIỆT
+- "Trước hết học tất cả kiến thức về saas animation trong playlist" → đã cho đọc transcript cả playlist (khoảng 60 video, 5 nhóm kênh), ghi kiến thức vào
+  refs\_saas-ae-vong2\ (P1 nguyên lý · P2 Mhd Labs · P3 Zakaria + VeduBoi · P4 Toms / Simply / Sharp · P5 viral + clean) và refs\_KIEN-THUC-saas-animation-AE.md.
+  Những luật mình áp vào 3 cảnh này:
+   · mỗi chuyển động = 1 null riêng 2 key, null sau bắt đầu trước khi null trước dừng → chuyển động liền, có đà (không khựng giữa các key)
+   · graph: vào khung nhanh → chậm, ra khung chậm → nhanh, di chuyển 2 đầu ease bằng nhau 80/80
+   · con trỏ đi đường cong, nghiêng −13°, click 100 → 70 → 100 % trong 2 + 3 frame + vòng gợn mint 0 → 170 %; VẬT BỊ CLICK PHẢN ỨNG (nút nhún 100 → 93 → 100)
+   · thẻ kính: lớp làm mờ nền đúng hình thẻ + nền thẻ trong ~40 % + viền sáng mảnh + bóng thẻ mềm (khoảng cách 0, mềm 150, 20 %)
+   · nền: gradient tối teal + 4 quầng màu nhoè xoay chậm quanh 1 null + hạt nhiễu 4 %, project 16 bit chống vệt màu
+   · bật vào kiểu "key nhịp 5": 0 → 112 → 100 % trong 5 + 5 frame, các phần tử lệch nhau 2 frame; máy quay đẩy chậm + nảy 3 % đúng từ khoá
+- "Nếu cần ảnh thật hay B-roll thì làm placeholder và chỉ cho t biết" → xem mục PLACEHOLDER bên dưới.
+- Chữ trong MG theo đúng hệ chữ Phase 2 lần 3: trắng SF Pro Display, xanh Playfair Display Italic có mép mềm + glow, KHÔNG bóng chữ, chồng chữ kiểu ant.lon.
+- Higgsfield: không cần quay màn hình và không tiêu credit nào (0 / 20) — giao diện trong MG là mình dựng lại bằng hình vector cho sạch.
+
+VỊ TRÍ MG: mình bám đúng 16 marker Việt để trong MagentX\ELEMENTS\1108 (1)\markers — chỉ 3 ô ghi "MG":
+  marker 05 "so sánh bản nháp và full HD: ra video khác hẳn"            → MG-A
+  marker 10 "checklist: góc máy, chuyển động, diễn xuất / chỉ nét hơn"   → MG-B
+  marker 11 "RẺ HƠN khác ÍT HƠN"                                          → MG-C
+  Các ô ghi B-ROLL / HALF B-ROLL (montage clip AI lỗi, tiền bay, anh Hiếu giảng, lớp học AIMM, anh Hiếu chỉ lỗi…) để sang Phase 4 (B-roll).
+  (Bản nháp trước mình có 5 MG; 2 đoạn "sai góc máy / diễn xuất" và "hiểu lỗi nằm ở đâu" theo marker là B-ROLL nên mình bỏ khỏi phần MG.)
+
+FILE TRONG THƯ MỤC NÀY
+1. P3_xem-thu_cat-tho+chu+MG+nhac.mp4      BẢN GHÉP để xem thử (1080×1920): footage + lớp chữ Phase 2 lần 3 + 3 MG + mix nhạc Phase 1.
+   P3_xem-thu_ban-nhe-dien-thoai.mp4        Bản nhẹ 720×1280.
+2. 3 LỚP MG để tự ghép — ProRes 422 HQ 2160×3840, full khung, timecode nằm trong tên file:
+   MG-A_19.70-24.37_…   đặt ở 0:19:21 (frame 591)  dài 140 frame  "…gen ở bản chất lượng thấp, ưng rồi thì gen lại bản full hd nhưng lại ra video khác hẳn"
+   MG-B_33.67-36.93_…   đặt ở 0:33:20 (frame 1010) dài 98 frame   "góc máy, chuyển động, rồi diễn xuất. chỉ là nét hơn thôi."
+   MG-C_39.03-42.13_…   đặt ở 0:39:01 (frame 1171) dài 93 frame   "bản nháp chỉ làm mỗi lần thử rẻ hơn, chứ không giúp mình thử ít đi."
+   Track: TRÊN lớp chữ Phase 2, Scale 100 %, Blend Normal. Vào / ra bằng cắt cứng đúng frame (cảnh đã chuyển động sẵn từ frame đầu).
+3. *_xem-thu.mp4      từng MG riêng (1080×1920, có tiếng đúng đoạn).
+4. P3_demo-sheet.jpg  20 khung chính · P3_mep-cat.jpg  2 khung trước / sau mỗi điểm vào, ra (soát khung lạc).
+Project AE: QC\_AE\TRAM2_v01.aep — comp MGA_khac-han, MGB_y-nguyen-net-hon, MGC_re-hon-khac-it-di (folder 3_MG).
+Script: QC\_AE\script\jsx\t3b_mg.jsx + kitSaaS.jsx · render: QC\_AE\script\render_p3b.ps1.
+
+TỪNG CẢNH TRỰC QUAN HOÁ GÌ
+- MG-A (4,7 s): khung app kính "seedance 2.5" có công tắc "bản nháp". Con trỏ bấm "tạo video" → thẻ trái hiện bản nháp 480p → bấm tim "ưng" (viền thẻ sáng mint)
+  → gạt công tắc sang "full hd" → bấm "tạo video" lần 2 → vòng tiến độ → thẻ phải ra bản 1080p KHÁC HẲN → dấu ≠ bật ra, 2 thẻ nghiêng tách nhau.
+  Chữ trên: gen ở bản / chất lượng thấp → ưng rồi gen lại / full hd → ra video / khác hẳn.
+- MG-B (3,3 s): 1 thẻ video, vạch mint quét trái → phải: bên phải còn vỡ ô (bản nháp), bên trái nét (bản nét) — cùng 1 hình. 3 dòng checklist trượt vào,
+  dấu tích vẽ đúng lúc nói góc máy / chuyển động / diễn xuất. Ở "nét" vạch quét hết + vệt sáng lướt qua thẻ. Chữ: vẫn giữ / y nguyên → chỉ là / nét hơn.
+- MG-C (3,1 s): thẻ "giá mỗi lần thử": 5 đồng còn 1 đồng + "rẻ hơn" ✓. Thẻ "số lần thử": 6 ô video vẫn đủ 6 + "ít đi" ✕ + "vẫn 6 lần". Chữ trên: bản nháp chỉ làm / mỗi lần thử.
+
+PLACEHOLDER — VIỆT FILL GIÚP MÌNH (gửi file là mình thay trong 2 phút, không phải dựng lại)
+ 1. MG-A thẻ trái "bản nháp"  = đang dùng tram_ai_draft480_A.mp4 (element có sẵn của Việt).  Cần: 1 clip bản nháp thật (Seedance 2.5 draft) ~5 s, dọc.
+ 2. MG-A thẻ phải "full hd"   = đang dùng tram_ai_hd1080_B.mp4.  Cần: clip 1080p gen lại từ CÙNG prompt nhưng ra khác hẳn.
+ 3. MG-B thẻ "y nguyên, nét hơn" = đang dùng tram_ai_draft480_A.mp4, phần "bản nháp" là mình tự làm vỡ ô trên chính clip đó → ĐÚNG Ý NHƯNG KHÔNG PHẢI CẶP THẬT.
+    Cần: 1 cặp thật — bản nháp + bản nâng 1080p của CÙNG 1 lần gen (để khán giả thấy đúng là giữ y nguyên).
+ 4. Giao diện app là bản dựng lại chung chung (chữ "seedance 2.5", công tắc, nút) — không phải ảnh chụp Higgsfield. Muốn dùng giao diện thật thì Việt cho mình quay
+    màn hình Higgsfield (Việt đã cho phép OBS) → mình đặt vào khung kính.
+
+NÓI THẲNG CHỖ CÒN YẾU
+- Chưa cho agent chấm chéo vòng này (Việt trực tiếp QC). Mình đã tự soát bằng tờ khung: không chữ tràn mép, không khung lạc ở điểm cắt (xem P3_mep-cat.jpg).
+- Chữ trắng nhỏ bị khoét bởi chữ xanh ở vài chỗ (vd "ưng rồi gen lại" dưới "full hd") — cùng kỹ thuật như Phase 2; rối thì mình giảm độ chồng.
+- Mình không nghe được tiếng: điểm bấm / dấu tích khớp theo mốc máy (±1–2 frame); vài từ máy không bắt được thì nội suy (ghi "~" trong script).
+- Lớp 4K là bản phóng 2× từ bản dựng 1080.

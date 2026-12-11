@@ -1,0 +1,37 @@
+﻿shot,in_frame,out_frame,in_s,out_s,dur_frames,dur_s,shot_size,content,beat
+1,0,28,0.00,1.16,29,1.16,MS,"A-roll, vào bằng zoom-out 1 frame mờ; chữ 'It's / not a / coincidence' hai bên đầu",hook
+2,29,61,1.16,2.48,33,1.32,MCU,"A-roll punch-in, tiền rơi (overlay), 'best paid editors' xanh lá",hook
+3,62,92,2.48,3.72,31,1.24,CU,"A-roll khử màu + vignette, serif 'don't … editing.'",hook
+4,93,95,3.72,3.84,3,0.12,ECU,"macro xấp tiền $100 (dải ngang)",burst
+5,96,98,3.84,3.96,3,0.12,ECU,"macro mép tờ tiền",burst
+6,99,110,3.96,4.44,12,0.48,ECU,"macro mắt trên tờ tiền, push chậm",burst
+7,111,113,4.44,4.56,3,0.12,INSET,"ảnh nhỏ A trên nền tối",burst
+8,114,116,4.56,4.68,3,0.12,INSET,"ảnh nhỏ B",burst
+9,117,127,4.68,5.12,11,0.44,INSET,"ảnh nhỏ C (editor ở bàn, tối)",burst
+10,128,171,5.12,6.88,44,1.76,MS,"A-roll, 2 frame chớp trắng (f128, f130), 'Hi there! My name is Antonio and I create'",intro
+11,172,179,6.88,7.20,8,0.32,GFX,"thẻ trắng, ảnh nghiêng 3D",proof
+12,180,189,7.20,7.60,10,0.40,GFX,"thẻ xanh, điện thoại xoay 3D 'FAST'",proof
+13,190,196,7.60,7.88,7,0.28,GFX,"thẻ trắng, lưới ảnh 'your portfolio'",proof
+14,197,207,7.88,8.32,11,0.44,WS,"ngồi ghế trước tường màn hình",proof
+15,208,217,8.32,8.72,10,0.40,MS,"từ sau lưng, skyline, '$150.000+/year'",proof
+16,218,393,8.72,15.76,176,7.04,MS,"A-roll tối, vignette nặng; '$50/h'→'$100/video'; PiP meme 12,60–14,52 s; 'race to the bottom'",problem
+17,394,473,15.76,18.96,80,3.20,GFX,"thẻ trắng + waveform 'the shift that you need to make is very simple' → 'no. 1'",turn
+18,474,478,18.96,19.16,5,0.20,WS,"B/W góc cao ở bàn, 'choose'",point1
+19,479,484,19.16,19.40,6,0.24,MS,"B/W gần hơn, 'a niche'",point1
+20,485,491,19.40,19.68,7,0.28,MS,"B/W tối hơn, 'where'",point1
+21,492,514,19.68,20.60,23,0.92,WS,"tối, nhìn từ trên xuống bàn, 'people actually'",point1
+22,515,549,20.60,22.00,35,1.40,GFX,"thẻ trắng, khung nhỏ màn hình 'value content'",point1
+23,550,610,22.00,24.44,61,2.44,MS,"A-roll màu, 'if they don't, it's really not even worth getting into'",point1
+24,611,630,24.44,25.24,20,0.80,GFX,"thẻ xanh 'no. 2'",point2
+25,631,659,25.24,26.40,29,1.16,GFX,"thẻ trắng, khung nhỏ B/W 'stop … skill'",point2
+26,660,677,26.40,27.12,18,0.72,GFX,"thẻ trắng, khung nhỏ B/W softbox 'and start selling'",point2
+27,678,698,27.12,27.96,21,0.84,GFX→FULL,"khung nhỏ phóng to/méo 'the result.'",point2
+28,699,723,27.96,28.96,25,1.00,MS,"B/W nghiêng ở bàn, tai nghe 'Understand … client's'",point2
+29,724,742,28.96,29.72,19,0.76,WS,"bàn + màn hình tối 'content need'",point2
+30,743,760,29.72,30.44,18,0.72,WS,"bàn sáng 'to achieve'",point2
+31,761,788,30.44,31.56,28,1.12,CU,"B/W mặt, đeo tai nghe 'and make it your mission'",point2
+32,789,835,31.56,33.44,47,1.88,WS,"màu, góc thấp chồng màn hình; chữ leo dần lên 'to only … towards that goal.'",point2
+33,836,1073,33.44,42.96,238,9.52,MS,"A-roll màu; danh sách 1–4 xây dần phía trên đầu",list
+34,1074,1109,42.96,44.40,36,1.44,MS,"A-roll, chớp sáng 4 frame đầu (f1074–1077), 'So remember this:'",recap
+35,1110,1214,44.40,48.60,105,4.20,GFX,"thẻ xanh full, 3 dòng 'Pinpoint / Offer / Sell'",recap
+36,1215,1316,48.60,52.68,102,4.08,MS,"A-roll, 'That's how you negotiate a retainer or even a percentage of a business.'",out

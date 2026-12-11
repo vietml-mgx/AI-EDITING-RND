@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "blender": {
+      "command": "G:\\Duc Viet\\setup\\CLAUDE\\tools\\python\\cpython-3.12.16-windows-x86_64-none\\python.exe",
+      "args": ["-m", "blender_mcp.server"],
+      "env": {
+        "DISABLE_TELEMETRY": "true",
+        "BLENDER_MCP_SAFE_MODE": "1",
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      }
+    }
+  }
+}

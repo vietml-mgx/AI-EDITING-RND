@@ -18,7 +18,7 @@ Không lưu vào workspace agent, không đưa lên Git.
 | `05_RADAR\` | … RADAR (ảnh chụp, video mẫu của trend) |
 | `06_PIPELINE\` | … PIPELINE ENGINEER (tool, test media, benchmark output) |
 | `07_DIRECTOR\reports\` | Báo cáo cuối, bản export |
-| `07_DIRECTOR\owner-uploads\` | File anh Minh gửi lên (vd: file kiến thức gốc) |
+| `07_DIRECTOR\owner-uploads\` | File anh Việt gửi lên (vd: file kiến thức gốc) |
 | `08_LIBRARY\` | Tài nguyên **dùng lại nhiều lần**, chia theo loại: fonts, music, sfx, video-templates, stock-footage, graphics, luts-presets, 3d |
 | `99_ARCHIVE\` | Nhiệm vụ đã xong, đã được Director duyệt |
 | `_TEMPLATE_TASK\` | Mẫu folder cho một nhiệm vụ: copy rồi đổi tên |

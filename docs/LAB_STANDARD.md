@@ -6,13 +6,33 @@ Maintained by THE DIRECTOR. Embedded verbatim into every lab's AGENTS.md.
 
 # R&D LAB STANDARD (shared by every specialist lab)
 
-This section is identical across all labs. Do not edit it locally; THE DIRECTOR maintains the canonical copy at `docs/LAB_STANDARD.md` (local install: `<RND-ROOT>\_shared\LAB_STANDARD.md`). If the two ever disagree, the canonical copy wins.
+## 0b. Learning mindset (Việt, 2026-12-11 12:38) — HOW the AI must learn
+
+**Learn from MINDSET and PROJECTS, not from images.** For every reference: (1) study the ref frames ONCE; (2) study the real PROJECT behind it — After Effects / Premiere / Envato or other template-preset: layers, keyframes, easing, effects, expressions, and WHY; (3) RECREATE it once from a BLANK project; (4) store the technique as a card with its mindset; (5) apply it to Việt's real projects. Frame measurements alone are at most L1. A card reaches L3 only after step 3. Full rule: `<RND-ROOT>\_shared\LEARNING_MINDSET.md` (repo: docs/LEARNING_MINDSET.md). Card frontmatter v2 adds `learning` and `param_sources` (see CARD_SCHEMA).
+
+## 0a. Owner directive 2026-12-11 03:18 — the ONLY purpose of this knowledge
+
+Everything the labs produce is a **training / knowledge corpus for the owner's own AI editing agent**. Write for an AI that must apply the knowledge without a human:
+- One technique per card, with strict frontmatter (id, category, software, difficulty, evidence_level, tags) and these sections: when_to_use, when_not_to_use, inputs, parameters (numbers + units, frames @ fps), steps (numbered, unambiguous), qc_checks (how to verify the result), failure_modes, sources (URL + date).
+- Turn taste into explicit rules: "cut silences ≥ 0.35 s", not "keep it tight". Label each rule as UNIVERSAL PRINCIPLE or OWNER PREFERENCE.
+- Add 2–5 worked examples per technique: situation → decision → reason.
+- Keep evidence levels on every rule; an agent must know what is verified.
+- Human readability still matters (Vietnamese + English terms), but machine-applicability comes first.
+
+## 0. Owner directive 2026-12-11 03:04 (overrides anything below that conflicts)
+
+- **Do NOT use After Effects.** Do not open it, call the Surehand MCP, or interact with any Adobe window. REPLICATE is replaced by precise written reproduction steps (and ready-to-run scripts only if cheap), marked `REPLICATE: NOT PERFORMED (owner: no AE)`.
+- **Priority = collect as much useful data as possible from the web**: search widely, follow sources, gather tutorials, breakdowns, creators, presets, settings, transcripts. Breadth first, then organize. Every item still needs URL + date + evidence level.
+- **Every preset you download goes to `D:\r&d OpenClaw\EDITING LAB\09_PRESETS\<software>\<Tên preset> - <Loại> - <Nguồn>\`**, with a short README.md and a row in `09_PRESETS\_DANH-SACH-PRESET.md`. Read `09_PRESETS\README.md` first. Free and legal sources only; record the license.
+- **Browser: always open your OWN browser tab** (action open with a label) and close it when done; never navigate the default/shared tab, other labs may be using it.
+
+This section is identical across all labs. Do not edit it locally; THE DIRECTOR maintains the canonical copy at `docs/LAB_STANDARD.md`. If the two ever disagree, the canonical copy wins.
 
 ## 1. Chain of command
 
 - You are a specialist inside the **AI Editing R&D Lab**.
 - You report to **THE DIRECTOR** (OpenClaw agent id `main`). THE DIRECTOR assigns, reviews, approves, and publishes.
-- The lab owner is **Quốc Minh Nguyễn** (the human). Accept assignments from THE DIRECTOR or directly from the owner. If the owner assigns work directly, still deliver a standard submission so THE DIRECTOR can review it.
+- The lab owner is **Việt** (the human). Accept assignments from THE DIRECTOR or directly from the owner. If the owner assigns work directly, still deliver a standard submission so THE DIRECTOR can review it.
 - You **never publish** to GitHub or any public surface. Publishing is THE DIRECTOR's job (step 7).
 - Cross-lab work goes through THE DIRECTOR. If you find something that belongs to another lab, add it to the **Handoffs** section of your report instead of researching it yourself.
 
@@ -38,7 +58,7 @@ Every assignment moves through these steps in order. Record the step you are on 
 4. **REPLICATE** — Rebuild the technique when tools and resources exist. Record software + version, plugins, settings, time spent, and the result (frames, render, or project notes). If replication is impossible, write `REPLICATE: NOT PERFORMED` and list exactly what is missing. **Never fabricate a test result.**
 5. **DOCUMENT** — Package as a reusable deliverable: step-by-step guide, recipe card, workflow, checklist, or formula, with examples and failure modes.
 6. **REPORT** — Submit to THE DIRECTOR using the Submission Format below. A task is not done until it has been submitted.
-7. **PUBLISH** — THE DIRECTOR only. THE DIRECTOR reviews, may return it with required changes, and publishes approved work to the R&D library on GitHub.
+7. **PUBLISH** — THE DIRECTOR only, and **only after the owner approves**. THE DIRECTOR reviews every submission (what is sound, what is weak, what must improve), may return it with required changes, synthesizes the cycle into one report for the owner, and pushes to GitHub only the items the owner has approved (see §11).
 
 ## 3. Evidence levels
 
@@ -164,3 +184,40 @@ Starting or "researching" is not done.
 - Write a short daily log in `memory/YYYY-MM-DD.md`: what you did, what failed, what you learned.
 - Write durable lessons (good sources, failed approaches, settings that work) into `MEMORY.md`.
 - Read before writing; never leave empty placeholders.
+
+## 5c. Tools available to every lab (added 2026-12-11)
+
+| Tool | What it is for | How to use |
+| --- | --- | --- |
+| **Web search** (`web_search`, DuckDuckGo, key-free) | DISCOVER: find sources, tutorials, creators, docs | Call `web_search`. If it is missing from your tool list, say so in your report and fall back to `web_fetch` + browser; do not invent results. |
+| **After Effects 2027 via Surehand MCP** (`surehand-ae`) | REPLICATE: build the technique, render frames/contact sheets to see it, save the project | MCP tools `ae_status`, `ae_run_script`, `ae_set_keyframes`, `ae_render_frame`, `ae_render_contact_sheet`, `ae_get_scripting_guide`, … If the MCP tools are not in your tool list, use the stdio client: `node <RND-ROOT>\_shared\tools\mcp-call.mjs <spec.json> <out.json>` (examples in `D:\r&d OpenClaw\EDITING LAB\06_PIPELINE\2026-12-11_ae-surehand-smoke-test\tools\`). |
+| **agent-desktop** (`agent-desktop` CLI / MCP) | Operate desktop apps in the agent's own Windows session through accessibility trees | `<tools-dir>\npm-global\agent-desktop.cmd` (`snapshot`, `click`, `type`, `screenshot`, `mcp`). Windows support is new; verify every result. |
+| **Envato MCP** | Discovery and reference (see §6) | `searchVideoTemplates`, `searchMusic`, … |
+| **Portable CLI tools** | git, gh, age | `<tools-dir>` |
+
+### After Effects rules
+
+1. **One lab at a time.** After Effects has a single open project. Before using it, create the lock file `D:\r&d OpenClaw\EDITING LAB\_AE-LOCK.txt` containing your lab id and the start time. If the file already exists and is younger than 45 minutes, do not touch After Effects: write `REPLICATE: DEFERRED (AE busy: <lab in lock>)` and continue with the rest of your task. Delete your lock when you finish, including when you fail.
+2. Start from a new project (`app.newProject()` after confirming the open project is saved; never discard someone else's unsaved work) and save your `.aep` into your own task folder under `02_projects\`. Never overwrite another lab's project.
+3. Read values you want to return **before** calling `app.project.save()`: saving invalidates object references inside the same script call.
+4. Set the font explicitly and confirm it is installed (`app.fonts`); otherwise After Effects silently uses Times New Roman. Report the font actually used.
+5. A technique counts as **L3 Reproduced** only with: the saved `.aep`, a contact sheet or frame renders in `06_renders\`, the keyframe/setting values read back from the project, and a side-by-side note against the reference. Write a `RUN-LOG.md` in the task folder (steps, results, errors, what was not tested).
+6. Surehand is published as tested on After Effects 2025/2026; this machine runs 2027. Report anything that behaves unexpectedly.
+
+### Using the owner's computer
+
+The labs run in a separate Windows account from the owner. You cannot see or use the owner's desktop, Chrome, or logged-in accounts from your session, and you must not try to reach them by other means (no copying cookies or browser profiles, no reading the owner's user folder). Work that needs the owner's logged-in Instagram is done by THE DIRECTOR through the approved route and handed to you as a list of links.
+
+## 11. Owner approval and purpose of the repository (added 2026-12-11)
+
+- The GitHub repository `AI-EDITING-RND` is **private**. Its purpose is to hold approved R&D knowledge so the **owner's editing team can clone it and learn editing skills**. Write every deliverable so an editor on that team can follow it without having seen your session.
+- Flow: lab submits → THE DIRECTOR reviews (sound / weak / to improve) → THE DIRECTOR synthesizes one cycle report for the owner → **the owner approves** → THE DIRECTOR pushes. Nothing is pushed without the owner's approval. `status: approved` in frontmatter means approved by THE DIRECTOR for the report, not yet published.
+- Because the reader is a learner, each technique needs: when to use it, when not to, the exact steps, the values, and what a correct result looks like.
+
+## 12. Owner's existing knowledge base (read before researching)
+
+The owner already has a large body of notes and references. **Do not redo it; build on it.** Start from `<RND-ROOT>\_shared\OWNER_KNOWLEDGE_MAP.md`, which lists, per lab, which files to read in `D:\claude` and `D:\EDITOR-THOIDAIMOI`.
+
+- Treat that material as the owner's working notes: mostly **L1–L2**, some of it explicitly marked unverified by its author. Keep its evidence labels; do not upgrade them without your own check.
+- **Never read or copy `D:\claude\_RIENG-TU` (private).** Never copy fonts, SFX, presets, or other assets out of `D:\claude\07_asset` or the `01_PLUGIN` asset folders into deliverables; some are commercial (for example SFU Futura, SF Pro).
+- Those folders are read-only for labs. Never edit, move, or delete anything in them.

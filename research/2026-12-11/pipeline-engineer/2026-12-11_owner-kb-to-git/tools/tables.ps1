@@ -1,0 +1,10 @@
+﻿<# tables.ps1 — PURPOSE: folder-level tables (A staged, B owner-decides, C excluded) as UTF-8 markdown rows for PUSH-PLAN.md. Read-only. #>
+$d='C:\Users\V2-M4\RND-EDITING\pipeline-engineer\research\2026-12-11_owner-kb-to-git\tools\data\'
+$m = Import-Csv 'C:\Users\V2-M4\RND-EDITING\_staging\owner-kb\_MANIFEST-STAGING.csv'
+$a = $m | % { $p=$_.Path.Split('\'); $n = if($p[1] -eq '05_kho-ref' -or ($p.Length -gt 4 -and $p[4] -eq 'kho-ref')){ [Math]::Min(4,$p.Length-2) } else { [Math]::Min(2,$p.Length-2) }; if($p[1] -eq '05_kho-ref'){ $n=1 }; [pscustomobject]@{K=($p[0..$n] -join '/'); B=[int64]$_.Bytes} } | group K | sort Name | % { '| ' + $_.Name + '/ | ' + $_.Count + ' | ' + ('{0:N2}' -f (($_.Group|measure B -Sum).Sum/1MB)) + ' |' }
+[IO.File]::WriteAllLines($d+'tableA.md', [string[]]$a, (New-Object Text.UTF8Encoding $false))
+$b = Import-Csv ($d+'classified.csv') | ? { $_.Class -eq 'B' } | % { $p=$_.RelPath.Split('\'); $root= if($_.Root -eq 'claude'){'D:\claude'}else{'D:\EDITOR-THOIDAIMOI'}; $lv = if($_.RelPath -match '(^05_kho-ref\\|kho-ref\\)'){ if($_.Root -eq 'claude'){0}else{3} } else {1}; [pscustomobject]@{K=$root+'\'+($p[0..([Math]::Min($lv,$p.Length-2))] -join '\'); R=$_.Reason; B=[int64]$_.Bytes} } | group K,R | sort Name | % { '| ' + $_.Group[0].K + ' | ' + $_.Group[0].R + ' | ' + $_.Count + ' | ' + ('{0:N2}' -f (($_.Group|measure B -Sum).Sum/1MB)) + ' |' }
+[IO.File]::WriteAllLines($d+'tableB.md', [string[]]$b, (New-Object Text.UTF8Encoding $false))
+$c = Import-Csv ($d+'classified.csv') | ? { $_.Class -eq 'C' } | % { $p=$_.RelPath.Split('\'); $root= if($_.Root -eq 'claude'){'D:\claude'}else{'D:\EDITOR-THOIDAIMOI'}; [pscustomobject]@{K=$root+'\'+($p[0..([Math]::Min(1,$p.Length-2))] -join '\'); R=$_.Reason; B=[int64]$_.Bytes} } | group K,R | sort Name | % { '| ' + $_.Group[0].K + ' | ' + $_.Group[0].R + ' | ' + $_.Count + ' | ' + ('{0:N2}' -f (($_.Group|measure B -Sum).Sum/1MB)) + ' |' }
+[IO.File]::WriteAllLines($d+'tableC.md', [string[]]$c, (New-Object Text.UTF8Encoding $false))
+"A=$($a.Count) B=$($b.Count) C=$($c.Count)"

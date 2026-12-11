@@ -1,0 +1,19 @@
+TRAM 5 · PHASE 0 · NHẠC (15/11) — bài Việt chọn: "TRAM 5 - hiphop 92 B" (Suno v6-mini, 2:29,8)
+Đo thật: 93,75 BPM · 1 ô nhịp = 2,59 s · intro thưa + build → drop 808 ở 20,88 s bài gốc → groove · break tắt bass 85,7–88,3 s · kết ngân 145,4 s
+
+GHÉP THEO BẢN CẮT THÔ 56,31 s (nối đúng phách, không kéo giãn/đổi tốc độ, crossfade 12 ms):
+  0,00 – 42,99  bài 12,91 → 55,90   build dưới hook (808 rơi đúng "AI Media Mastery" 2,79 s) → DROP đúng 7,97 s (vào thẻ Trâm)
+                                     → groove suốt MG1–MG4 (vạch ô nhịp tự rơi gần các cú cắt: 10,56 · 44,27)
+ 42,99 – 52,06  bài 87,04 → 96,12   break tắt bass + trống dưới "Khác hẳn nhau đúng không?" (nhạc lùi ~10 dB, câu chốt rơi vào khoảng lặng)
+                                     → 808 dội lại đúng 44,27 s = cắt MG5 "…14 tầng" → trống đầy lại 49,47 s dưới "combo level 1, 2 và 3"
+ 52,06 – 54,65  bài 83,14 → 85,74   ô nhịp thưa trống cho CTA; cả đoạn từ 50,95 s hạ thêm −3 dB ("Comment combo…")
+ 54,65 – 56,31  bài 145,40          cú ngân kết bài dưới "…nhận ưu đãi nha", fade 0,6 s cuối
+
+FILE:
+  TRAM5_P0_xem-nhanh_giong-nhac.mp4      xem điện thoại: hình cắt thô + giọng + nhạc (nhạc ~11 dB dưới giọng, −13,4 LUFS)
+  TRAM5_P0_NHAC-ghep-theo-cat-tho_56s.wav nhạc đã ghép, 48 kHz 24-bit, đặt ở 0:00 là khớp (−16,5 LUFS, true peak −1,4 dBTP)
+  TRAM5_P0_ban-do-nhac.png               bản đồ: đoạn hình × câu thoại × dạng sóng nhạc + mốc
+Script: TRAM\5\_AE\script\py\p0_nhac.py (đo phách) · p0_soi_phach.py · p0_nhac_ghep.py (ghép) · p0_ban_do_nhac.py
+
+BẢN QUYỀN: nhạc tạo trên Suno gói Free (v6-mini) → KHÔNG có quyền thương mại. Trước khi chạy ads: nâng Pro rồi Cover lại bằng v6
+(giữ cấu trúc này, ghép lại theo cùng mốc) hoặc thay nhạc có bản quyền.

@@ -1,0 +1,10 @@
+SFProDisplay-Bold → C:\WINDOWS\Fonts\times.ttf | family SFProDisplay / Bold
+SFProDisplay-Semibold → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Semibold.otf | family SF Pro Display / Semibold
+SFProDisplay-Medium → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Medium.otf | family SF Pro Display / Medium
+SFProDisplay-Regular → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Regular.otf | family SF Pro Display / Regular
+SFUFuturaBold → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SFUFuturaBold.TTF | family SFU Futura / Bold
+SFUFuturaBook → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SFUFuturaBook.TTF | family SFU Futura /  Book
+Inter-SemiBold → C:\WINDOWS\Fonts\Inter-SemiBold.ttf | family Inter / SemiBold
+Inter-Medium → C:\WINDOWS\Fonts\Inter-Medium.ttf | family Inter / Medium
+PlayfairDisplay-Italic → C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\PlayfairDisplay-Italic.ttf | family Playfair Display / Italic
+SF Pro trong AE: SFProDisplay-Thin @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Thin.otf ; SFProDisplay-Light @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Light.otf ; SFProDisplay-Regular @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Regular.otf ; SFProDisplay-Medium @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Medium.otf ; SFProDisplay-Semibold @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Semibold.otf ; SFProDisplay-Heavy @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Heavy.otf ; SFProDisplay-Black @ C:\Users\ceomg\AppData\Local\Microsoft\Windows\Fonts\SF-Pro-Display-Black.otf ; SFProDisplay-Bold @ C:\WINDOWS\Fonts\times.ttf

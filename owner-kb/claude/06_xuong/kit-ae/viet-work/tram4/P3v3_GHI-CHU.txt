@@ -1,0 +1,17 @@
+TRAM 4 · PHASE 3 · STYLEFRAME LẦN 3 (chờ Việt duyệt, chưa áp vào video)
+
+Đã sửa theo góp ý lần 2:
+01  cụm chữ căn giữa: "phần nhỏ" trên, "model chỉ là" màu #00F7A9 xuống dưới, mép trái thẳng chữ "n" của "nhỏ" · có pattern
+01 03 05 07 08 09  nền sáng thêm pattern mờ (~6 %): logo X MagentX + icon play / sparkle AI / máy quay / chat / clapper, xoay nhẹ −12°
+02  logo MagentX to hơn, nằm giữa bong bóng · bỏ chữ "hello, mình là" màu tối
+04  bỏ cuộn phim → hàng 3 thẻ trắng phẳng, sạch + dấu "≠" đỏ + dải timeline "cảnh 01 → 02 → 03"
+06  bục 3D thật (3 khối bằng nhau, camera 3D nhìn chéo từ trên) + vương miện bị gạch nổi phía trên
+07 08 09  bảng chọn model Higgsfield VẼ LẠI bằng vector trong AE (gradient tối, grain, viền sáng mảnh, hàng đang chọn viền mint phát sáng + quầng xanh),
+          mỗi thẻ 1 bố cục: 07 thẻ chồng + thanh thời lượng 30 giây · 08 lưới bento (clip / 4K / thoại / tên) · 09 bảng nghiêng 3D + clip có vệt chuyển động + chip nổi
+10  logo AI Media Mastery to hơn, phát sáng nhẹ
+
+Cùng 1 DNA: Bricolage khít · xanh mint = đúng / đỏ = sai · sticker viền trắng · bóng mức 2 · nền trắng ngà có pattern ↔ trời mây
+Đa dạng: thẻ nổi (01) · polaroid rải (03) · hàng thẻ + timeline (04) · chia đôi tràn viền (05) · 3D (06, 09) · thẻ chồng (07) · bento (08) · hồ sơ (10)
+
+Placeholder: clip mẫu MG2 / MG4 (nhãn "clip mẫu · thay sau").
+Cần Việt: duyệt cả bộ hay sửa khung nào (ghi số khung). Duyệt xong mới animate + chuyển cảnh kiểu 062.

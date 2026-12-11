@@ -1,0 +1,16 @@
+# Kịch bản demo ~25s — mỗi dòng = 1 "trang" chữ trên màn hình
+# [ ... ]  = từ khoá: chữ to, nghiêng, tím phát sáng
+# { ... }  = từ khoá chiều sâu: chữ khổng lồ nằm SAU người nói
+# //       = cuối dòng: nghỉ dài hơn để khoảnh khắc đó "thở"
+chỉ với [vài dòng code]
+bạn có thể biến [lời nói]
+thành [chữ chuyển động]
+[như thế này] //
+người ta gọi nó là [kinetic typography]
+mỗi từ hiện ra [đúng lúc] bạn nói
+từ khoá thì [phóng to] và phát sáng
+không cần [After Effects]
+không kéo [keyframe] thủ công
+chỉ cần một file [SRT] và {Remotion} //
+mọi thứ [tự động]
+lưu video này lại và [bắt đầu thôi]

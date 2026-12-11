@@ -1,0 +1,24 @@
+TRAM 5 · PHASE 1 · LẦN 2 · ANIMATION (15/11) — theo thẻ layout lần 2 + góp ý Việt
+Chữ: CHỈ Bricolage + MARKER khối màu (xanh = đúng, đỏ = sai, trắng = câu hỏi), glow chữ mức 2, bóng mức 2. UI vẽ lại theo tài liệu 14 tầng (chi tiết mờ).
+
+ĐÃ SỬA THEO GÓP Ý THẺ LAYOUT:
+- 02 (2–4 s): bỏ polaroid xoay → 2 ô video lớp học (TikTok Trâm ep13 / ep20) đối xứng, thẳng, viền kính mảnh, trồi lên rồi trôi nổi
+- 04 (5–6 s): bỏ xấp 5 thẻ → 1 thẻ prompt rơi xuống + toast kiểu iOS "đã sao chép prompt" thả xuống đúng chữ "copy"
+- 11 (43 s): Trâm thu nhỏ 80 % vào giữa, nửa dưới mờ dần vào nền tối (không còn vết cắt), 2 panel output trượt ra từ sau lưng
+- 13 (48–51 s): bỏ polaroid → 3 thẻ level với badge THẬT của khoá (FOUNDATION · CREATOR & COMMERCE · Br@nd PRODUCTION), sáng lần lượt đúng lúc nói 1 · 2 · 3
+
+ANIMATION CHỮ (đa dạng, không chỉ pop):
+- POUND UP (từ dưới lao lên, vượt 1 nhịp rồi đáp): cấu trúc · không phải đoán · đúng không? · level 1 · ưu đãi
+- POUND DOWN (từ trên đập xuống): vì sao? · tặng kèm · combo
+- SLAM (đập từ to xuống): PROMPT khổng lồ sau đầu (1,00 s) · KHÔNG GIỐNG đỏ (7,30 s)
+- MARKER QUÉT trái → phải (chữ hiện theo khối): khắp nơi · y chang · một việc · sửa đúng tầng đó · link dưới đây
+- MARKER NỞ TỪ GIỮA: mình mới biết · GÕ CHỮ: ô comment "combo" · GẠCH ĐỎ TỰ VẼ: dài hay ngắn · dòng nhỏ: hiện mờ → nét theo từng từ
+- A-roll: punch-in nảy ở các từ chốt (0 · 1,0 · 2,8 · 7,3 · 27,1 · 36,1 · 37,0 · 38,1 · 48,1 · 51,5 · 54,7 s) + rung tắt dần ở PROMPT / không giống / sai / combo
+
+ANIMATION UI: bong bóng comment bung từ sau đầu (2 cái nấp sau tóc) · flash trắng khung đầu · logo AI Media Mastery bản ĐỘNG (kéo 60 %, "AI MEDIA" khớp lời)
+· thẻ rơi kiểu thông báo · thẻ lật vào · dấu ✓ / ✕ đóng dấu · thẻ "của mình" giật + viền đỏ · thẻ tầng xoè như bài · vệt sáng chạy từng tầng
+· tầng LIGHTING đỏ + rung → sửa xanh + chip · thẻ PROMPT 14 tầng mở như nắp hộp · nút link + con trỏ bấm · mũi tên nhún
+
+FILE: TRAM5_P1-lan2_aroll.mp4 (có giọng + nhạc Phase 0) · _nhe.mp4 (điện thoại) · TRAM5_P1-lan2_demo-sheet.jpg (24 khung)
+AE: TRAM\5\_AE\TRAM5.aep → comp P1v2_AROLL · script _AE\script\jsx\kit5.jsx + kit5_anim.jsx + p1v2_anim.jsx
+GIẢ ĐỊNH: không đưa giá lên hình · thẻ/panel "của mình" + "prompt đi xin" = placeholder vỡ ô (Việt báo thay) · đoạn đen = MG / thẻ tròn → Phase 2

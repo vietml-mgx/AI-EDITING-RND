@@ -1,0 +1,128 @@
+[submodule "repos/aedev-tools__adobe-agent-skills"]
+	path = repos/aedev-tools__adobe-agent-skills
+	url = https://github.com/aedev-tools/adobe-agent-skills.git
+	shallow = true
+[submodule "repos/ahujasid__mcp-for-blender"]
+	path = repos/ahujasid__mcp-for-blender
+	url = https://github.com/ahujasid/mcp-for-blender.git
+	shallow = true
+[submodule "repos/berlinify__motion-lab"]
+	path = repos/berlinify__motion-lab
+	url = https://github.com/berlinify/motion-lab.git
+	shallow = true
+[submodule "repos/ByteDance-Seed__Depth-Anything-3"]
+	path = repos/ByteDance-Seed__Depth-Anything-3
+	url = https://github.com/ByteDance-Seed/Depth-Anything-3.git
+	shallow = true
+[submodule "repos/CPJKU__beat_this"]
+	path = repos/CPJKU__beat_this
+	url = https://github.com/CPJKU/beat_this.git
+	shallow = true
+[submodule "repos/DepthAnything__Video-Depth-Anything"]
+	path = repos/DepthAnything__Video-Depth-Anything
+	url = https://github.com/DepthAnything/Video-Depth-Anything.git
+	shallow = true
+[submodule "repos/diffusionstudio__core"]
+	path = repos/diffusionstudio__core
+	url = https://github.com/diffusionstudio/core.git
+	shallow = true
+[submodule "repos/diffusionstudio__examples"]
+	path = repos/diffusionstudio__examples
+	url = https://github.com/diffusionstudio/examples.git
+	shallow = true
+[submodule "repos/diffusionstudio__launch-video"]
+	path = repos/diffusionstudio__launch-video
+	url = https://github.com/diffusionstudio/launch-video.git
+	shallow = true
+[submodule "repos/facebookresearch__sam2"]
+	path = repos/facebookresearch__sam2
+	url = https://github.com/facebookresearch/sam2.git
+	shallow = true
+[submodule "repos/heygen-com__hyperframes-launches"]
+	path = repos/heygen-com__hyperframes-launches
+	url = https://github.com/heygen-com/hyperframes-launches.git
+	shallow = true
+[submodule "repos/iart-ai__motion-design-skills"]
+	path = repos/iart-ai__motion-design-skills
+	url = https://github.com/iart-ai/motion-design-skills.git
+	shallow = true
+[submodule "repos/iart-ai__motion-skills"]
+	path = repos/iart-ai__motion-skills
+	url = https://github.com/iart-ai/motion-skills.git
+	shallow = true
+[submodule "repos/joeseesun__opus-video-prompts"]
+	path = repos/joeseesun__opus-video-prompts
+	url = https://github.com/joeseesun/opus-video-prompts.git
+	shallow = true
+[submodule "repos/JohnHeibel__ClaudeAnimationBase"]
+	path = repos/JohnHeibel__ClaudeAnimationBase
+	url = https://github.com/JohnHeibel/ClaudeAnimationBase.git
+	shallow = true
+[submodule "repos/kumoproductions__mcp-aftereffects"]
+	path = repos/kumoproductions__mcp-aftereffects
+	url = https://github.com/kumoproductions/mcp-aftereffects.git
+	shallow = true
+[submodule "repos/lemomo-ai__lemo-opuscar"]
+	path = repos/lemomo-ai__lemo-opuscar
+	url = https://github.com/lemomo-ai/lemo-opuscar.git
+	shallow = true
+[submodule "repos/LobzyJay__motion-design-with-claude-and-codex"]
+	path = repos/LobzyJay__motion-design-with-claude-and-codex
+	url = https://github.com/LobzyJay/motion-design-with-claude-and-codex.git
+	shallow = true
+[submodule "repos/mylxsw__cinematic-video-skill"]
+	path = repos/mylxsw__cinematic-video-skill
+	url = https://github.com/mylxsw/cinematic-video-skill.git
+	shallow = true
+[submodule "repos/nextlevelbuilder__ui-ux-pro-max-skill"]
+	path = repos/nextlevelbuilder__ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+	shallow = true
+[submodule "repos/nexu-io__openmotion"]
+	path = repos/nexu-io__openmotion
+	url = https://github.com/nexu-io/openmotion.git
+	shallow = true
+[submodule "repos/patch-gg__pixelfx"]
+	path = repos/patch-gg__pixelfx
+	url = https://github.com/patch-gg/pixelfx.git
+	shallow = true
+[submodule "repos/pmndrs__react-postprocessing"]
+	path = repos/pmndrs__react-postprocessing
+	url = https://github.com/pmndrs/react-postprocessing.git
+	shallow = true
+[submodule "repos/pmndrs__react-three-rapier"]
+	path = repos/pmndrs__react-three-rapier
+	url = https://github.com/pmndrs/react-three-rapier.git
+	shallow = true
+[submodule "repos/remotion-dev__skills"]
+	path = repos/remotion-dev__skills
+	url = https://github.com/remotion-dev/skills.git
+	shallow = true
+[submodule "repos/RoXsaita__capcut-skills"]
+	path = repos/RoXsaita__capcut-skills
+	url = https://github.com/RoXsaita/capcut-skills.git
+	shallow = true
+[submodule "repos/sarpstar__cinecode"]
+	path = repos/sarpstar__cinecode
+	url = https://github.com/sarpstar/cinecode.git
+	shallow = true
+[submodule "repos/Vincentwei1021__video-shotcraft"]
+	path = repos/Vincentwei1021__video-shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+	shallow = true
+[submodule "repos/VisualxIntelligence__motion-tools-and-skills"]
+	path = repos/VisualxIntelligence__motion-tools-and-skills
+	url = https://github.com/VisualxIntelligence/motion-tools-and-skills.git
+	shallow = true
+[submodule "repos/yihui-dev__awesome-opus5-5-videos"]
+	path = repos/yihui-dev__awesome-opus5-5-videos
+	url = https://github.com/yihui-dev/awesome-opus5-5-videos.git
+	shallow = true
+[submodule "repos/heygen-com__hyperframes"]
+	path = repos/heygen-com__hyperframes
+	url = https://github.com/heygen-com/hyperframes.git
+	shallow = true
+[submodule "repos/Vincentwei1021__mg-styles-15"]
+	path = repos/Vincentwei1021__mg-styles-15
+	url = https://github.com/Vincentwei1021/mg-styles-15.git
+	shallow = true

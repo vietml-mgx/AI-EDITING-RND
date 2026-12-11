@@ -1,0 +1,1269 @@
+{
+ "text": " This is the single best advice I could give to any video editor trying to level up their edits. Welcome back to How to Edit Talking Head Videos, Episode 4. Any graphic or text element should never just appear, it should all have movement. And the same goes for transitioning from one scene to the next one. So let's spice up this simple and plain text on screen right here. First, create a nested sequence for each text block. Keyframe the first text layer from the center to the left side. And keyframe the second text layer from the right side to the center. That way your video feels more dynamic and you create it a continuous flow. If you want to go deeper into my full editing process for short form videos, simply comment the word PRO under this video and I'll directly send you a link with more details.",
+ "segments": [
+  {
+   "id": 0,
+   "seek": 0,
+   "start": 0.0,
+   "end": 4.6,
+   "text": " This is the single best advice I could give to any video editor trying to level up their edits.",
+   "tokens": [
+    50365,
+    639,
+    307,
+    264,
+    2167,
+    1151,
+    5192,
+    286,
+    727,
+    976,
+    281,
+    604,
+    960,
+    9839,
+    1382,
+    281,
+    1496,
+    493,
+    641,
+    41752,
+    13,
+    50596
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " This",
+     "start": 0.0,
+     "end": 0.24,
+     "probability": 0.8951043486595154
+    },
+    {
+     "word": " is",
+     "start": 0.24,
+     "end": 0.36,
+     "probability": 0.9977962970733643
+    },
+    {
+     "word": " the",
+     "start": 0.36,
+     "end": 0.52,
+     "probability": 0.9969884753227234
+    },
+    {
+     "word": " single",
+     "start": 0.52,
+     "end": 0.78,
+     "probability": 0.9950482249259949
+    },
+    {
+     "word": " best",
+     "start": 0.78,
+     "end": 0.98,
+     "probability": 0.9942246079444885
+    },
+    {
+     "word": " advice",
+     "start": 0.98,
+     "end": 1.32,
+     "probability": 0.9959133267402649
+    },
+    {
+     "word": " I",
+     "start": 1.32,
+     "end": 1.48,
+     "probability": 0.8781407475471497
+    },
+    {
+     "word": " could",
+     "start": 1.48,
+     "end": 1.58,
+     "probability": 0.9333242177963257
+    },
+    {
+     "word": " give",
+     "start": 1.58,
+     "end": 1.72,
+     "probability": 0.998126208782196
+    },
+    {
+     "word": " to",
+     "start": 1.72,
+     "end": 1.9,
+     "probability": 0.9899917244911194
+    },
+    {
+     "word": " any",
+     "start": 1.9,
+     "end": 2.18,
+     "probability": 0.9834085702896118
+    },
+    {
+     "word": " video",
+     "start": 2.18,
+     "end": 2.64,
+     "probability": 0.9817929863929749
+    },
+    {
+     "word": " editor",
+     "start": 2.64,
+     "end": 2.98,
+     "probability": 0.9830747246742249
+    },
+    {
+     "word": " trying",
+     "start": 2.98,
+     "end": 3.36,
+     "probability": 0.9639558792114258
+    },
+    {
+     "word": " to",
+     "start": 3.36,
+     "end": 3.6,
+     "probability": 0.9977160692214966
+    },
+    {
+     "word": " level",
+     "start": 3.6,
+     "end": 3.76,
+     "probability": 0.9962902069091797
+    },
+    {
+     "word": " up",
+     "start": 3.76,
+     "end": 3.96,
+     "probability": 0.995373547077179
+    },
+    {
+     "word": " their",
+     "start": 3.96,
+     "end": 4.16,
+     "probability": 0.9920329451560974
+    },
+    {
+     "word": " edits.",
+     "start": 4.16,
+     "end": 4.6,
+     "probability": 0.9941943287849426
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "seek": 0,
+   "start": 4.8,
+   "end": 7.6,
+   "text": " Welcome back to How to Edit Talking Head Videos, Episode 4.",
+   "tokens": [
+    50609,
+    4027,
+    646,
+    281,
+    1012,
+    281,
+    33241,
+    22445,
+    11398,
+    25903,
+    11,
+    19882,
+    1017,
+    13,
+    50747
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " Welcome",
+     "start": 4.8,
+     "end": 5.14,
+     "probability": 0.9846007227897644
+    },
+    {
+     "word": " back",
+     "start": 5.14,
+     "end": 5.4,
+     "probability": 0.9966902732849121
+    },
+    {
+     "word": " to",
+     "start": 5.4,
+     "end": 5.58,
+     "probability": 0.9916555881500244
+    },
+    {
+     "word": " How",
+     "start": 5.58,
+     "end": 5.72,
+     "probability": 0.581870973110199
+    },
+    {
+     "word": " to",
+     "start": 5.72,
+     "end": 5.9,
+     "probability": 0.5488104224205017
+    },
+    {
+     "word": " Edit",
+     "start": 5.9,
+     "end": 6.04,
+     "probability": 0.9624329805374146
+    },
+    {
+     "word": " Talking",
+     "start": 6.04,
+     "end": 6.32,
+     "probability": 0.9655045866966248
+    },
+    {
+     "word": " Head",
+     "start": 6.32,
+     "end": 6.5,
+     "probability": 0.7789303660392761
+    },
+    {
+     "word": " Videos,",
+     "start": 6.5,
+     "end": 6.8,
+     "probability": 0.8296524882316589
+    },
+    {
+     "word": " Episode",
+     "start": 6.92,
+     "end": 7.22,
+     "probability": 0.676597535610199
+    },
+    {
+     "word": " 4.",
+     "start": 7.22,
+     "end": 7.6,
+     "probability": 0.9602850079536438
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "seek": 0,
+   "start": 7.94,
+   "end": 11.72,
+   "text": " Any graphic or text element should never just appear, it should all have movement.",
+   "tokens": [
+    50761,
+    2639,
+    14089,
+    420,
+    2487,
+    4478,
+    820,
+    1128,
+    445,
+    4204,
+    11,
+    309,
+    820,
+    439,
+    362,
+    3963,
+    13,
+    50953
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " Any",
+     "start": 7.94,
+     "end": 8.12,
+     "probability": 0.9927449226379395
+    },
+    {
+     "word": " graphic",
+     "start": 8.12,
+     "end": 8.48,
+     "probability": 0.9943920969963074
+    },
+    {
+     "word": " or",
+     "start": 8.48,
+     "end": 8.7,
+     "probability": 0.9908301830291748
+    },
+    {
+     "word": " text",
+     "start": 8.7,
+     "end": 9.02,
+     "probability": 0.9979405999183655
+    },
+    {
+     "word": " element",
+     "start": 9.02,
+     "end": 9.34,
+     "probability": 0.9835073947906494
+    },
+    {
+     "word": " should",
+     "start": 9.34,
+     "end": 9.54,
+     "probability": 0.9959806203842163
+    },
+    {
+     "word": " never",
+     "start": 9.54,
+     "end": 9.7,
+     "probability": 0.9976316690444946
+    },
+    {
+     "word": " just",
+     "start": 9.7,
+     "end": 9.9,
+     "probability": 0.9976636171340942
+    },
+    {
+     "word": " appear,",
+     "start": 9.9,
+     "end": 10.34,
+     "probability": 0.9930792450904846
+    },
+    {
+     "word": " it",
+     "start": 10.6,
+     "end": 10.72,
+     "probability": 0.9723703861236572
+    },
+    {
+     "word": " should",
+     "start": 10.72,
+     "end": 10.84,
+     "probability": 0.9981496334075928
+    },
+    {
+     "word": " all",
+     "start": 10.84,
+     "end": 11.04,
+     "probability": 0.9975330829620361
+    },
+    {
+     "word": " have",
+     "start": 11.04,
+     "end": 11.3,
+     "probability": 0.9987794756889343
+    },
+    {
+     "word": " movement.",
+     "start": 11.3,
+     "end": 11.72,
+     "probability": 0.9974504113197327
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "seek": 0,
+   "start": 12.06,
+   "end": 15.0,
+   "text": " And the same goes for transitioning from one scene to the next one.",
+   "tokens": [
+    50972,
+    400,
+    264,
+    912,
+    1709,
+    337,
+    33777,
+    490,
+    472,
+    4145,
+    281,
+    264,
+    958,
+    472,
+    13,
+    51117
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " And",
+     "start": 12.06,
+     "end": 12.24,
+     "probability": 0.9808661937713623
+    },
+    {
+     "word": " the",
+     "start": 12.24,
+     "end": 12.32,
+     "probability": 0.9980611205101013
+    },
+    {
+     "word": " same",
+     "start": 12.32,
+     "end": 12.5,
+     "probability": 0.9993076324462891
+    },
+    {
+     "word": " goes",
+     "start": 12.5,
+     "end": 12.72,
+     "probability": 0.9986369013786316
+    },
+    {
+     "word": " for",
+     "start": 12.72,
+     "end": 12.88,
+     "probability": 0.9994761347770691
+    },
+    {
+     "word": " transitioning",
+     "start": 12.88,
+     "end": 13.38,
+     "probability": 0.995781660079956
+    },
+    {
+     "word": " from",
+     "start": 13.38,
+     "end": 13.76,
+     "probability": 0.995345413684845
+    },
+    {
+     "word": " one",
+     "start": 13.76,
+     "end": 13.98,
+     "probability": 0.9967734217643738
+    },
+    {
+     "word": " scene",
+     "start": 13.98,
+     "end": 14.22,
+     "probability": 0.9980925917625427
+    },
+    {
+     "word": " to",
+     "start": 14.22,
+     "end": 14.48,
+     "probability": 0.9935969114303589
+    },
+    {
+     "word": " the",
+     "start": 14.48,
+     "end": 14.58,
+     "probability": 0.9987093210220337
+    },
+    {
+     "word": " next",
+     "start": 14.58,
+     "end": 14.78,
+     "probability": 0.9991880059242249
+    },
+    {
+     "word": " one.",
+     "start": 14.78,
+     "end": 15.0,
+     "probability": 0.9985814094543457
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "seek": 0,
+   "start": 15.22,
+   "end": 18.42,
+   "text": " So let's spice up this simple and plain text on screen right here.",
+   "tokens": [
+    51127,
+    407,
+    718,
+    311,
+    19436,
+    493,
+    341,
+    2199,
+    293,
+    11121,
+    2487,
+    322,
+    2568,
+    558,
+    510,
+    13,
+    51287
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " So",
+     "start": 15.22,
+     "end": 15.38,
+     "probability": 0.9966412782669067
+    },
+    {
+     "word": " let's",
+     "start": 15.38,
+     "end": 15.6,
+     "probability": 0.9838621616363525
+    },
+    {
+     "word": " spice",
+     "start": 15.6,
+     "end": 15.82,
+     "probability": 0.9945840239524841
+    },
+    {
+     "word": " up",
+     "start": 15.82,
+     "end": 16.02,
+     "probability": 0.9958382844924927
+    },
+    {
+     "word": " this",
+     "start": 16.02,
+     "end": 16.2,
+     "probability": 0.9598719477653503
+    },
+    {
+     "word": " simple",
+     "start": 16.2,
+     "end": 16.56,
+     "probability": 0.9965634942054749
+    },
+    {
+     "word": " and",
+     "start": 16.56,
+     "end": 16.68,
+     "probability": 0.9987926483154297
+    },
+    {
+     "word": " plain",
+     "start": 16.68,
+     "end": 16.94,
+     "probability": 0.9997021555900574
+    },
+    {
+     "word": " text",
+     "start": 16.94,
+     "end": 17.36,
+     "probability": 0.9685032963752747
+    },
+    {
+     "word": " on",
+     "start": 17.36,
+     "end": 17.52,
+     "probability": 0.8763931393623352
+    },
+    {
+     "word": " screen",
+     "start": 17.52,
+     "end": 17.76,
+     "probability": 0.9932684302330017
+    },
+    {
+     "word": " right",
+     "start": 17.76,
+     "end": 18.08,
+     "probability": 0.9952483773231506
+    },
+    {
+     "word": " here.",
+     "start": 18.08,
+     "end": 18.42,
+     "probability": 0.999700665473938
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "seek": 0,
+   "start": 18.82,
+   "end": 21.14,
+   "text": " First, create a nested sequence for each text block.",
+   "tokens": [
+    51305,
+    2386,
+    11,
+    1884,
+    257,
+    15646,
+    292,
+    8310,
+    337,
+    1184,
+    2487,
+    3461,
+    13,
+    51422
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " First,",
+     "start": 18.82,
+     "end": 19.06,
+     "probability": 0.9964154958724976
+    },
+    {
+     "word": " create",
+     "start": 19.18,
+     "end": 19.34,
+     "probability": 0.9997377991676331
+    },
+    {
+     "word": " a",
+     "start": 19.34,
+     "end": 19.46,
+     "probability": 0.9992015957832336
+    },
+    {
+     "word": " nested",
+     "start": 19.46,
+     "end": 19.76,
+     "probability": 0.9888627827167511
+    },
+    {
+     "word": " sequence",
+     "start": 19.76,
+     "end": 20.02,
+     "probability": 0.9996153116226196
+    },
+    {
+     "word": " for",
+     "start": 20.02,
+     "end": 20.28,
+     "probability": 0.9998070597648621
+    },
+    {
+     "word": " each",
+     "start": 20.28,
+     "end": 20.52,
+     "probability": 0.999900221824646
+    },
+    {
+     "word": " text",
+     "start": 20.52,
+     "end": 20.86,
+     "probability": 0.9995149374008179
+    },
+    {
+     "word": " block.",
+     "start": 20.86,
+     "end": 21.14,
+     "probability": 0.9892039895057678
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "seek": 0,
+   "start": 21.4,
+   "end": 24.38,
+   "text": " Keyframe the first text layer from the center to the left side.",
+   "tokens": [
+    51438,
+    12759,
+    17265,
+    264,
+    700,
+    2487,
+    4583,
+    490,
+    264,
+    3056,
+    281,
+    264,
+    1411,
+    1252,
+    13,
+    51584
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " Keyframe",
+     "start": 21.4,
+     "end": 21.78,
+     "probability": 0.9969991445541382
+    },
+    {
+     "word": " the",
+     "start": 21.78,
+     "end": 21.98,
+     "probability": 0.9997192025184631
+    },
+    {
+     "word": " first",
+     "start": 21.98,
+     "end": 22.2,
+     "probability": 0.9996024966239929
+    },
+    {
+     "word": " text",
+     "start": 22.2,
+     "end": 22.46,
+     "probability": 0.999691367149353
+    },
+    {
+     "word": " layer",
+     "start": 22.46,
+     "end": 22.72,
+     "probability": 0.9994625449180603
+    },
+    {
+     "word": " from",
+     "start": 22.72,
+     "end": 22.94,
+     "probability": 0.9993745684623718
+    },
+    {
+     "word": " the",
+     "start": 22.94,
+     "end": 23.12,
+     "probability": 0.9998751878738403
+    },
+    {
+     "word": " center",
+     "start": 23.12,
+     "end": 23.42,
+     "probability": 0.9832434058189392
+    },
+    {
+     "word": " to",
+     "start": 23.42,
+     "end": 23.78,
+     "probability": 0.9986684322357178
+    },
+    {
+     "word": " the",
+     "start": 23.78,
+     "end": 23.92,
+     "probability": 0.9999433755874634
+    },
+    {
+     "word": " left",
+     "start": 23.92,
+     "end": 24.14,
+     "probability": 0.999748170375824
+    },
+    {
+     "word": " side.",
+     "start": 24.14,
+     "end": 24.38,
+     "probability": 0.9989350438117981
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "seek": 0,
+   "start": 24.54,
+   "end": 27.48,
+   "text": " And keyframe the second text layer from the right side to the center.",
+   "tokens": [
+    51593,
+    400,
+    2141,
+    17265,
+    264,
+    1150,
+    2487,
+    4583,
+    490,
+    264,
+    558,
+    1252,
+    281,
+    264,
+    3056,
+    13,
+    51739
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.13019487979638317,
+   "compression_ratio": 1.7337461300309598,
+   "no_speech_prob": 1.0526506966437865e-12,
+   "words": [
+    {
+     "word": " And",
+     "start": 24.54,
+     "end": 24.66,
+     "probability": 0.9874811768531799
+    },
+    {
+     "word": " keyframe",
+     "start": 24.66,
+     "end": 24.94,
+     "probability": 0.9980579316616058
+    },
+    {
+     "word": " the",
+     "start": 24.94,
+     "end": 25.14,
+     "probability": 0.9998800754547119
+    },
+    {
+     "word": " second",
+     "start": 25.14,
+     "end": 25.38,
+     "probability": 0.9988920092582703
+    },
+    {
+     "word": " text",
+     "start": 25.38,
+     "end": 25.62,
+     "probability": 0.9990239143371582
+    },
+    {
+     "word": " layer",
+     "start": 25.62,
+     "end": 25.86,
+     "probability": 0.9993521571159363
+    },
+    {
+     "word": " from",
+     "start": 25.86,
+     "end": 26.06,
+     "probability": 0.9996923208236694
+    },
+    {
+     "word": " the",
+     "start": 26.06,
+     "end": 26.2,
+     "probability": 0.9999732971191406
+    },
+    {
+     "word": " right",
+     "start": 26.2,
+     "end": 26.44,
+     "probability": 0.9996055960655212
+    },
+    {
+     "word": " side",
+     "start": 26.44,
+     "end": 26.72,
+     "probability": 0.9979817867279053
+    },
+    {
+     "word": " to",
+     "start": 26.72,
+     "end": 26.96,
+     "probability": 0.9999388456344604
+    },
+    {
+     "word": " the",
+     "start": 26.96,
+     "end": 27.12,
+     "probability": 0.9999566078186035
+    },
+    {
+     "word": " center.",
+     "start": 27.12,
+     "end": 27.48,
+     "probability": 0.9990905523300171
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "seek": 2748,
+   "start": 27.48,
+   "end": 31.1,
+   "text": " That way your video feels more dynamic and you create it a continuous flow.",
+   "tokens": [
+    50365,
+    663,
+    636,
+    428,
+    960,
+    3417,
+    544,
+    8546,
+    293,
+    291,
+    1884,
+    309,
+    257,
+    10957,
+    3095,
+    13,
+    50548
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2139301793328647,
+   "compression_ratio": 1.4450867052023122,
+   "no_speech_prob": 1.0599496540891762e-12,
+   "words": [
+    {
+     "word": " That",
+     "start": 27.48,
+     "end": 28.02,
+     "probability": 0.7834343910217285
+    },
+    {
+     "word": " way",
+     "start": 28.02,
+     "end": 28.18,
+     "probability": 0.9951576590538025
+    },
+    {
+     "word": " your",
+     "start": 28.18,
+     "end": 28.32,
+     "probability": 0.8370810747146606
+    },
+    {
+     "word": " video",
+     "start": 28.32,
+     "end": 28.54,
+     "probability": 0.9933356046676636
+    },
+    {
+     "word": " feels",
+     "start": 28.54,
+     "end": 28.76,
+     "probability": 0.9822545647621155
+    },
+    {
+     "word": " more",
+     "start": 28.76,
+     "end": 28.92,
+     "probability": 0.9967983365058899
+    },
+    {
+     "word": " dynamic",
+     "start": 28.92,
+     "end": 29.4,
+     "probability": 0.9963862895965576
+    },
+    {
+     "word": " and",
+     "start": 29.4,
+     "end": 29.66,
+     "probability": 0.8912779092788696
+    },
+    {
+     "word": " you",
+     "start": 29.66,
+     "end": 29.76,
+     "probability": 0.9797236919403076
+    },
+    {
+     "word": " create",
+     "start": 29.76,
+     "end": 30.04,
+     "probability": 0.6325883269309998
+    },
+    {
+     "word": " it",
+     "start": 30.04,
+     "end": 30.16,
+     "probability": 0.5557676553726196
+    },
+    {
+     "word": " a",
+     "start": 30.16,
+     "end": 30.26,
+     "probability": 0.9469513297080994
+    },
+    {
+     "word": " continuous",
+     "start": 30.26,
+     "end": 30.62,
+     "probability": 0.9964691400527954
+    },
+    {
+     "word": " flow.",
+     "start": 30.62,
+     "end": 31.1,
+     "probability": 0.9982842803001404
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "seek": 2748,
+   "start": 31.5,
+   "end": 34.98,
+   "text": " If you want to go deeper into my full editing process for short form videos,",
+   "tokens": [
+    50548,
+    759,
+    291,
+    528,
+    281,
+    352,
+    7731,
+    666,
+    452,
+    1577,
+    10000,
+    1399,
+    337,
+    2099,
+    1254,
+    2145,
+    11,
+    50741
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2139301793328647,
+   "compression_ratio": 1.4450867052023122,
+   "no_speech_prob": 1.0599496540891762e-12,
+   "words": [
+    {
+     "word": " If",
+     "start": 31.5,
+     "end": 31.62,
+     "probability": 0.9894994497299194
+    },
+    {
+     "word": " you",
+     "start": 31.62,
+     "end": 31.76,
+     "probability": 0.9940564632415771
+    },
+    {
+     "word": " want",
+     "start": 31.76,
+     "end": 31.94,
+     "probability": 0.9909279942512512
+    },
+    {
+     "word": " to",
+     "start": 31.94,
+     "end": 32.04,
+     "probability": 0.997844934463501
+    },
+    {
+     "word": " go",
+     "start": 32.04,
+     "end": 32.14,
+     "probability": 0.9971299767494202
+    },
+    {
+     "word": " deeper",
+     "start": 32.14,
+     "end": 32.44,
+     "probability": 0.9968039989471436
+    },
+    {
+     "word": " into",
+     "start": 32.44,
+     "end": 32.62,
+     "probability": 0.991779625415802
+    },
+    {
+     "word": " my",
+     "start": 32.62,
+     "end": 32.78,
+     "probability": 0.9958637952804565
+    },
+    {
+     "word": " full",
+     "start": 32.78,
+     "end": 33.04,
+     "probability": 0.9744567275047302
+    },
+    {
+     "word": " editing",
+     "start": 33.04,
+     "end": 33.38,
+     "probability": 0.9971990585327148
+    },
+    {
+     "word": " process",
+     "start": 33.38,
+     "end": 33.86,
+     "probability": 0.9977820515632629
+    },
+    {
+     "word": " for",
+     "start": 33.86,
+     "end": 34.14,
+     "probability": 0.9903702139854431
+    },
+    {
+     "word": " short",
+     "start": 34.14,
+     "end": 34.38,
+     "probability": 0.9916233420372009
+    },
+    {
+     "word": " form",
+     "start": 34.38,
+     "end": 34.6,
+     "probability": 0.7277853488922119
+    },
+    {
+     "word": " videos,",
+     "start": 34.6,
+     "end": 34.98,
+     "probability": 0.998008668422699
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "seek": 2748,
+   "start": 35.18,
+   "end": 39.48,
+   "text": " simply comment the word PRO under this video and I'll directly send you a link with more details.",
+   "tokens": [
+    50741,
+    2935,
+    2871,
+    264,
+    1349,
+    15008,
+    833,
+    341,
+    960,
+    293,
+    286,
+    603,
+    3838,
+    2845,
+    291,
+    257,
+    2113,
+    365,
+    544,
+    4365,
+    13,
+    50971
+   ],
+   "temperature": 0.0,
+   "avg_logprob": -0.2139301793328647,
+   "compression_ratio": 1.4450867052023122,
+   "no_speech_prob": 1.0599496540891762e-12,
+   "words": [
+    {
+     "word": " simply",
+     "start": 35.18,
+     "end": 35.5,
+     "probability": 0.9863941073417664
+    },
+    {
+     "word": " comment",
+     "start": 35.5,
+     "end": 35.72,
+     "probability": 0.9959743618965149
+    },
+    {
+     "word": " the",
+     "start": 35.72,
+     "end": 35.88,
+     "probability": 0.9953042268753052
+    },
+    {
+     "word": " word",
+     "start": 35.88,
+     "end": 36.06,
+     "probability": 0.9974600672721863
+    },
+    {
+     "word": " PRO",
+     "start": 36.06,
+     "end": 36.4,
+     "probability": 0.27491575479507446
+    },
+    {
+     "word": " under",
+     "start": 36.4,
+     "end": 36.76,
+     "probability": 0.9921401143074036
+    },
+    {
+     "word": " this",
+     "start": 36.76,
+     "end": 36.96,
+     "probability": 0.9950165152549744
+    },
+    {
+     "word": " video",
+     "start": 36.96,
+     "end": 37.24,
+     "probability": 0.9983965754508972
+    },
+    {
+     "word": " and",
+     "start": 37.24,
+     "end": 37.6,
+     "probability": 0.8381204009056091
+    },
+    {
+     "word": " I'll",
+     "start": 37.6,
+     "end": 37.74,
+     "probability": 0.974257230758667
+    },
+    {
+     "word": " directly",
+     "start": 37.74,
+     "end": 38.04,
+     "probability": 0.9953166246414185
+    },
+    {
+     "word": " send",
+     "start": 38.04,
+     "end": 38.34,
+     "probability": 0.9985629916191101
+    },
+    {
+     "word": " you",
+     "start": 38.34,
+     "end": 38.46,
+     "probability": 0.9964285492897034
+    },
+    {
+     "word": " a",
+     "start": 38.46,
+     "end": 38.54,
+     "probability": 0.9977710247039795
+    },
+    {
+     "word": " link",
+     "start": 38.54,
+     "end": 38.72,
+     "probability": 0.9994858503341675
+    },
+    {
+     "word": " with",
+     "start": 38.72,
+     "end": 38.98,
+     "probability": 0.9980754852294922
+    },
+    {
+     "word": " more",
+     "start": 38.98,
+     "end": 39.14,
+     "probability": 0.9983024597167969
+    },
+    {
+     "word": " details.",
+     "start": 39.14,
+     "end": 39.48,
+     "probability": 0.9972460269927979
+    }
+   ]
+  }
+ ],
+ "language": "en"
+}

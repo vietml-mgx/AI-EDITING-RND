@@ -1,0 +1,32 @@
+TRAM 2 · PHASE 1 — NHẠC · lần 1 (14/11/2026)
+Bản cắt thô: TRAM\2\cat_tho.mp4 (55,83 s · 1675 frame · 30 fps · 2160×3840)
+Nhạc: QC\Tram ban nhap - trap sach A.m4a (Suno v6-mini, Việt đã chọn + tải) · 146,6 BPM · dài 2:14
+
+FILE TRONG THƯ MỤC NÀY
+1. P1_xem-thu_cat-tho+nhac.mp4      BẢN GHÉP để xem / nghe thử (hình cat_tho thu 1080×1920 + mix giọng + nhạc).
+2. P1_nhac_da-dat-muc.wav           LỚP NHẠC để tự ghép: đặt ở 0:00, dưới tiếng gốc của cat_tho, để 0 dB là đúng mức (đã căn drop, đã hạ mức, duck nhẹ, mờ dần cuối).
+3. P1_nhac_khop-drop_muc-goc.wav    Nhạc chỉ căn thời gian (đặt ở 0:00), mức gốc của bài, không duck: dùng khi Việt muốn tự chỉnh mức.
+4. P1_mix_giong+nhac.wav            Mix giọng + nhạc đã chuẩn hoá (dùng cho bản xem thử; giọng có nén nhẹ + limiter).
+5. P1_bieu-do-muc-am.png            Biểu đồ mức giọng / nhạc theo thời gian.
+6. P1_so-do.json                    Số đo.
+
+CÁCH ĐẶT (nếu Việt kéo bài gốc vào CapCut thay vì dùng file 2 / 3)
+- Cắt bỏ 22,757 s đầu của bài, đặt phần còn lại ở 0:00 của video → cú drop (808 đầu bar ở giây 26,39 của bài) rơi đúng frame 109 = 3,633 s,
+  là cú cắt từ cảnh rộng (hook "…nghe sai sai ha.") sang cảnh cận "và hello, mình là Trâm…".
+- Lưới nhịp trên video: 1 phách = 0,4093 s (≈ 12,28 frame), 1 bar = 1,637 s; đầu bar ở 3,633 · 5,270 · 6,907 · 8,544 · 10,181 · 11,818 · 13,456 · 15,093 · 16,730 · 18,367 · 20,004 …
+- Dưới hook (0,7–3,6 s) bài đang ở đoạn lặng trước drop, chỉ có tiếng tick → giọng hook nghe rõ.
+- Cuối video (≈ 53,2 s trở đi) trùng đoạn break của bài (bài: 76–78 s) → CTA "nhắn tin cho tụi mình" nằm trên nền nhạc đã rút trống; file 2 / 3 có mờ dần 1,6 s cuối.
+
+MỨC ÂM (theo công thức Việt duyệt ở clip "4 cách cắt", P1v3)
+- Giọng gốc trong cat_tho: −20,7 LUFS, đỉnh −2,6 dBFS.
+- Nhạc đã đặt mức: −30,3 LUFS → thấp hơn giọng 9,6 LU (đã tính duck nhẹ theo giọng).
+- Bản mix xem thử: −11,3 LUFS, đỉnh −1,0 dBFS.
+
+TỰ SOÁT (Claude không nghe được, soát bằng số đo + biểu đồ)
+[đạt] Drop đúng cú cắt frame 109.          [đạt] Nhạc thấp hơn giọng 9,6 LU (mục tiêu 9,6).
+[đạt] Mix −11,3 LUFS, đỉnh −1,0 dBFS.       [đạt] Hook: nhạc ở −36…−40 dB từ 0,7 s tới drop.
+[đạt] Kết: nhạc rút + mờ dần, không cắt cụt. [chú ý] 1 giây đầu sau drop nhạc lên gần ngang giọng (≈ −22 dB so với giọng −18…−24) — chủ ý cho cú drop; nếu Việt thấy lấn giọng thì báo, mình hạ riêng đoạn 3,6–4,6 s.
+
+CẦN VIỆT NGHE VÀ CHỐT
+1. Mức nhạc tổng thể (to / nhỏ hơn?).   2. Vị trí drop (đúng cú cắt 3,63 s) có hợp không.
+3. Bài này tạo bằng gói Suno FREE (v6-mini): theo điều khoản Suno, bản tạo ở gói free không được dùng thương mại. Video này có CTA bán khoá → trước khi chạy ads / đăng kênh bán hàng nên tạo lại bằng gói trả phí (hoặc đổi nhạc có license).
