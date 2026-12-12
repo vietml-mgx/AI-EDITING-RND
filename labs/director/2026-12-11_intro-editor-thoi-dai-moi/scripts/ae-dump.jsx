@@ -1,0 +1,9 @@
+// dump(compName): liệt kê layer, keyframe transform, effect của một comp
+// Dùng qua Surehand MCP (aeRunScript): nối file thư viện ae-lib.jsx phía trước rồi chạy.
+// Không kèm project .aep, asset Envato hay ảnh của chủ dự án.
+
+var o=[]; function kd(p){ var r=[]; for(var k=1;k<=p.numKeys;k++){ var v=p.keyValue(k); if(v instanceof Array){var vv=[];for(var q=0;q<v.length;q++)vv.push(Math.round(v[q]*10)/10); v=vv;} r.push(p.keyTime(k).toFixed(2)+":"+JSON.stringify(v)); } return r.join(" "); }
+function pv(p,nm){ if(!p) return ""; try{ return " "+nm+":"+(p.numKeys?kd(p):JSON.stringify(p.value))+(p.expressionEnabled?"[expr]":""); }catch(e){return "";} }
+function fx(l){ var r=[]; try{ var e=l.property("ADBE Effect Parade"); if(e) for(var i=1;i<=e.numProperties;i++) r.push(e.property(i).name+(e.property(i).enabled?"":"(off)")); }catch(x){} return r.length?" FX:"+r.join(","):""; }
+function dump(n){ var c=C(n); if(!c){o.push("NO "+n);return;} o.push("## "+c.name+" id"+c.id+" "+c.width+"x"+c.height+" dur "+c.duration.toFixed(2)); for(var k=1;k<=c.numLayers;k++){var l=c.layer(k); var t=l.transform; var s="  "+k+" "+l.name+" ["+(l.source?l.source.name:l.matchName.replace("ADBE ",""))+"] en"+(l.enabled?1:0)+" "+l.inPoint.toFixed(2)+"-"+l.outPoint.toFixed(2)+(l.threeDLayer?" 3D":"")+(l.collapseTransformation?" CT":"")+(l.parent?" par="+l.parent.index:"")+pv(t.anchorPoint,"A")+pv(t.position,"P")+pv(t.scale,"S")+pv(t.opacity,"O")+pv(t.rotation,"R")+pv(t.xRotation,"RX")+pv(t.yRotation,"RY"); s+=fx(l); if(l.matchName=="ADBE Text Layer"){ var d=l.property("ADBE Text Properties").property("ADBE Text Document").value; s+=" TEXT '"+d.text.replace(/\r/g,"/")+"' "+d.font+" "+Math.round(d.fontSize)+" just"+d.justification; var an=l.property("ADBE Text Properties").property("ADBE Text Animators"); s+=" animators="+an.numProperties;} o.push(s);} }
+

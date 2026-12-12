@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-12 - Intro "Editor Thời Đại Mới": dựng lại 4 cảnh trong AE, chấm chéo 4 vòng
+
+- Director sửa Scene 3, 4, 5, END trong After Effects của Việt (Surehand HTTP); MOTION / TYPE / CUT LAB chấm chéo trên khung hình: 7–7,5 → 8–8,5 → 9 / 9 / 8,9 → CUT 9,0.
+- Thêm `labs/director/2026-12-11_intro-editor-thoi-dai-moi/`: README (quy trình + 18 luật máy đọc được), REVIEW-LOG, 4 script ExtendScript.
+- Không đưa lên: .aep, asset Envato, khung hình có mặt Việt. Chưa xem bản render chuyển động.
+
 ## 2026-12-11 14:40 — Phiên dựng lại 01: 10 preset chữ Olaf (Việt duyệt)
 
 - Director dựng lại 10 preset Olaf Motion từ project trống trong After Effects của Việt (Surehand HTTP), chữ "Việt Mỏi Lưng", font SFUFuturaVML-Regular: 10/10 trùng 100 % pixel ở 12 thời điểm.
